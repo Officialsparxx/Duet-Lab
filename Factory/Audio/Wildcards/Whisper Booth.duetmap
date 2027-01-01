@@ -1,0 +1,86 @@
+{
+  "duetmap": 1,
+  "name": "Whisper Booth",
+  "zones": [
+    {
+      "file": "Whisper Booth/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.409,
+      "loopStart": 26240,
+      "loopEnd": 83091,
+      "xfade": 11840
+    },
+    {
+      "file": "Whisper Booth/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.341,
+      "loopStart": 26240,
+      "loopEnd": 79223,
+      "xfade": 11840
+    },
+    {
+      "file": "Whisper Booth/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.294,
+      "loopStart": 26240,
+      "loopEnd": 79422,
+      "xfade": 11840
+    },
+    {
+      "file": "Whisper Booth/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.774,
+      "loopStart": 26240,
+      "loopEnd": 90326,
+      "xfade": 11840
+    },
+    {
+      "file": "Whisper Booth/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 1.085,
+      "loopStart": 26240,
+      "loopEnd": 79422,
+      "xfade": 11840
+    },
+    {
+      "file": "Whisper Booth/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.945,
+      "loopStart": 26240,
+      "loopEnd": 86815,
+      "xfade": 11840
+    },
+    {
+      "file": "Whisper Booth/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.36,
+      "loopStart": 26240,
+      "loopEnd": 89940,
+      "xfade": 11840
+    },
+    {
+      "file": "Whisper Booth/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.076,
+      "loopStart": 26240,
+      "loopEnd": 83876,
+      "xfade": 11840
+    }
+  ]
+}

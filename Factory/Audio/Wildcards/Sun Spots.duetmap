@@ -1,0 +1,62 @@
+{
+  "duetmap": 1,
+  "name": "Sun Spots",
+  "zones": [
+    {
+      "file": "Sun Spots/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.584
+    },
+    {
+      "file": "Sun Spots/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.347
+    },
+    {
+      "file": "Sun Spots/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.405
+    },
+    {
+      "file": "Sun Spots/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.844
+    },
+    {
+      "file": "Sun Spots/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.594
+    },
+    {
+      "file": "Sun Spots/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.318
+    },
+    {
+      "file": "Sun Spots/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.737
+    },
+    {
+      "file": "Sun Spots/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.479
+    }
+  ]
+}

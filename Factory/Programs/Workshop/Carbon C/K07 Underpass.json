@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / K07 Underpass",
+  "description": "Kicks · C1. Grainy first hit with a dark, growling sub. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/Kicks/K07 Underpass - C1.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

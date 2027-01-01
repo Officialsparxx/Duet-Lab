@@ -1,0 +1,86 @@
+{
+  "duetmap": 1,
+  "name": "Spinning Top",
+  "zones": [
+    {
+      "file": "Spinning Top/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 2.09,
+      "loopStart": 30816,
+      "loopEnd": 92623,
+      "xfade": 11904
+    },
+    {
+      "file": "Spinning Top/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 1.341,
+      "loopStart": 30816,
+      "loopEnd": 97904,
+      "xfade": 11904
+    },
+    {
+      "file": "Spinning Top/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.135,
+      "loopStart": 30816,
+      "loopEnd": 93113,
+      "xfade": 11904
+    },
+    {
+      "file": "Spinning Top/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 1.708,
+      "loopStart": 30816,
+      "loopEnd": 93333,
+      "xfade": 11904
+    },
+    {
+      "file": "Spinning Top/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.286,
+      "loopStart": 30816,
+      "loopEnd": 94213,
+      "xfade": 11904
+    },
+    {
+      "file": "Spinning Top/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.821,
+      "loopStart": 30816,
+      "loopEnd": 105170,
+      "xfade": 11904
+    },
+    {
+      "file": "Spinning Top/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.596,
+      "loopStart": 30816,
+      "loopEnd": 105588,
+      "xfade": 11904
+    },
+    {
+      "file": "Spinning Top/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.971,
+      "loopStart": 30816,
+      "loopEnd": 92802,
+      "xfade": 11904
+    }
+  ]
+}

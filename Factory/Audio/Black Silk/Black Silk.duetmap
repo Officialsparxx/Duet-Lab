@@ -1,0 +1,618 @@
+{
+  "duetmap": 1,
+  "name": "Black Silk",
+  "zones": [
+    {
+      "file": "Black Silk/036 C2 - Veil A.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/036 C2 - Veil B.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/036 C2 - Silk A.wav",
+      "root": 36,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/036 C2 - Silk B.wav",
+      "root": 36,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/036 C2 - Flint A.wav",
+      "root": 36,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/036 C2 - Flint B.wav",
+      "root": 36,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/039 Eb2 - Veil A.wav",
+      "root": 39,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/039 Eb2 - Veil B.wav",
+      "root": 39,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/039 Eb2 - Silk A.wav",
+      "root": 39,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/039 Eb2 - Silk B.wav",
+      "root": 39,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/039 Eb2 - Flint A.wav",
+      "root": 39,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/039 Eb2 - Flint B.wav",
+      "root": 39,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/042 Gb2 - Veil A.wav",
+      "root": 42,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/042 Gb2 - Veil B.wav",
+      "root": 42,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/042 Gb2 - Silk A.wav",
+      "root": 42,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/042 Gb2 - Silk B.wav",
+      "root": 42,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/042 Gb2 - Flint A.wav",
+      "root": 42,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/042 Gb2 - Flint B.wav",
+      "root": 42,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/045 A2 - Veil A.wav",
+      "root": 45,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/045 A2 - Veil B.wav",
+      "root": 45,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/045 A2 - Silk A.wav",
+      "root": 45,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/045 A2 - Silk B.wav",
+      "root": 45,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/045 A2 - Flint A.wav",
+      "root": 45,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/045 A2 - Flint B.wav",
+      "root": 45,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/048 C3 - Veil A.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/048 C3 - Veil B.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/048 C3 - Silk A.wav",
+      "root": 48,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/048 C3 - Silk B.wav",
+      "root": 48,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/048 C3 - Flint A.wav",
+      "root": 48,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/048 C3 - Flint B.wav",
+      "root": 48,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/051 Eb3 - Veil A.wav",
+      "root": 51,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/051 Eb3 - Veil B.wav",
+      "root": 51,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/051 Eb3 - Silk A.wav",
+      "root": 51,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/051 Eb3 - Silk B.wav",
+      "root": 51,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/051 Eb3 - Flint A.wav",
+      "root": 51,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/051 Eb3 - Flint B.wav",
+      "root": 51,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/054 Gb3 - Veil A.wav",
+      "root": 54,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/054 Gb3 - Veil B.wav",
+      "root": 54,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/054 Gb3 - Silk A.wav",
+      "root": 54,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/054 Gb3 - Silk B.wav",
+      "root": 54,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/054 Gb3 - Flint A.wav",
+      "root": 54,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/054 Gb3 - Flint B.wav",
+      "root": 54,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/057 A3 - Veil A.wav",
+      "root": 57,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/057 A3 - Veil B.wav",
+      "root": 57,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/057 A3 - Silk A.wav",
+      "root": 57,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/057 A3 - Silk B.wav",
+      "root": 57,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/057 A3 - Flint A.wav",
+      "root": 57,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/057 A3 - Flint B.wav",
+      "root": 57,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/060 C4 - Veil A.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/060 C4 - Veil B.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/060 C4 - Silk A.wav",
+      "root": 60,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/060 C4 - Silk B.wav",
+      "root": 60,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/060 C4 - Flint A.wav",
+      "root": 60,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/060 C4 - Flint B.wav",
+      "root": 60,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/063 Eb4 - Veil A.wav",
+      "root": 63,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/063 Eb4 - Veil B.wav",
+      "root": 63,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/063 Eb4 - Silk A.wav",
+      "root": 63,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/063 Eb4 - Silk B.wav",
+      "root": 63,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/063 Eb4 - Flint A.wav",
+      "root": 63,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/063 Eb4 - Flint B.wav",
+      "root": 63,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/066 Gb4 - Veil A.wav",
+      "root": 66,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/066 Gb4 - Veil B.wav",
+      "root": 66,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/066 Gb4 - Silk A.wav",
+      "root": 66,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/066 Gb4 - Silk B.wav",
+      "root": 66,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/066 Gb4 - Flint A.wav",
+      "root": 66,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/066 Gb4 - Flint B.wav",
+      "root": 66,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/069 A4 - Veil A.wav",
+      "root": 69,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/069 A4 - Veil B.wav",
+      "root": 69,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/069 A4 - Silk A.wav",
+      "root": 69,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/069 A4 - Silk B.wav",
+      "root": 69,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/069 A4 - Flint A.wav",
+      "root": 69,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/069 A4 - Flint B.wav",
+      "root": 69,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/072 C5 - Veil A.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/072 C5 - Veil B.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/072 C5 - Silk A.wav",
+      "root": 72,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/072 C5 - Silk B.wav",
+      "root": 72,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/072 C5 - Flint A.wav",
+      "root": 72,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/072 C5 - Flint B.wav",
+      "root": 72,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/075 Eb5 - Veil A.wav",
+      "root": 75,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/075 Eb5 - Veil B.wav",
+      "root": 75,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/075 Eb5 - Silk A.wav",
+      "root": 75,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/075 Eb5 - Silk B.wav",
+      "root": 75,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/075 Eb5 - Flint A.wav",
+      "root": 75,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/075 Eb5 - Flint B.wav",
+      "root": 75,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/078 Gb5 - Veil A.wav",
+      "root": 78,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/078 Gb5 - Veil B.wav",
+      "root": 78,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/078 Gb5 - Silk A.wav",
+      "root": 78,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/078 Gb5 - Silk B.wav",
+      "root": 78,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/078 Gb5 - Flint A.wav",
+      "root": 78,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/078 Gb5 - Flint B.wav",
+      "root": 78,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/081 A5 - Veil A.wav",
+      "root": 81,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/081 A5 - Veil B.wav",
+      "root": 81,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/081 A5 - Silk A.wav",
+      "root": 81,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/081 A5 - Silk B.wav",
+      "root": 81,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/081 A5 - Flint A.wav",
+      "root": 81,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/081 A5 - Flint B.wav",
+      "root": 81,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/084 C6 - Veil A.wav",
+      "root": 84,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/084 C6 - Veil B.wav",
+      "root": 84,
+      "velLo": 1,
+      "velHi": 55
+    },
+    {
+      "file": "Black Silk/084 C6 - Silk A.wav",
+      "root": 84,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/084 C6 - Silk B.wav",
+      "root": 84,
+      "velLo": 56,
+      "velHi": 98
+    },
+    {
+      "file": "Black Silk/084 C6 - Flint A.wav",
+      "root": 84,
+      "velLo": 99,
+      "velHi": 127
+    },
+    {
+      "file": "Black Silk/084 C6 - Flint B.wav",
+      "root": 84,
+      "velLo": 99,
+      "velHi": 127
+    }
+  ]
+}

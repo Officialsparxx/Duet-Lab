@@ -1,0 +1,174 @@
+{
+  "duetmap": 1,
+  "name": "Dusk License",
+  "zones": [
+    {
+      "file": "Sun Spots/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": 0.086
+    },
+    {
+      "file": "Sun Spots/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -0.677
+    },
+    {
+      "file": "Sun Spots/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -0.735
+    },
+    {
+      "file": "Sun Spots/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -2.174
+    },
+    {
+      "file": "Sun Spots/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -0.924
+    },
+    {
+      "file": "Sun Spots/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": 0.352
+    },
+    {
+      "file": "Sun Spots/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -0.067
+    },
+    {
+      "file": "Sun Spots/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": 0.191
+    },
+    {
+      "file": "Underscore/036 076 1.wav",
+      "root": 36,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -2.755
+    },
+    {
+      "file": "Underscore/043 076 1.wav",
+      "root": 43,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -3.118
+    },
+    {
+      "file": "Underscore/048 076 1.wav",
+      "root": 48,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -2.506
+    },
+    {
+      "file": "Underscore/055 076 1.wav",
+      "root": 55,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -2.772
+    },
+    {
+      "file": "Underscore/060 076 1.wav",
+      "root": 60,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -4.181
+    },
+    {
+      "file": "Underscore/067 076 1.wav",
+      "root": 67,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -2.564
+    },
+    {
+      "file": "Underscore/072 076 1.wav",
+      "root": 72,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -3.41
+    },
+    {
+      "file": "Underscore/079 076 1.wav",
+      "root": 79,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -2.602
+    },
+    {
+      "file": "Pocket Change/036 001 1.wav",
+      "root": 36,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -2.959
+    },
+    {
+      "file": "Pocket Change/043 001 1.wav",
+      "root": 43,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -2.62
+    },
+    {
+      "file": "Pocket Change/048 001 1.wav",
+      "root": 48,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -1.965
+    },
+    {
+      "file": "Pocket Change/055 001 1.wav",
+      "root": 55,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -3.037
+    },
+    {
+      "file": "Pocket Change/060 001 1.wav",
+      "root": 60,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -2.247
+    },
+    {
+      "file": "Pocket Change/067 001 1.wav",
+      "root": 67,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -1.721
+    },
+    {
+      "file": "Pocket Change/072 001 1.wav",
+      "root": 72,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -3.46
+    },
+    {
+      "file": "Pocket Change/079 001 1.wav",
+      "root": 79,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -1.386
+    }
+  ]
+}

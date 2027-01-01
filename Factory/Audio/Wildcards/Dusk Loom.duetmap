@@ -1,0 +1,188 @@
+{
+  "duetmap": 1,
+  "name": "Dusk Loom",
+  "zones": [
+    {
+      "file": "Dusk Loom/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -3.368
+    },
+    {
+      "file": "Dusk Loom/036 079 1.wav",
+      "root": 36,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -2.531
+    },
+    {
+      "file": "Dusk Loom/040 001 1.wav",
+      "root": 40,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -4.0
+    },
+    {
+      "file": "Dusk Loom/040 079 1.wav",
+      "root": 40,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -2.723
+    },
+    {
+      "file": "Dusk Loom/044 001 1.wav",
+      "root": 44,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -4.124
+    },
+    {
+      "file": "Dusk Loom/044 079 1.wav",
+      "root": 44,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -2.406
+    },
+    {
+      "file": "Dusk Loom/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -4.258
+    },
+    {
+      "file": "Dusk Loom/048 079 1.wav",
+      "root": 48,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -2.249
+    },
+    {
+      "file": "Dusk Loom/052 001 1.wav",
+      "root": 52,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -3.846
+    },
+    {
+      "file": "Dusk Loom/052 079 1.wav",
+      "root": 52,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -2.021
+    },
+    {
+      "file": "Dusk Loom/056 001 1.wav",
+      "root": 56,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -3.621
+    },
+    {
+      "file": "Dusk Loom/056 079 1.wav",
+      "root": 56,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -1.787
+    },
+    {
+      "file": "Dusk Loom/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -4.352
+    },
+    {
+      "file": "Dusk Loom/060 079 1.wav",
+      "root": 60,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -2.029
+    },
+    {
+      "file": "Dusk Loom/064 001 1.wav",
+      "root": 64,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -4.575
+    },
+    {
+      "file": "Dusk Loom/064 079 1.wav",
+      "root": 64,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -2.906
+    },
+    {
+      "file": "Dusk Loom/068 001 1.wav",
+      "root": 68,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -4.721
+    },
+    {
+      "file": "Dusk Loom/068 079 1.wav",
+      "root": 68,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -3.869
+    },
+    {
+      "file": "Dusk Loom/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -4.555
+    },
+    {
+      "file": "Dusk Loom/072 079 1.wav",
+      "root": 72,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -3.998
+    },
+    {
+      "file": "Dusk Loom/076 001 1.wav",
+      "root": 76,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -5.378
+    },
+    {
+      "file": "Dusk Loom/076 079 1.wav",
+      "root": 76,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -4.261
+    },
+    {
+      "file": "Dusk Loom/080 001 1.wav",
+      "root": 80,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -4.85
+    },
+    {
+      "file": "Dusk Loom/080 079 1.wav",
+      "root": 80,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -4.167
+    },
+    {
+      "file": "Dusk Loom/084 001 1.wav",
+      "root": 84,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -4.786
+    },
+    {
+      "file": "Dusk Loom/084 079 1.wav",
+      "root": 84,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -3.909
+    }
+  ]
+}

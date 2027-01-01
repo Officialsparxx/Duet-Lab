@@ -1,0 +1,174 @@
+{
+  "duetmap": 1,
+  "name": "Velcro",
+  "zones": [
+    {
+      "file": "Wide Awake/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": 0.59
+    },
+    {
+      "file": "Wide Awake/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": 1.789
+    },
+    {
+      "file": "Wide Awake/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": 2.295
+    },
+    {
+      "file": "Wide Awake/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": 1.65
+    },
+    {
+      "file": "Wide Awake/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": 2.559
+    },
+    {
+      "file": "Wide Awake/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": 3.716
+    },
+    {
+      "file": "Wide Awake/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": 4.835
+    },
+    {
+      "file": "Wide Awake/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": 4.253
+    },
+    {
+      "file": "Pillow Talk/036 076 1.wav",
+      "root": 36,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -1.082
+    },
+    {
+      "file": "Pillow Talk/043 076 1.wav",
+      "root": 43,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -2.111
+    },
+    {
+      "file": "Pillow Talk/048 076 1.wav",
+      "root": 48,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -2.338
+    },
+    {
+      "file": "Pillow Talk/055 076 1.wav",
+      "root": 55,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -1.429
+    },
+    {
+      "file": "Pillow Talk/060 076 1.wav",
+      "root": 60,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": 0.305
+    },
+    {
+      "file": "Pillow Talk/067 076 1.wav",
+      "root": 67,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": 1.351
+    },
+    {
+      "file": "Pillow Talk/072 076 1.wav",
+      "root": 72,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": 2.74
+    },
+    {
+      "file": "Pillow Talk/079 076 1.wav",
+      "root": 79,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": 3.762
+    },
+    {
+      "file": "Grand Prix/036 076 1.wav",
+      "root": 36,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -2.196
+    },
+    {
+      "file": "Grand Prix/043 076 1.wav",
+      "root": 43,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -3.115
+    },
+    {
+      "file": "Grand Prix/048 076 1.wav",
+      "root": 48,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -1.984
+    },
+    {
+      "file": "Grand Prix/055 076 1.wav",
+      "root": 55,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -2.904
+    },
+    {
+      "file": "Grand Prix/060 076 1.wav",
+      "root": 60,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -2.199
+    },
+    {
+      "file": "Grand Prix/067 076 1.wav",
+      "root": 67,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -3.682
+    },
+    {
+      "file": "Grand Prix/072 076 1.wav",
+      "root": 72,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.772
+    },
+    {
+      "file": "Grand Prix/079 076 1.wav",
+      "root": 79,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -0.553
+    }
+  ]
+}

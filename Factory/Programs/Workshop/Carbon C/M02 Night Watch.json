@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / M02 Night Watch",
+  "description": "Melodic · C4. A low felt strike with a dark rolling hum. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/Melodic/M02 Night Watch - C4.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

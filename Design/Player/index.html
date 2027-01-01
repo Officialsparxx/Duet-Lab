@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Wildcards · Duet Lab</title>
+<style>/*DESK_STYLE*/</style>
+</head>
+<body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute">
+<defs>
+<symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3.7a1.3 1.3 0 0 1 2-.98l12.2 8.17a1.29 1.29 0 0 1 0 2.17L8 21.23a1.3 1.3 0 0 1-2-1.07z"/></symbol>
+<symbol id="i-stop" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" fill="currentColor" rx="2"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2.5 2.9 6.22 6.86.85-5.08 4.76 1.29 6.81L12 17.78l-6 3.36 1.3-6.81-5.08-4.76 6.88-.85Z"/></symbol>
+<symbol id="i-prev" viewBox="0 0 24 24"><path d="M6 5v14m13-14L9 12l10 7Z" fill="currentColor"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="M18 5v14M5 5l10 7-10 7Z" fill="currentColor"/></symbol>
+<symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M3 6h2.4C10 6 14 18 18.6 18H21m-3-3 3 3-3 3M3 18h2.4c2.3 0 3.7-2.3 5-4.1M14 9c1.42-1.83 2.5-3 4.6-3H21m-3-3 3 3-3 3"/></symbol>
+<symbol id="i-repeat" viewBox="0 0 24 24"><path d="m15 2 4 4-4 4M19 6H8a5 5 0 0 0-5 5v2m6 9-4-4 4-4m-4 4h11a5 5 0 0 0 5-5v-2"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12m0-12L6 18"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="m16 3 5 5-5 4-.5 4-1.5 1.5-7.5-7.5L8 8.5l4-.5ZM3 21l7.2-7.2"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5a2 2 0 0 0-2-2H6a3 3 0 0 0-3 3v7a2 2 0 0 0 2 2"/></symbol>
+<symbol id="i-find" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/></symbol>
+<symbol id="i-wave" viewBox="0 0 24 24"><path d="M2 12h3l3-8 4 16 3-12 2 8 2-4h3"/></symbol>
+<symbol id="i-volume" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zm13 0a5 5 0 0 1 0 6m2-9a8 8 0 0 1 0 12"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/></symbol>
+</defs></svg>
+<header>
+  <div class="logo"><svg viewBox="0 0 42 36" aria-hidden="true"><path d="M3 18h2m4-7v14m6-22v30m6-24v18m6-23v28m6-20v12m4-6h2"/></svg><b>Duet</b><em>LAB</em></div>
+  <span class="pipe"></span><h1>Wildcards</h1><span class="edition mono">01</span>
+  <div class="stretch"></div>
+  <span class="artist">Sound library</span>
+  <label class="gain"><svg><use href="#i-volume"/></svg><input id="volume" aria-label="Playback volume" type="range" min="0" max="100" value="70"></label>
+  <button id="help" class="icon" title="Shortcuts and guide (?)" aria-label="Shortcuts and guide"><svg><use href="#i-info"/></svg></button>
+</header>
+<main>
+  <aside>
+    <nav id="tabs" aria-label="Collection">
+      <button data-tab="picks">Picks <small>36</small></button>
+      <button data-tab="all">All <small>987</small></button>
+      <button data-tab="faves">Stars <small id="likedCount">0</small></button>
+      <button data-tab="rack">Rack <small>99</small></button>
+    </nav>
+    <div class="tools">
+      <label class="finder"><svg><use href="#i-find"/></svg><input id="query" type="search" aria-label="Search sounds" placeholder="Search names, layers, textures…" autocomplete="off" spellcheck="false"><kbd>/</kbd></label>
+      <div class="options"><select id="family" aria-label="Filter by family"></select><select id="tone" aria-label="Filter by synthesis or effect"></select></div>
+    </div>
+    <div class="line"><span class="mono" id="result"></span><button class="textButton" id="order">Sort A–Z</button></div>
+    <div class="scroll" id="list" aria-label="Sounds"></div>
+    <div class="foot"><button class="textButton" id="export"><svg><use href="#i-download"/></svg>Save stars</button><button class="textButton" id="import">Import</button><input type="file" hidden id="files" accept=".txt,.json"><button class="textButton" id="recent">Recent</button></div>
+  </aside>
+  <section id="deck" aria-label="Now selected">
+    <div class="hero">
+      <div class="brow">
+        <span id="section" class="mono"></span><span id="serial" class="mono"></span>
+        <button id="copy" class="icon" title="Copy preset name" aria-label="Copy preset name"><svg><use href="#i-copy"/></svg></button>
+        <button id="star" class="icon star" title="Toggle star (F)" aria-label="Toggle star"><svg><use href="#i-star"/></svg></button>
+      </div>
+      <h2 id="title"></h2>
+      <p id="notes"></p>
+      <div id="labels" class="labels"></div>
+    </div>
+    <div id="panel">
+      <div class="strip"><span id="takeName" class="mono"></span><div class="stretch"></div><span id="time" class="mono">0.00 s</span></div>
+      <div class="screen"><canvas id="wave" role="img" aria-label="Stereo waveform"></canvas>
+        <button class="scrub" id="seek" aria-label="Click to play from this position"></button></div>
+      <div class="controls">
+        <button class="icon" id="shuffle" aria-label="Shuffle" title="Random sound (R)"><svg><use href="#i-shuffle"/></svg></button>
+        <button class="icon" id="prev" aria-label="Previous" title="Previous (↑)"><svg><use href="#i-prev"/></svg></button>
+        <button class="icon" id="play" aria-label="Play or stop" title="Play or stop (Space)"><svg><use href="#i-play"/></svg></button>
+        <button class="icon" id="next" aria-label="Next" title="Next (↓)"><svg><use href="#i-next"/></svg></button>
+        <button class="icon" id="repeat" aria-label="Repeat preview" title="Repeat preview with a gap"><svg><use href="#i-repeat"/></svg></button>
+        <div class="stretch"></div>
+        <label class="toggle"><input id="match" type="checkbox" checked>Match levels</label>
+        <label class="toggle"><input id="roll" type="checkbox">Auto next</label>
+      </div>
+      <div id="variations" aria-label="Performance takes"></div>
+    </div>
+    <div class="inset">
+      <div class="sectionTitle"><span class="mono" id="sectionName">Layers</span><span id="engine" class="subtle"></span></div>
+      <div id="layers"></div>
+      <div id="lab" hidden>
+        <div class="sectionTitle"><span class="mono">Signal path</span><select id="input" aria-label="Source recording"></select></div>
+        <div class="route"><div id="path"></div><p id="fx"></p></div>
+        <div id="related"></div>
+      </div>
+    </div>
+    <div class="compare">
+      <button id="pin" class="textButton"><svg><use href="#i-pin"/></svg>Pin A</button>
+      <button id="ab" class="textButton" disabled>Compare</button>
+      <div class="stretch"></div>
+      <a id="preset" href="#" download draggable="true"><svg><use href="#i-download"/></svg>Preset</a>
+      <a id="root" href="#" download draggable="true">C WAV</a>
+      <a id="wav" href="#" download draggable="true">Note WAV</a>
+    </div>
+  </section>
+</main>
+<footer><span id="status" role="status">Ready</span><span class="stretch"></span><span class="keys"><kbd>↑</kbd><kbd>↓</kbd> Browse <kbd>Space</kbd> Play <kbd>F</kbd> Star <kbd>?</kbd> Help</span></footer>
+<dialog id="guide">
+  <div class="row"><h3>Play Wildcards</h3><button class="icon" id="close" aria-label="Close"><svg><use href="#i-close"/></svg></button></div>
+  <p>All of these are single notes recorded through Duet Synth at 48 kHz. The previews use 144 BPM. The files play locally without an account.</p>
+  <p><b>In FL</b> · Open Duet Synth, choose My presets and search Wildcards or copy the patch name here. Version 0.7.1 adds Wildcards and Wildcards picks under the source menu.</p>
+  <p><b>Try a sound</b> · Click a row or use ↑ ↓. Press 1–6 to compare alternate takes. Use Space to play or stop, R to shuffle, F to star, / to search, Esc to stop or clear the search.</p>
+  <p><b>Compare</b> · Press P to pin the current take. Try another, then press A or B to replay either without losing your place. Press P on the pinned take to clear it. Match levels approximates the same perceived level across patches while preserving velocity response.</p>
+  <p><b>Rack</b> · Raw is the signal before its named chain. Rack is the return. A finished preset can use a different root, a blend, resampling, or several layers. Select any available source to trace it. Duet Rack FX → Recall opens the editable chain on the studio PC.</p>
+  <p><b>Files</b> · C WAV is a fresh 24-bit take on a C key with a root tag and more room for the release. Note WAV is the main take at the suggested pitch. Raw and Rack link to gain-adjusted copies. Some 32-bit float masters in Studio exceed 0 dBFS. Keep the D drive sources for downloaded presets and 0.7.0 projects. The factory bank in 0.7.1 is portable.</p>
+  <p><b>Stars</b> · This player stores stars in this browser, separately from Duet. Save stars writes a text file that can be imported later or sent to the studio. Keep the Data folder next to this page.</p>
+</dialog>
+<noscript>This local player needs JavaScript. The Notes and Studio folders also contain WAVs you can audition directly.</noscript>
+<script id="manifest" type="application/json">/*MANIFEST*/</script>
+<script>/*DESK_APP*/</script>
+</body>
+</html>

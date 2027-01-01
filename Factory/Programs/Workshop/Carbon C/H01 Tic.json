@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / H01 Tic",
+  "description": "Hats · Unpitched. A centered closed tick with a dry, grainy tip. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/Hats/H01 Tic.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

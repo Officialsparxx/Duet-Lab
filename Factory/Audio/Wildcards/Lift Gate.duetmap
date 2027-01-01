@@ -1,0 +1,246 @@
+{
+  "duetmap": 1,
+  "name": "Lift Gate",
+  "zones": [
+    {
+      "file": "Thin Air/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -0.316,
+      "loopStart": 38176,
+      "loopEnd": 100143,
+      "xfade": 12064
+    },
+    {
+      "file": "Thin Air/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -1.248,
+      "loopStart": 38176,
+      "loopEnd": 102486,
+      "xfade": 12064
+    },
+    {
+      "file": "Thin Air/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -2.022,
+      "loopStart": 38176,
+      "loopEnd": 90358,
+      "xfade": 12064
+    },
+    {
+      "file": "Thin Air/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -2.504,
+      "loopStart": 38176,
+      "loopEnd": 98241,
+      "xfade": 12064
+    },
+    {
+      "file": "Thin Air/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -1.669,
+      "loopStart": 38176,
+      "loopEnd": 91582,
+      "xfade": 12064
+    },
+    {
+      "file": "Thin Air/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -2.291,
+      "loopStart": 38176,
+      "loopEnd": 90485,
+      "xfade": 12064
+    },
+    {
+      "file": "Thin Air/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -1.112,
+      "loopStart": 38176,
+      "loopEnd": 99776,
+      "xfade": 12064
+    },
+    {
+      "file": "Thin Air/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -0.576,
+      "loopStart": 38176,
+      "loopEnd": 102486,
+      "xfade": 12064
+    },
+    {
+      "file": "Frost Line/036 001 1.wav",
+      "root": 36,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -1.734,
+      "loopStart": 35840,
+      "loopEnd": 87497,
+      "xfade": 10560
+    },
+    {
+      "file": "Frost Line/043 001 1.wav",
+      "root": 43,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -0.704,
+      "loopStart": 35840,
+      "loopEnd": 100605,
+      "xfade": 10560
+    },
+    {
+      "file": "Frost Line/048 001 1.wav",
+      "root": 48,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -2.764,
+      "loopStart": 35840,
+      "loopEnd": 89209,
+      "xfade": 10560
+    },
+    {
+      "file": "Frost Line/055 001 1.wav",
+      "root": 55,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -2.744,
+      "loopStart": 35840,
+      "loopEnd": 93747,
+      "xfade": 10560
+    },
+    {
+      "file": "Frost Line/060 001 1.wav",
+      "root": 60,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -1.77,
+      "loopStart": 35840,
+      "loopEnd": 100462,
+      "xfade": 10560
+    },
+    {
+      "file": "Frost Line/067 001 1.wav",
+      "root": 67,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -0.71,
+      "loopStart": 35840,
+      "loopEnd": 88360,
+      "xfade": 10560
+    },
+    {
+      "file": "Frost Line/072 001 1.wav",
+      "root": 72,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -0.9,
+      "loopStart": 35840,
+      "loopEnd": 99483,
+      "xfade": 10560
+    },
+    {
+      "file": "Frost Line/079 001 1.wav",
+      "root": 79,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": 0.924,
+      "loopStart": 35840,
+      "loopEnd": 100441,
+      "xfade": 10560
+    },
+    {
+      "file": "Spinning Top/036 001 1.wav",
+      "root": 36,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 1.778,
+      "loopStart": 30816,
+      "loopEnd": 92623,
+      "xfade": 11904
+    },
+    {
+      "file": "Spinning Top/043 001 1.wav",
+      "root": 43,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 1.029,
+      "loopStart": 30816,
+      "loopEnd": 97904,
+      "xfade": 11904
+    },
+    {
+      "file": "Spinning Top/048 001 1.wav",
+      "root": 48,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -0.447,
+      "loopStart": 30816,
+      "loopEnd": 93113,
+      "xfade": 11904
+    },
+    {
+      "file": "Spinning Top/055 001 1.wav",
+      "root": 55,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 1.396,
+      "loopStart": 30816,
+      "loopEnd": 93333,
+      "xfade": 11904
+    },
+    {
+      "file": "Spinning Top/060 001 1.wav",
+      "root": 60,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -0.598,
+      "loopStart": 30816,
+      "loopEnd": 94213,
+      "xfade": 11904
+    },
+    {
+      "file": "Spinning Top/067 001 1.wav",
+      "root": 67,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -2.133,
+      "loopStart": 30816,
+      "loopEnd": 105170,
+      "xfade": 11904
+    },
+    {
+      "file": "Spinning Top/072 001 1.wav",
+      "root": 72,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -0.908,
+      "loopStart": 30816,
+      "loopEnd": 105588,
+      "xfade": 11904
+    },
+    {
+      "file": "Spinning Top/079 001 1.wav",
+      "root": 79,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -2.283,
+      "loopStart": 30816,
+      "loopEnd": 92802,
+      "xfade": 11904
+    }
+  ]
+}

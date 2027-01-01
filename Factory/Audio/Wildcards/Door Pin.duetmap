@@ -1,0 +1,62 @@
+{
+  "duetmap": 1,
+  "name": "Door Pin",
+  "zones": [
+    {
+      "file": "Door Pin/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.933
+    },
+    {
+      "file": "Door Pin/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -5.173
+    },
+    {
+      "file": "Door Pin/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.381
+    },
+    {
+      "file": "Door Pin/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -4.225
+    },
+    {
+      "file": "Door Pin/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -4.523
+    },
+    {
+      "file": "Door Pin/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.571
+    },
+    {
+      "file": "Door Pin/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.068
+    },
+    {
+      "file": "Door Pin/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.554
+    }
+  ]
+}

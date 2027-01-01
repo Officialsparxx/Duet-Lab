@@ -1,0 +1,188 @@
+{
+  "duetmap": 1,
+  "name": "Silk Tie",
+  "zones": [
+    {
+      "file": "Silk Tie/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -3.213
+    },
+    {
+      "file": "Silk Tie/036 079 1.wav",
+      "root": 36,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -3.801
+    },
+    {
+      "file": "Silk Tie/040 001 1.wav",
+      "root": 40,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -4.117
+    },
+    {
+      "file": "Silk Tie/040 079 1.wav",
+      "root": 40,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -4.028
+    },
+    {
+      "file": "Silk Tie/044 001 1.wav",
+      "root": 44,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -3.075
+    },
+    {
+      "file": "Silk Tie/044 079 1.wav",
+      "root": 44,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -2.981
+    },
+    {
+      "file": "Silk Tie/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -3.242
+    },
+    {
+      "file": "Silk Tie/048 079 1.wav",
+      "root": 48,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -3.411
+    },
+    {
+      "file": "Silk Tie/052 001 1.wav",
+      "root": 52,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -3.643
+    },
+    {
+      "file": "Silk Tie/052 079 1.wav",
+      "root": 52,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -3.811
+    },
+    {
+      "file": "Silk Tie/056 001 1.wav",
+      "root": 56,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -4.448
+    },
+    {
+      "file": "Silk Tie/056 079 1.wav",
+      "root": 56,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -3.94
+    },
+    {
+      "file": "Silk Tie/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -4.044
+    },
+    {
+      "file": "Silk Tie/060 079 1.wav",
+      "root": 60,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -3.776
+    },
+    {
+      "file": "Silk Tie/064 001 1.wav",
+      "root": 64,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -2.689
+    },
+    {
+      "file": "Silk Tie/064 079 1.wav",
+      "root": 64,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -3.182
+    },
+    {
+      "file": "Silk Tie/068 001 1.wav",
+      "root": 68,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -3.733
+    },
+    {
+      "file": "Silk Tie/068 079 1.wav",
+      "root": 68,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -3.048
+    },
+    {
+      "file": "Silk Tie/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -4.651
+    },
+    {
+      "file": "Silk Tie/072 079 1.wav",
+      "root": 72,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -4.613
+    },
+    {
+      "file": "Silk Tie/076 001 1.wav",
+      "root": 76,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -3.532
+    },
+    {
+      "file": "Silk Tie/076 079 1.wav",
+      "root": 76,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -3.549
+    },
+    {
+      "file": "Silk Tie/080 001 1.wav",
+      "root": 80,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -4.746
+    },
+    {
+      "file": "Silk Tie/080 079 1.wav",
+      "root": 80,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -4.249
+    },
+    {
+      "file": "Silk Tie/084 001 1.wav",
+      "root": 84,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -5.25
+    },
+    {
+      "file": "Silk Tie/084 079 1.wav",
+      "root": 84,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -2.768
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "duetmap": 1,
+  "name": "Pocket Change",
+  "zones": [
+    {
+      "file": "Pocket Change/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.647
+    },
+    {
+      "file": "Pocket Change/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.308
+    },
+    {
+      "file": "Pocket Change/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.653
+    },
+    {
+      "file": "Pocket Change/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.725
+    },
+    {
+      "file": "Pocket Change/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.935
+    },
+    {
+      "file": "Pocket Change/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.409
+    },
+    {
+      "file": "Pocket Change/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.148
+    },
+    {
+      "file": "Pocket Change/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.074
+    }
+  ]
+}

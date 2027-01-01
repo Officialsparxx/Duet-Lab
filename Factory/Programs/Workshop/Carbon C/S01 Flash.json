@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / S01 Flash",
+  "description": "Snares · C4. Hard center with a bright burst of wire. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/Snares/S01 Flash - C4.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

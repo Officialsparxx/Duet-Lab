@@ -1,0 +1,96 @@
+{
+  "duetmap": 1,
+  "name": "Side Chapel",
+  "zones": [
+    {
+      "file": "Side Chapel/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.746,
+      "loopStart": 40320,
+      "loopEnd": 157244,
+      "xfade": 10512
+    },
+    {
+      "file": "Side Chapel/042 001 1.wav",
+      "root": 42,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.464,
+      "loopStart": 40320,
+      "loopEnd": 157212,
+      "xfade": 10512
+    },
+    {
+      "file": "Side Chapel/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.878,
+      "loopStart": 40320,
+      "loopEnd": 164582,
+      "xfade": 10512
+    },
+    {
+      "file": "Side Chapel/054 001 1.wav",
+      "root": 54,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.399,
+      "loopStart": 40320,
+      "loopEnd": 170964,
+      "xfade": 10512
+    },
+    {
+      "file": "Side Chapel/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.635,
+      "loopStart": 40320,
+      "loopEnd": 176141,
+      "xfade": 10512
+    },
+    {
+      "file": "Side Chapel/066 001 1.wav",
+      "root": 66,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.007,
+      "loopStart": 40320,
+      "loopEnd": 170834,
+      "xfade": 10512
+    },
+    {
+      "file": "Side Chapel/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -4.077,
+      "loopStart": 40320,
+      "loopEnd": 176233,
+      "xfade": 10512
+    },
+    {
+      "file": "Side Chapel/078 001 1.wav",
+      "root": 78,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.996,
+      "loopStart": 40320,
+      "loopEnd": 167591,
+      "xfade": 10512
+    },
+    {
+      "file": "Side Chapel/084 001 1.wav",
+      "root": 84,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -4.281,
+      "loopStart": 40320,
+      "loopEnd": 175912,
+      "xfade": 10512
+    }
+  ]
+}

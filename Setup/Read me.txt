@@ -1,0 +1,37 @@
+DUET SYNTH  0.7.1     /     WILDCARDS
+Windows x64 VST3 · Local development build
+
+Close FL Studio and any other host before running Install Duet Synth.exe.
+Windows requests administrator access to the system VST3 folder. The build
+is unsigned. Check SHA256.txt against the copy you trust before installing.
+
+Setup installs one file.
+  %CommonProgramFiles%\VST3\Duet Synth.vst3
+
+The synthesizer includes the audio and the factory presets in that file.
+On a new PC, scan VST3 plug-ins in your DAW. In Duet, open Library, select
+Wildcards and choose a family. The wheel (MIDI CC 1) changes the timbre.
+Hold Pulses across the beat to hear them move. The keys play your pitches.
+
+The audio from effects used in sound design is baked into the recordings.
+No Waves license, Duet Rack, Internet access or D drive is required to play
+the factory sounds. Personal WAV imports and non-factory projects may still
+refer to other files. Keep those folders, especially on your production PC.
+Duet Insert, Duet Rack and your user presets are left in place.
+
+For the verified 0.7.0 build, setup keeps Duet Synth.v0.7.0.bak in the same
+directory. To roll back, close every host and run the following in PowerShell
+from this folder.
+  & '.\Install Duet Synth.exe' /restore
+
+On a first install there is no old file to restore. To remove a first install,
+close your hosts and remove only the Duet Synth.vst3 file above. The separate
+VST3 folder here is a portable copy of the same module. Do not install it a
+second time. Avoid pointing FL's scanner at backup and review folders.
+
+A different build or a directory-style VST3 at that location is preserved.
+Setup refuses to overwrite unrecognized files. Do not remove a backup if an
+update is interrupted. Inspect the reported file locations before retrying.
+
+See Notices and https://github.com/Officialsparxx/Duet-Lab for sources and build instructions.
+Keep the matching source and license notices with any redistribution.

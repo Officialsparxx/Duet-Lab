@@ -1,0 +1,188 @@
+{
+  "duetmap": 1,
+  "name": "Side Eye",
+  "zones": [
+    {
+      "file": "Side Eye/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": 1.29
+    },
+    {
+      "file": "Side Eye/036 079 1.wav",
+      "root": 36,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 2.462
+    },
+    {
+      "file": "Side Eye/040 001 1.wav",
+      "root": 40,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": 1.357
+    },
+    {
+      "file": "Side Eye/040 079 1.wav",
+      "root": 40,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 0.278
+    },
+    {
+      "file": "Side Eye/044 001 1.wav",
+      "root": 44,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": 1.542
+    },
+    {
+      "file": "Side Eye/044 079 1.wav",
+      "root": 44,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 0.375
+    },
+    {
+      "file": "Side Eye/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": 1.883
+    },
+    {
+      "file": "Side Eye/048 079 1.wav",
+      "root": 48,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 0.423
+    },
+    {
+      "file": "Side Eye/052 001 1.wav",
+      "root": 52,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": 2.529
+    },
+    {
+      "file": "Side Eye/052 079 1.wav",
+      "root": 52,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 2.637
+    },
+    {
+      "file": "Side Eye/056 001 1.wav",
+      "root": 56,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": 1.02
+    },
+    {
+      "file": "Side Eye/056 079 1.wav",
+      "root": 56,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 0.567
+    },
+    {
+      "file": "Side Eye/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": 2.179
+    },
+    {
+      "file": "Side Eye/060 079 1.wav",
+      "root": 60,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 0.463
+    },
+    {
+      "file": "Side Eye/064 001 1.wav",
+      "root": 64,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": 0.337
+    },
+    {
+      "file": "Side Eye/064 079 1.wav",
+      "root": 64,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 1.333
+    },
+    {
+      "file": "Side Eye/068 001 1.wav",
+      "root": 68,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": 0.379
+    },
+    {
+      "file": "Side Eye/068 079 1.wav",
+      "root": 68,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 0.611
+    },
+    {
+      "file": "Side Eye/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": 1.817
+    },
+    {
+      "file": "Side Eye/072 079 1.wav",
+      "root": 72,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 2.945
+    },
+    {
+      "file": "Side Eye/076 001 1.wav",
+      "root": 76,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": 2.101
+    },
+    {
+      "file": "Side Eye/076 079 1.wav",
+      "root": 76,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 2.101
+    },
+    {
+      "file": "Side Eye/080 001 1.wav",
+      "root": 80,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": 4.162
+    },
+    {
+      "file": "Side Eye/080 079 1.wav",
+      "root": 80,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 2.487
+    },
+    {
+      "file": "Side Eye/084 001 1.wav",
+      "root": 84,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": 2.012
+    },
+    {
+      "file": "Side Eye/084 079 1.wav",
+      "root": 84,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 2.984
+    }
+  ]
+}

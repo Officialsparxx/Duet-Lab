@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / B12 After Hours",
+  "description": "808s · C1. Dense C with a longer hold. Play MIDI 60 for the original recording. For the editable synth, search Carbon C / After Hours.",
+  "oneShotFile": "factory:Carbon C/808s/B12 After Hours - C1.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

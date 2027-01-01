@@ -1,0 +1,188 @@
+{
+  "duetmap": 1,
+  "name": "Moth Bite",
+  "zones": [
+    {
+      "file": "Moth Bite/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -3.628
+    },
+    {
+      "file": "Moth Bite/036 079 1.wav",
+      "root": 36,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -3.061
+    },
+    {
+      "file": "Moth Bite/040 001 1.wav",
+      "root": 40,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -3.189
+    },
+    {
+      "file": "Moth Bite/040 079 1.wav",
+      "root": 40,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -2.377
+    },
+    {
+      "file": "Moth Bite/044 001 1.wav",
+      "root": 44,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -2.516
+    },
+    {
+      "file": "Moth Bite/044 079 1.wav",
+      "root": 44,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -1.495
+    },
+    {
+      "file": "Moth Bite/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -1.809
+    },
+    {
+      "file": "Moth Bite/048 079 1.wav",
+      "root": 48,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -0.848
+    },
+    {
+      "file": "Moth Bite/052 001 1.wav",
+      "root": 52,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -1.783
+    },
+    {
+      "file": "Moth Bite/052 079 1.wav",
+      "root": 52,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -1.05
+    },
+    {
+      "file": "Moth Bite/056 001 1.wav",
+      "root": 56,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -1.247
+    },
+    {
+      "file": "Moth Bite/056 079 1.wav",
+      "root": 56,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -0.705
+    },
+    {
+      "file": "Moth Bite/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -1.981
+    },
+    {
+      "file": "Moth Bite/060 079 1.wav",
+      "root": 60,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -1.859
+    },
+    {
+      "file": "Moth Bite/064 001 1.wav",
+      "root": 64,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -2.714
+    },
+    {
+      "file": "Moth Bite/064 079 1.wav",
+      "root": 64,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -2.483
+    },
+    {
+      "file": "Moth Bite/068 001 1.wav",
+      "root": 68,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -2.07
+    },
+    {
+      "file": "Moth Bite/068 079 1.wav",
+      "root": 68,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -2.58
+    },
+    {
+      "file": "Moth Bite/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -2.662
+    },
+    {
+      "file": "Moth Bite/072 079 1.wav",
+      "root": 72,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -3.475
+    },
+    {
+      "file": "Moth Bite/076 001 1.wav",
+      "root": 76,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -3.712
+    },
+    {
+      "file": "Moth Bite/076 079 1.wav",
+      "root": 76,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -3.957
+    },
+    {
+      "file": "Moth Bite/080 001 1.wav",
+      "root": 80,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -4.13
+    },
+    {
+      "file": "Moth Bite/080 079 1.wav",
+      "root": 80,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -3.543
+    },
+    {
+      "file": "Moth Bite/084 001 1.wav",
+      "root": 84,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -3.966
+    },
+    {
+      "file": "Moth Bite/084 079 1.wav",
+      "root": 84,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -4.011
+    }
+  ]
+}

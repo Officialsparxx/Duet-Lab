@@ -1,0 +1,5 @@
+241 RCDATA "@CMAKE_CURRENT_SOURCE_DIR@/layer/bank/Bank.bin"
+242 RCDATA "@CMAKE_CURRENT_SOURCE_DIR@/layer/kitbank/Kit.bin"
+243 RCDATA "@CMAKE_CURRENT_SOURCE_DIR@/studio/Studio.bin"
+244 RCDATA "@CMAKE_CURRENT_SOURCE_DIR@/banks05/Sessions.bin"
+#include "@CMAKE_CURRENT_SOURCE_DIR@/generated/Library.rcinc"

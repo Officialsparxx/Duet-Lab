@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / C02 Hard Cash",
+  "description": "Claps · Unpitched. A close attack with a low palm note and a wider last slap. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/Claps/C02 Hard Cash.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

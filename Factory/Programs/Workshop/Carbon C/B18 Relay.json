@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / B18 Relay",
+  "description": "808s · C1. A hard push and a pitched metallic edge that closes down to a nearly clean hum. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/808s/B18 Relay - C1.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

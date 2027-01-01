@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / S03 Paper Cut",
+  "description": "Snares · C4. Wide papery snap with a dry stop. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/Snares/S03 Paper Cut - C4.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

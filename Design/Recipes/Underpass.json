@@ -1,0 +1,40 @@
+[
+  {
+    "name": "MannyM Distortion Stereo",
+    "controls": {
+      "Input": 0.475,
+      "Direct LVL": 0.887,
+      "Drive": 0.628,
+      "Dist LVL": 0.547,
+      "Mid": 0.573,
+      "Mid Freq": 0.296,
+      "LP": 0.49,
+      "Treble": 0.204,
+      "Output": 0.443
+    }
+  },
+  {
+    "name": "Focusrite Red 3 Compressor",
+    "controls": {
+      "InputGain": 0.557,
+      "Threshold": 0.674,
+      "Attack": 0.307,
+      "Ratio": 0.226,
+      "AutoRelease": 1,
+      "Blend": 0.471
+    }
+  },
+  {
+    "name": "Tape Color",
+    "controls": {
+      "Drive": 0.183,
+      "Mix": 0.52,
+      "Apply Speaker": 0,
+      "Apply Texture": 0,
+      "Noise Gain": 0,
+      "Thickness": 0.063,
+      "Wow Depth": 0.009,
+      "Output Pad": 0.493
+    }
+  }
+]

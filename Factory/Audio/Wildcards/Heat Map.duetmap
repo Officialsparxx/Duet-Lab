@@ -1,0 +1,96 @@
+{
+  "duetmap": 1,
+  "name": "Heat Map",
+  "zones": [
+    {
+      "file": "Heat Map/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.713,
+      "loopStart": 40320,
+      "loopEnd": 177058,
+      "xfade": 10512
+    },
+    {
+      "file": "Heat Map/042 001 1.wav",
+      "root": 42,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.072,
+      "loopStart": 40320,
+      "loopEnd": 172780,
+      "xfade": 10512
+    },
+    {
+      "file": "Heat Map/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.881,
+      "loopStart": 40320,
+      "loopEnd": 177792,
+      "xfade": 10512
+    },
+    {
+      "file": "Heat Map/054 001 1.wav",
+      "root": 54,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.2,
+      "loopStart": 40320,
+      "loopEnd": 181342,
+      "xfade": 10512
+    },
+    {
+      "file": "Heat Map/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.364,
+      "loopStart": 40320,
+      "loopEnd": 162748,
+      "xfade": 10512
+    },
+    {
+      "file": "Heat Map/066 001 1.wav",
+      "root": 66,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.299,
+      "loopStart": 40320,
+      "loopEnd": 181602,
+      "xfade": 10512
+    },
+    {
+      "file": "Heat Map/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.357,
+      "loopStart": 40320,
+      "loopEnd": 171462,
+      "xfade": 10512
+    },
+    {
+      "file": "Heat Map/078 001 1.wav",
+      "root": 78,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.884,
+      "loopStart": 40320,
+      "loopEnd": 162790,
+      "xfade": 10512
+    },
+    {
+      "file": "Heat Map/084 001 1.wav",
+      "root": 84,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -4.478,
+      "loopStart": 40320,
+      "loopEnd": 181094,
+      "xfade": 10512
+    }
+  ]
+}

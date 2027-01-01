@@ -1,0 +1,30 @@
+# Build-local JUCE compatibility adjustment. On legacy WaveShells, asking for
+# every MIDI CC on a processor with no MIDI input takes tens of seconds.
+# Keep JUCE's full mapping path on instruments and all other vendors.
+function(duet_wave_fix target)
+    get_filename_component(modules "${CMAKE_CURRENT_FUNCTION_LIST_DIR}/../../JUCE/modules" ABSOLUTE)
+    set(header "juce_audio_processors_headless/format_types/juce_VST3PluginFormatImpl.h")
+    set(overlay "${CMAKE_CURRENT_BINARY_DIR}/wave-overlay")
+    set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${modules}/${header}")
+    file(READ "${modules}/${header}" body)
+    set(match "if (midiMapping != nullptr)\n            storedMidiMapping.storeMappings (*midiMapping);")
+    set(replacement "if (midiMapping != nullptr && (hasMidiInput || ! holder->module.getFile().getFileName().startsWithIgnoreCase (\"WaveShell\")))\n            storedMidiMapping.storeMappings (*midiMapping);")
+    string(REPLACE "${match}" "${replacement}" patched "${body}")
+    if(patched STREQUAL body)
+        message(FATAL_ERROR "Unexpected JUCE VST3 host implementation. Review WaveFix.cmake.")
+    endif()
+    set(dest "${overlay}/${header}")
+    if(NOT EXISTS "${dest}")
+        file(WRITE "${dest}" "${patched}")
+    else()
+        file(READ "${dest}" existing)
+        if(NOT existing STREQUAL patched)
+            file(WRITE "${dest}" "${patched}")
+        endif()
+    endif()
+    # Only recompile the audio processor modules that actually include this header.
+    foreach(module IN ITEMS juce_audio_processors juce_audio_processors_headless)
+        set_property(SOURCE "${modules}/${module}/${module}.cpp"
+                     TARGET_DIRECTORY ${target} APPEND PROPERTY INCLUDE_DIRECTORIES "${overlay}")
+    endforeach()
+endfunction()

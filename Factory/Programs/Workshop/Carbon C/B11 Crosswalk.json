@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / B11 Crosswalk",
+  "description": "808s · C1. Short C. Play MIDI 60 for the original recording. For the editable synth, search Carbon C / Crosswalk.",
+  "oneShotFile": "factory:Carbon C/808s/B11 Crosswalk - C1.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "duetmap": 1,
+  "name": "Fog Machine",
+  "zones": [
+    {
+      "file": "Rose Water/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -0.554,
+      "loopStart": 37312,
+      "loopEnd": 99421,
+      "xfade": 13184
+    },
+    {
+      "file": "Rose Water/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -0.556,
+      "loopStart": 37312,
+      "loopEnd": 111231,
+      "xfade": 13184
+    },
+    {
+      "file": "Rose Water/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -0.921,
+      "loopStart": 37312,
+      "loopEnd": 99666,
+      "xfade": 13184
+    },
+    {
+      "file": "Rose Water/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -2.021,
+      "loopStart": 37312,
+      "loopEnd": 106986,
+      "xfade": 13184
+    },
+    {
+      "file": "Rose Water/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -0.591,
+      "loopStart": 37312,
+      "loopEnd": 98442,
+      "xfade": 13184
+    },
+    {
+      "file": "Rose Water/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -1.187,
+      "loopStart": 37312,
+      "loopEnd": 110987,
+      "xfade": 13184
+    },
+    {
+      "file": "Rose Water/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -2.803,
+      "loopStart": 37312,
+      "loopEnd": 98259,
+      "xfade": 13184
+    },
+    {
+      "file": "Rose Water/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -1.422,
+      "loopStart": 37312,
+      "loopEnd": 102129,
+      "xfade": 13184
+    },
+    {
+      "file": "Curfew/036 001 1.wav",
+      "root": 36,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -3.895
+    },
+    {
+      "file": "Curfew/043 001 1.wav",
+      "root": 43,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -1.414
+    },
+    {
+      "file": "Curfew/048 001 1.wav",
+      "root": 48,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -3.677
+    },
+    {
+      "file": "Curfew/055 001 1.wav",
+      "root": 55,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -3.197
+    },
+    {
+      "file": "Curfew/060 001 1.wav",
+      "root": 60,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -2.572
+    },
+    {
+      "file": "Curfew/067 001 1.wav",
+      "root": 67,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -2.457
+    },
+    {
+      "file": "Curfew/072 001 1.wav",
+      "root": 72,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -1.654
+    },
+    {
+      "file": "Curfew/079 001 1.wav",
+      "root": 79,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -1.426
+    },
+    {
+      "file": "Red Thread/036 001 1.wav",
+      "root": 36,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -0.677,
+      "loopStart": 33504,
+      "loopEnd": 102645,
+      "xfade": 13856
+    },
+    {
+      "file": "Red Thread/043 001 1.wav",
+      "root": 43,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.376,
+      "loopStart": 33504,
+      "loopEnd": 102544,
+      "xfade": 13856
+    },
+    {
+      "file": "Red Thread/048 001 1.wav",
+      "root": 48,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.531,
+      "loopStart": 33504,
+      "loopEnd": 102890,
+      "xfade": 13856
+    },
+    {
+      "file": "Red Thread/055 001 1.wav",
+      "root": 55,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.538,
+      "loopStart": 33504,
+      "loopEnd": 102381,
+      "xfade": 13856
+    },
+    {
+      "file": "Red Thread/060 001 1.wav",
+      "root": 60,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.537,
+      "loopStart": 33504,
+      "loopEnd": 103012,
+      "xfade": 13856
+    },
+    {
+      "file": "Red Thread/067 001 1.wav",
+      "root": 67,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 1.517,
+      "loopStart": 33504,
+      "loopEnd": 105075,
+      "xfade": 13856
+    },
+    {
+      "file": "Red Thread/072 001 1.wav",
+      "root": 72,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 1.263,
+      "loopStart": 33504,
+      "loopEnd": 102584,
+      "xfade": 13856
+    },
+    {
+      "file": "Red Thread/079 001 1.wav",
+      "root": 79,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 1.856,
+      "loopStart": 33504,
+      "loopEnd": 102585,
+      "xfade": 13856
+    }
+  ]
+}

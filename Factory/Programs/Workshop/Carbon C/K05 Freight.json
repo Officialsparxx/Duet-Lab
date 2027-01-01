@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / K05 Freight",
+  "description": "Kicks · C1. Deep chest hit that hangs in the air. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/Kicks/K05 Freight - C1.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

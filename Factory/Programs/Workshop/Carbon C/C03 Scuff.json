@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / C03 Scuff",
+  "description": "Claps · Unpitched. A compact mono clap with a rough center and a fast cutoff. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/Claps/C03 Scuff.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

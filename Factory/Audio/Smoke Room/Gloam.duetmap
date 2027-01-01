@@ -1,0 +1,246 @@
+{
+  "duetmap": 1,
+  "name": "Gloam",
+  "zones": [
+    {
+      "file": "Gloam/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 72480,
+      "loopEnd": 256298,
+      "xfade": 32640
+    },
+    {
+      "file": "Gloam/036 081 1.wav",
+      "root": 36,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 72480,
+      "loopEnd": 256298,
+      "xfade": 32640
+    },
+    {
+      "file": "Gloam/040 001 1.wav",
+      "root": 40,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 72480,
+      "loopEnd": 275203,
+      "xfade": 32640
+    },
+    {
+      "file": "Gloam/040 081 1.wav",
+      "root": 40,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 72480,
+      "loopEnd": 259476,
+      "xfade": 32640
+    },
+    {
+      "file": "Gloam/044 001 1.wav",
+      "root": 44,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 72480,
+      "loopEnd": 275713,
+      "xfade": 32640
+    },
+    {
+      "file": "Gloam/044 081 1.wav",
+      "root": 44,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 72480,
+      "loopEnd": 275713,
+      "xfade": 32640
+    },
+    {
+      "file": "Gloam/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 72480,
+      "loopEnd": 265471,
+      "xfade": 32640
+    },
+    {
+      "file": "Gloam/048 081 1.wav",
+      "root": 48,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 72480,
+      "loopEnd": 262903,
+      "xfade": 32640
+    },
+    {
+      "file": "Gloam/052 001 1.wav",
+      "root": 52,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 72480,
+      "loopEnd": 275203,
+      "xfade": 32640
+    },
+    {
+      "file": "Gloam/052 081 1.wav",
+      "root": 52,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 72480,
+      "loopEnd": 257146,
+      "xfade": 32640
+    },
+    {
+      "file": "Gloam/056 001 1.wav",
+      "root": 56,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 72480,
+      "loopEnd": 275482,
+      "xfade": 32640
+    },
+    {
+      "file": "Gloam/056 081 1.wav",
+      "root": 56,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 72480,
+      "loopEnd": 267622,
+      "xfade": 32640
+    },
+    {
+      "file": "Gloam/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 72480,
+      "loopEnd": 256298,
+      "xfade": 32640
+    },
+    {
+      "file": "Gloam/060 081 1.wav",
+      "root": 60,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 72480,
+      "loopEnd": 263270,
+      "xfade": 32640
+    },
+    {
+      "file": "Gloam/064 001 1.wav",
+      "root": 64,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 72480,
+      "loopEnd": 261952,
+      "xfade": 32640
+    },
+    {
+      "file": "Gloam/064 081 1.wav",
+      "root": 64,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 72480,
+      "loopEnd": 266174,
+      "xfade": 32640
+    },
+    {
+      "file": "Gloam/068 001 1.wav",
+      "root": 68,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 72480,
+      "loopEnd": 258838,
+      "xfade": 32640
+    },
+    {
+      "file": "Gloam/068 081 1.wav",
+      "root": 68,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 72480,
+      "loopEnd": 261843,
+      "xfade": 32640
+    },
+    {
+      "file": "Gloam/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 72480,
+      "loopEnd": 256665,
+      "xfade": 32640
+    },
+    {
+      "file": "Gloam/072 081 1.wav",
+      "root": 72,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 72480,
+      "loopEnd": 271984,
+      "xfade": 32640
+    },
+    {
+      "file": "Gloam/076 001 1.wav",
+      "root": 76,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 72480,
+      "loopEnd": 266466,
+      "xfade": 32640
+    },
+    {
+      "file": "Gloam/076 081 1.wav",
+      "root": 76,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 72480,
+      "loopEnd": 260568,
+      "xfade": 32640
+    },
+    {
+      "file": "Gloam/080 001 1.wav",
+      "root": 80,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 72480,
+      "loopEnd": 266987,
+      "xfade": 32640
+    },
+    {
+      "file": "Gloam/080 081 1.wav",
+      "root": 80,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 72480,
+      "loopEnd": 267622,
+      "xfade": 32640
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / P02 Lantern",
+  "description": "Percussion · C6. A clear tube strike trailing into the distance. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/Percussion/P02 Lantern - C6.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

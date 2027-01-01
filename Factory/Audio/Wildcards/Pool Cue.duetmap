@@ -1,0 +1,188 @@
+{
+  "duetmap": 1,
+  "name": "Pool Cue",
+  "zones": [
+    {
+      "file": "Pool Cue/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": 0.301
+    },
+    {
+      "file": "Pool Cue/036 079 1.wav",
+      "root": 36,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -0.92
+    },
+    {
+      "file": "Pool Cue/040 001 1.wav",
+      "root": 40,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -1.452
+    },
+    {
+      "file": "Pool Cue/040 079 1.wav",
+      "root": 40,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 0.503
+    },
+    {
+      "file": "Pool Cue/044 001 1.wav",
+      "root": 44,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -0.327
+    },
+    {
+      "file": "Pool Cue/044 079 1.wav",
+      "root": 44,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -0.904
+    },
+    {
+      "file": "Pool Cue/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -2.303
+    },
+    {
+      "file": "Pool Cue/048 079 1.wav",
+      "root": 48,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -0.411
+    },
+    {
+      "file": "Pool Cue/052 001 1.wav",
+      "root": 52,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -1.472
+    },
+    {
+      "file": "Pool Cue/052 079 1.wav",
+      "root": 52,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -1.328
+    },
+    {
+      "file": "Pool Cue/056 001 1.wav",
+      "root": 56,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": 0.169
+    },
+    {
+      "file": "Pool Cue/056 079 1.wav",
+      "root": 56,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 0.4
+    },
+    {
+      "file": "Pool Cue/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -0.77
+    },
+    {
+      "file": "Pool Cue/060 079 1.wav",
+      "root": 60,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -1.486
+    },
+    {
+      "file": "Pool Cue/064 001 1.wav",
+      "root": 64,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -0.653
+    },
+    {
+      "file": "Pool Cue/064 079 1.wav",
+      "root": 64,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -1.786
+    },
+    {
+      "file": "Pool Cue/068 001 1.wav",
+      "root": 68,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -1.602
+    },
+    {
+      "file": "Pool Cue/068 079 1.wav",
+      "root": 68,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -1.171
+    },
+    {
+      "file": "Pool Cue/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": 0.369
+    },
+    {
+      "file": "Pool Cue/072 079 1.wav",
+      "root": 72,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -0.485
+    },
+    {
+      "file": "Pool Cue/076 001 1.wav",
+      "root": 76,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -2.092
+    },
+    {
+      "file": "Pool Cue/076 079 1.wav",
+      "root": 76,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -0.712
+    },
+    {
+      "file": "Pool Cue/080 001 1.wav",
+      "root": 80,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -1.09
+    },
+    {
+      "file": "Pool Cue/080 079 1.wav",
+      "root": 80,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -1.25
+    },
+    {
+      "file": "Pool Cue/084 001 1.wav",
+      "root": 84,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -0.586
+    },
+    {
+      "file": "Pool Cue/084 079 1.wav",
+      "root": 84,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -1.77
+    }
+  ]
+}

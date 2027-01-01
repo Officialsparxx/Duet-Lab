@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / B13 Blue Line",
+  "description": "808s · C1. Low C with a hard front and a grainy sustain. Play MIDI 60 for the original recording. For the editable synth, search Carbon C / Blue Line.",
+  "oneShotFile": "factory:Carbon C/808s/B13 Blue Line - C1.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

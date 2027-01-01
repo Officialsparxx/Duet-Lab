@@ -1,0 +1,286 @@
+{
+  "duetmap": 1,
+  "name": "Rift",
+  "zones": [
+    {
+      "file": "Rift/032 001 1.wav",
+      "root": 32,
+      "velLo": 1,
+      "velHi": 82,
+      "gainDb": 0.0,
+      "loopStart": 61920,
+      "loopEnd": 225636,
+      "xfade": 20400
+    },
+    {
+      "file": "Rift/032 083 1.wav",
+      "root": 32,
+      "velLo": 83,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 61920,
+      "loopEnd": 217315,
+      "xfade": 20400
+    },
+    {
+      "file": "Rift/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 82,
+      "gainDb": 0.0,
+      "loopStart": 61920,
+      "loopEnd": 227627,
+      "xfade": 20400
+    },
+    {
+      "file": "Rift/036 083 1.wav",
+      "root": 36,
+      "velLo": 83,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 61920,
+      "loopEnd": 226893,
+      "xfade": 20400
+    },
+    {
+      "file": "Rift/040 001 1.wav",
+      "root": 40,
+      "velLo": 1,
+      "velHi": 82,
+      "gainDb": 0.0,
+      "loopStart": 61920,
+      "loopEnd": 209882,
+      "xfade": 20400
+    },
+    {
+      "file": "Rift/040 083 1.wav",
+      "root": 40,
+      "velLo": 83,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 61920,
+      "loopEnd": 209882,
+      "xfade": 20400
+    },
+    {
+      "file": "Rift/044 001 1.wav",
+      "root": 44,
+      "velLo": 1,
+      "velHi": 82,
+      "gainDb": 0.0,
+      "loopStart": 61920,
+      "loopEnd": 227948,
+      "xfade": 20400
+    },
+    {
+      "file": "Rift/044 083 1.wav",
+      "root": 44,
+      "velLo": 83,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 61920,
+      "loopEnd": 227486,
+      "xfade": 20400
+    },
+    {
+      "file": "Rift/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 82,
+      "gainDb": 0.0,
+      "loopStart": 61920,
+      "loopEnd": 227627,
+      "xfade": 20400
+    },
+    {
+      "file": "Rift/048 083 1.wav",
+      "root": 48,
+      "velLo": 83,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 61920,
+      "loopEnd": 220288,
+      "xfade": 20400
+    },
+    {
+      "file": "Rift/052 001 1.wav",
+      "root": 52,
+      "velLo": 1,
+      "velHi": 82,
+      "gainDb": 0.0,
+      "loopStart": 61920,
+      "loopEnd": 227939,
+      "xfade": 20400
+    },
+    {
+      "file": "Rift/052 083 1.wav",
+      "root": 52,
+      "velLo": 83,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 61920,
+      "loopEnd": 209300,
+      "xfade": 20400
+    },
+    {
+      "file": "Rift/056 001 1.wav",
+      "root": 56,
+      "velLo": 1,
+      "velHi": 82,
+      "gainDb": 0.0,
+      "loopStart": 61920,
+      "loopEnd": 226792,
+      "xfade": 20400
+    },
+    {
+      "file": "Rift/056 083 1.wav",
+      "root": 56,
+      "velLo": 83,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 61920,
+      "loopEnd": 208762,
+      "xfade": 20400
+    },
+    {
+      "file": "Rift/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 82,
+      "gainDb": 0.0,
+      "loopStart": 61920,
+      "loopEnd": 226159,
+      "xfade": 20400
+    },
+    {
+      "file": "Rift/060 083 1.wav",
+      "root": 60,
+      "velLo": 83,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 61920,
+      "loopEnd": 208913,
+      "xfade": 20400
+    },
+    {
+      "file": "Rift/064 001 1.wav",
+      "root": 64,
+      "velLo": 1,
+      "velHi": 82,
+      "gainDb": 0.0,
+      "loopStart": 61920,
+      "loopEnd": 209737,
+      "xfade": 20400
+    },
+    {
+      "file": "Rift/064 083 1.wav",
+      "root": 64,
+      "velLo": 83,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 61920,
+      "loopEnd": 211193,
+      "xfade": 20400
+    },
+    {
+      "file": "Rift/068 001 1.wav",
+      "root": 68,
+      "velLo": 1,
+      "velHi": 82,
+      "gainDb": 0.0,
+      "loopStart": 61920,
+      "loopEnd": 215812,
+      "xfade": 20400
+    },
+    {
+      "file": "Rift/068 083 1.wav",
+      "root": 68,
+      "velLo": 83,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 61920,
+      "loopEnd": 221938,
+      "xfade": 20400
+    },
+    {
+      "file": "Rift/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 82,
+      "gainDb": 0.0,
+      "loopStart": 61920,
+      "loopEnd": 220747,
+      "xfade": 20400
+    },
+    {
+      "file": "Rift/072 083 1.wav",
+      "root": 72,
+      "velLo": 83,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 61920,
+      "loopEnd": 216619,
+      "xfade": 20400
+    },
+    {
+      "file": "Rift/076 001 1.wav",
+      "root": 76,
+      "velLo": 1,
+      "velHi": 82,
+      "gainDb": 0.0,
+      "loopStart": 61920,
+      "loopEnd": 227793,
+      "xfade": 20400
+    },
+    {
+      "file": "Rift/076 083 1.wav",
+      "root": 76,
+      "velLo": 83,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 61920,
+      "loopEnd": 213814,
+      "xfade": 20400
+    },
+    {
+      "file": "Rift/080 001 1.wav",
+      "root": 80,
+      "velLo": 1,
+      "velHi": 82,
+      "gainDb": 0.0,
+      "loopStart": 61920,
+      "loopEnd": 208820,
+      "xfade": 20400
+    },
+    {
+      "file": "Rift/080 083 1.wav",
+      "root": 80,
+      "velLo": 83,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 61920,
+      "loopEnd": 221822,
+      "xfade": 20400
+    },
+    {
+      "file": "Rift/084 001 1.wav",
+      "root": 84,
+      "velLo": 1,
+      "velHi": 82,
+      "gainDb": 0.0,
+      "loopStart": 61920,
+      "loopEnd": 216756,
+      "xfade": 20400
+    },
+    {
+      "file": "Rift/084 083 1.wav",
+      "root": 84,
+      "velLo": 83,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 61920,
+      "loopEnd": 221894,
+      "xfade": 20400
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / C04 Crowd",
+  "description": "Claps · Unpitched. A lower, broader clap. The tail spills out to both sides. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/Claps/C04 Crowd.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

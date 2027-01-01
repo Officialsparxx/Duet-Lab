@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / M05 Hotel Key",
+  "description": "Melodic · Cm9. C minor ninth. Play MIDI 60 for the original recording. For the editable synth, search Carbon C / Hotel Key.",
+  "oneShotFile": "factory:Carbon C/Melodic/M05 Hotel Key - Cm9.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

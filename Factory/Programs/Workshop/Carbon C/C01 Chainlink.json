@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / C01 Chainlink",
+  "description": "Claps · Unpitched. A tight cluster of fingers followed by a soft room tail. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/Claps/C01 Chainlink.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

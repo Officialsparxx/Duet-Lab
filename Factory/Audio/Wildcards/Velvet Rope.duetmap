@@ -1,0 +1,188 @@
+{
+  "duetmap": 1,
+  "name": "Velvet Rope",
+  "zones": [
+    {
+      "file": "Velvet Rope/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -4.173
+    },
+    {
+      "file": "Velvet Rope/036 079 1.wav",
+      "root": 36,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -4.008
+    },
+    {
+      "file": "Velvet Rope/040 001 1.wav",
+      "root": 40,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -2.352
+    },
+    {
+      "file": "Velvet Rope/040 079 1.wav",
+      "root": 40,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -2.294
+    },
+    {
+      "file": "Velvet Rope/044 001 1.wav",
+      "root": 44,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -2.533
+    },
+    {
+      "file": "Velvet Rope/044 079 1.wav",
+      "root": 44,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -2.517
+    },
+    {
+      "file": "Velvet Rope/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -1.818
+    },
+    {
+      "file": "Velvet Rope/048 079 1.wav",
+      "root": 48,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -1.877
+    },
+    {
+      "file": "Velvet Rope/052 001 1.wav",
+      "root": 52,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -1.426
+    },
+    {
+      "file": "Velvet Rope/052 079 1.wav",
+      "root": 52,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -1.019
+    },
+    {
+      "file": "Velvet Rope/056 001 1.wav",
+      "root": 56,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -1.595
+    },
+    {
+      "file": "Velvet Rope/056 079 1.wav",
+      "root": 56,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -1.693
+    },
+    {
+      "file": "Velvet Rope/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -2.3
+    },
+    {
+      "file": "Velvet Rope/060 079 1.wav",
+      "root": 60,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -2.263
+    },
+    {
+      "file": "Velvet Rope/064 001 1.wav",
+      "root": 64,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -3.327
+    },
+    {
+      "file": "Velvet Rope/064 079 1.wav",
+      "root": 64,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -2.744
+    },
+    {
+      "file": "Velvet Rope/068 001 1.wav",
+      "root": 68,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -2.984
+    },
+    {
+      "file": "Velvet Rope/068 079 1.wav",
+      "root": 68,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -2.666
+    },
+    {
+      "file": "Velvet Rope/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -4.78
+    },
+    {
+      "file": "Velvet Rope/072 079 1.wav",
+      "root": 72,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -4.486
+    },
+    {
+      "file": "Velvet Rope/076 001 1.wav",
+      "root": 76,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -5.847
+    },
+    {
+      "file": "Velvet Rope/076 079 1.wav",
+      "root": 76,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -5.538
+    },
+    {
+      "file": "Velvet Rope/080 001 1.wav",
+      "root": 80,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -6.513
+    },
+    {
+      "file": "Velvet Rope/080 079 1.wav",
+      "root": 80,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -6.206
+    },
+    {
+      "file": "Velvet Rope/084 001 1.wav",
+      "root": 84,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -4.028
+    },
+    {
+      "file": "Velvet Rope/084 079 1.wav",
+      "root": 84,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -4.631
+    }
+  ]
+}

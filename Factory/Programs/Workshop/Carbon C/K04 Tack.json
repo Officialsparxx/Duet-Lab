@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / K04 Tack",
+  "description": "Kicks · C1. A fleck of bright grit above a soft low knock. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/Kicks/K04 Tack - C1.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

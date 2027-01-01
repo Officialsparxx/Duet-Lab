@@ -1,0 +1,11 @@
+* -text
+*.bin binary
+*.wav binary
+*.mid binary
+*.mp3 binary
+*.duetmap -text
+*.png binary
+*.json -text
+*.py diff=python
+*.cpp diff=cpp
+*.h diff=cpp

@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / H03 Latchkey",
+  "description": "Hats · Unpitched. An open hat with a firm bite and a quick stop. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/Hats/H03 Latchkey.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / B02 Overtime",
+  "description": "808s · C1. The edge is strongest while the note holds. It rolls away just before the tail. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/808s/B02 Overtime - C1.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

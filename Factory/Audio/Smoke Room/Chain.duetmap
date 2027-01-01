@@ -1,0 +1,454 @@
+{
+  "duetmap": 1,
+  "name": "Chain",
+  "zones": [
+    {
+      "file": "Chain/039 001 1.wav",
+      "root": 39,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/039 001 2.wav",
+      "root": 39,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/039 001 3.wav",
+      "root": 39,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/039 001 4.wav",
+      "root": 39,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/042 001 1.wav",
+      "root": 42,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/042 001 2.wav",
+      "root": 42,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/042 001 3.wav",
+      "root": 42,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/042 001 4.wav",
+      "root": 42,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/045 001 1.wav",
+      "root": 45,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/045 001 2.wav",
+      "root": 45,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/045 001 3.wav",
+      "root": 45,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/045 001 4.wav",
+      "root": 45,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/048 001 2.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/048 001 3.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/048 001 4.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/051 001 1.wav",
+      "root": 51,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/051 001 2.wav",
+      "root": 51,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/051 001 3.wav",
+      "root": 51,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/051 001 4.wav",
+      "root": 51,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/054 001 1.wav",
+      "root": 54,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/054 001 2.wav",
+      "root": 54,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/054 001 3.wav",
+      "root": 54,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/054 001 4.wav",
+      "root": 54,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/057 001 1.wav",
+      "root": 57,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/057 001 2.wav",
+      "root": 57,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/057 001 3.wav",
+      "root": 57,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/057 001 4.wav",
+      "root": 57,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/060 001 2.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/060 001 3.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/060 001 4.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/063 001 1.wav",
+      "root": 63,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/063 001 2.wav",
+      "root": 63,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/063 001 3.wav",
+      "root": 63,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/063 001 4.wav",
+      "root": 63,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/066 001 1.wav",
+      "root": 66,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/066 001 2.wav",
+      "root": 66,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/066 001 3.wav",
+      "root": 66,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/066 001 4.wav",
+      "root": 66,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/069 001 1.wav",
+      "root": 69,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/069 001 2.wav",
+      "root": 69,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/069 001 3.wav",
+      "root": 69,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/069 001 4.wav",
+      "root": 69,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/072 001 2.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/072 001 3.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/072 001 4.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/075 001 1.wav",
+      "root": 75,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/075 001 2.wav",
+      "root": 75,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/075 001 3.wav",
+      "root": 75,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/075 001 4.wav",
+      "root": 75,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/078 001 1.wav",
+      "root": 78,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/078 001 2.wav",
+      "root": 78,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/078 001 3.wav",
+      "root": 78,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/078 001 4.wav",
+      "root": 78,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/081 001 1.wav",
+      "root": 81,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/081 001 2.wav",
+      "root": 81,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/081 001 3.wav",
+      "root": 81,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/081 001 4.wav",
+      "root": 81,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/084 001 1.wav",
+      "root": 84,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/084 001 2.wav",
+      "root": 84,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/084 001 3.wav",
+      "root": 84,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Chain/084 001 4.wav",
+      "root": 84,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.0
+    }
+  ]
+}

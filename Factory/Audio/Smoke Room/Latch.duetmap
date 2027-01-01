@@ -1,0 +1,1350 @@
+{
+  "duetmap": 1,
+  "name": "Latch",
+  "zones": [
+    {
+      "file": "Latch/039 001 1.wav",
+      "root": 39,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/039 001 2.wav",
+      "root": 39,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/039 001 3.wav",
+      "root": 39,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/039 001 4.wav",
+      "root": 39,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/039 059 1.wav",
+      "root": 39,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/039 059 2.wav",
+      "root": 39,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/039 059 3.wav",
+      "root": 39,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/039 059 4.wav",
+      "root": 39,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/039 100 1.wav",
+      "root": 39,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/039 100 2.wav",
+      "root": 39,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/039 100 3.wav",
+      "root": 39,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/039 100 4.wav",
+      "root": 39,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/042 001 1.wav",
+      "root": 42,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/042 001 2.wav",
+      "root": 42,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/042 001 3.wav",
+      "root": 42,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/042 001 4.wav",
+      "root": 42,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/042 059 1.wav",
+      "root": 42,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/042 059 2.wav",
+      "root": 42,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/042 059 3.wav",
+      "root": 42,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/042 059 4.wav",
+      "root": 42,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/042 100 1.wav",
+      "root": 42,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/042 100 2.wav",
+      "root": 42,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/042 100 3.wav",
+      "root": 42,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/042 100 4.wav",
+      "root": 42,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/045 001 1.wav",
+      "root": 45,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/045 001 2.wav",
+      "root": 45,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/045 001 3.wav",
+      "root": 45,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/045 001 4.wav",
+      "root": 45,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/045 059 1.wav",
+      "root": 45,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/045 059 2.wav",
+      "root": 45,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/045 059 3.wav",
+      "root": 45,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/045 059 4.wav",
+      "root": 45,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/045 100 1.wav",
+      "root": 45,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/045 100 2.wav",
+      "root": 45,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/045 100 3.wav",
+      "root": 45,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/045 100 4.wav",
+      "root": 45,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/048 001 2.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/048 001 3.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/048 001 4.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/048 059 1.wav",
+      "root": 48,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/048 059 2.wav",
+      "root": 48,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/048 059 3.wav",
+      "root": 48,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/048 059 4.wav",
+      "root": 48,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/048 100 1.wav",
+      "root": 48,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/048 100 2.wav",
+      "root": 48,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/048 100 3.wav",
+      "root": 48,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/048 100 4.wav",
+      "root": 48,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/051 001 1.wav",
+      "root": 51,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/051 001 2.wav",
+      "root": 51,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/051 001 3.wav",
+      "root": 51,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/051 001 4.wav",
+      "root": 51,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/051 059 1.wav",
+      "root": 51,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/051 059 2.wav",
+      "root": 51,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/051 059 3.wav",
+      "root": 51,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/051 059 4.wav",
+      "root": 51,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/051 100 1.wav",
+      "root": 51,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/051 100 2.wav",
+      "root": 51,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/051 100 3.wav",
+      "root": 51,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/051 100 4.wav",
+      "root": 51,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/054 001 1.wav",
+      "root": 54,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/054 001 2.wav",
+      "root": 54,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/054 001 3.wav",
+      "root": 54,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/054 001 4.wav",
+      "root": 54,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/054 059 1.wav",
+      "root": 54,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/054 059 2.wav",
+      "root": 54,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/054 059 3.wav",
+      "root": 54,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/054 059 4.wav",
+      "root": 54,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/054 100 1.wav",
+      "root": 54,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/054 100 2.wav",
+      "root": 54,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/054 100 3.wav",
+      "root": 54,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/054 100 4.wav",
+      "root": 54,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/057 001 1.wav",
+      "root": 57,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/057 001 2.wav",
+      "root": 57,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/057 001 3.wav",
+      "root": 57,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/057 001 4.wav",
+      "root": 57,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/057 059 1.wav",
+      "root": 57,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/057 059 2.wav",
+      "root": 57,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/057 059 3.wav",
+      "root": 57,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/057 059 4.wav",
+      "root": 57,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/057 100 1.wav",
+      "root": 57,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/057 100 2.wav",
+      "root": 57,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/057 100 3.wav",
+      "root": 57,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/057 100 4.wav",
+      "root": 57,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/060 001 2.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/060 001 3.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/060 001 4.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/060 059 1.wav",
+      "root": 60,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/060 059 2.wav",
+      "root": 60,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/060 059 3.wav",
+      "root": 60,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/060 059 4.wav",
+      "root": 60,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/060 100 1.wav",
+      "root": 60,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/060 100 2.wav",
+      "root": 60,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/060 100 3.wav",
+      "root": 60,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/060 100 4.wav",
+      "root": 60,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/063 001 1.wav",
+      "root": 63,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/063 001 2.wav",
+      "root": 63,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/063 001 3.wav",
+      "root": 63,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/063 001 4.wav",
+      "root": 63,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/063 059 1.wav",
+      "root": 63,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/063 059 2.wav",
+      "root": 63,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/063 059 3.wav",
+      "root": 63,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/063 059 4.wav",
+      "root": 63,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/063 100 1.wav",
+      "root": 63,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/063 100 2.wav",
+      "root": 63,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/063 100 3.wav",
+      "root": 63,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/063 100 4.wav",
+      "root": 63,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/066 001 1.wav",
+      "root": 66,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/066 001 2.wav",
+      "root": 66,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/066 001 3.wav",
+      "root": 66,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/066 001 4.wav",
+      "root": 66,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/066 059 1.wav",
+      "root": 66,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/066 059 2.wav",
+      "root": 66,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/066 059 3.wav",
+      "root": 66,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/066 059 4.wav",
+      "root": 66,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/066 100 1.wav",
+      "root": 66,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/066 100 2.wav",
+      "root": 66,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/066 100 3.wav",
+      "root": 66,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/066 100 4.wav",
+      "root": 66,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/069 001 1.wav",
+      "root": 69,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/069 001 2.wav",
+      "root": 69,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/069 001 3.wav",
+      "root": 69,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/069 001 4.wav",
+      "root": 69,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/069 059 1.wav",
+      "root": 69,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/069 059 2.wav",
+      "root": 69,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/069 059 3.wav",
+      "root": 69,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/069 059 4.wav",
+      "root": 69,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/069 100 1.wav",
+      "root": 69,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/069 100 2.wav",
+      "root": 69,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/069 100 3.wav",
+      "root": 69,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/069 100 4.wav",
+      "root": 69,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/072 001 2.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/072 001 3.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/072 001 4.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/072 059 1.wav",
+      "root": 72,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/072 059 2.wav",
+      "root": 72,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/072 059 3.wav",
+      "root": 72,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/072 059 4.wav",
+      "root": 72,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/072 100 1.wav",
+      "root": 72,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/072 100 2.wav",
+      "root": 72,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/072 100 3.wav",
+      "root": 72,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/072 100 4.wav",
+      "root": 72,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/075 001 1.wav",
+      "root": 75,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/075 001 2.wav",
+      "root": 75,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/075 001 3.wav",
+      "root": 75,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/075 001 4.wav",
+      "root": 75,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/075 059 1.wav",
+      "root": 75,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/075 059 2.wav",
+      "root": 75,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/075 059 3.wav",
+      "root": 75,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/075 059 4.wav",
+      "root": 75,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/075 100 1.wav",
+      "root": 75,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/075 100 2.wav",
+      "root": 75,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/075 100 3.wav",
+      "root": 75,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/075 100 4.wav",
+      "root": 75,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/078 001 1.wav",
+      "root": 78,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/078 001 2.wav",
+      "root": 78,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/078 001 3.wav",
+      "root": 78,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/078 001 4.wav",
+      "root": 78,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/078 059 1.wav",
+      "root": 78,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/078 059 2.wav",
+      "root": 78,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/078 059 3.wav",
+      "root": 78,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/078 059 4.wav",
+      "root": 78,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/078 100 1.wav",
+      "root": 78,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/078 100 2.wav",
+      "root": 78,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/078 100 3.wav",
+      "root": 78,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/078 100 4.wav",
+      "root": 78,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/081 001 1.wav",
+      "root": 81,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/081 001 2.wav",
+      "root": 81,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/081 001 3.wav",
+      "root": 81,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/081 001 4.wav",
+      "root": 81,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/081 059 1.wav",
+      "root": 81,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/081 059 2.wav",
+      "root": 81,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/081 059 3.wav",
+      "root": 81,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/081 059 4.wav",
+      "root": 81,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/081 100 1.wav",
+      "root": 81,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/081 100 2.wav",
+      "root": 81,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/081 100 3.wav",
+      "root": 81,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/081 100 4.wav",
+      "root": 81,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/084 001 1.wav",
+      "root": 84,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/084 001 2.wav",
+      "root": 84,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/084 001 3.wav",
+      "root": 84,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/084 001 4.wav",
+      "root": 84,
+      "velLo": 1,
+      "velHi": 58,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/084 059 1.wav",
+      "root": 84,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/084 059 2.wav",
+      "root": 84,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/084 059 3.wav",
+      "root": 84,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/084 059 4.wav",
+      "root": 84,
+      "velLo": 59,
+      "velHi": 99,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/084 100 1.wav",
+      "root": 84,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/084 100 2.wav",
+      "root": 84,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/084 100 3.wav",
+      "root": 84,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    },
+    {
+      "file": "Latch/084 100 4.wav",
+      "root": 84,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.0
+    }
+  ]
+}

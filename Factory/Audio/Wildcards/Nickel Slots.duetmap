@@ -1,0 +1,174 @@
+{
+  "duetmap": 1,
+  "name": "Nickel Slots",
+  "zones": [
+    {
+      "file": "Wheel Well/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.999
+    },
+    {
+      "file": "Wheel Well/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.757
+    },
+    {
+      "file": "Wheel Well/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.749
+    },
+    {
+      "file": "Wheel Well/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.521
+    },
+    {
+      "file": "Wheel Well/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.475
+    },
+    {
+      "file": "Wheel Well/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.837
+    },
+    {
+      "file": "Wheel Well/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.639
+    },
+    {
+      "file": "Wheel Well/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.482
+    },
+    {
+      "file": "Bolted Down/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 3.067
+    },
+    {
+      "file": "Bolted Down/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 4.411
+    },
+    {
+      "file": "Bolted Down/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 2.928
+    },
+    {
+      "file": "Bolted Down/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 2.207
+    },
+    {
+      "file": "Bolted Down/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 3.342
+    },
+    {
+      "file": "Bolted Down/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 2.833
+    },
+    {
+      "file": "Bolted Down/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 3.334
+    },
+    {
+      "file": "Bolted Down/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 5.82
+    },
+    {
+      "file": "Cut Flowers/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.085
+    },
+    {
+      "file": "Cut Flowers/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.444
+    },
+    {
+      "file": "Cut Flowers/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.162
+    },
+    {
+      "file": "Cut Flowers/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.009
+    },
+    {
+      "file": "Cut Flowers/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.038
+    },
+    {
+      "file": "Cut Flowers/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.846
+    },
+    {
+      "file": "Cut Flowers/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.205
+    },
+    {
+      "file": "Cut Flowers/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.166
+    }
+  ]
+}

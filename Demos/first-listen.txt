@@ -1,0 +1,11 @@
+Ten isolated notes, played by Duet Synth 0.7.0 with volume matched for comparison.
+00.00  Low Tide
+03.02  Side Eye
+04.59  Four Aces
+06.85  Slushy
+08.87  Stick Shift
+10.77  Wide Awake
+13.34  Swing Arm
+15.73  Raindance
+17.80  Side Chapel
+21.54  Red Thread

@@ -1,0 +1,86 @@
+{
+  "duetmap": 1,
+  "name": "Thin Air",
+  "zones": [
+    {
+      "file": "Thin Air/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.986,
+      "loopStart": 38176,
+      "loopEnd": 100143,
+      "xfade": 12064
+    },
+    {
+      "file": "Thin Air/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.918,
+      "loopStart": 38176,
+      "loopEnd": 102486,
+      "xfade": 12064
+    },
+    {
+      "file": "Thin Air/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.692,
+      "loopStart": 38176,
+      "loopEnd": 90358,
+      "xfade": 12064
+    },
+    {
+      "file": "Thin Air/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.174,
+      "loopStart": 38176,
+      "loopEnd": 98241,
+      "xfade": 12064
+    },
+    {
+      "file": "Thin Air/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.339,
+      "loopStart": 38176,
+      "loopEnd": 91582,
+      "xfade": 12064
+    },
+    {
+      "file": "Thin Air/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.961,
+      "loopStart": 38176,
+      "loopEnd": 90485,
+      "xfade": 12064
+    },
+    {
+      "file": "Thin Air/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.782,
+      "loopStart": 38176,
+      "loopEnd": 99776,
+      "xfade": 12064
+    },
+    {
+      "file": "Thin Air/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.246,
+      "loopStart": 38176,
+      "loopEnd": 102486,
+      "xfade": 12064
+    }
+  ]
+}

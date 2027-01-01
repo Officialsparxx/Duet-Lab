@@ -1,0 +1,582 @@
+{
+  "duetmap": 1,
+  "name": "Cameo",
+  "zones": [
+    {
+      "file": "Cameo/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -1.3
+    },
+    {
+      "file": "Cameo/036 001 2.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -6.4
+    },
+    {
+      "file": "Cameo/036 080 1.wav",
+      "root": 36,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -0.4
+    },
+    {
+      "file": "Cameo/036 080 2.wav",
+      "root": 36,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -1.7
+    },
+    {
+      "file": "Cameo/039 001 1.wav",
+      "root": 39,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": 0.7
+    },
+    {
+      "file": "Cameo/039 001 2.wav",
+      "root": 39,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -3.6
+    },
+    {
+      "file": "Cameo/039 080 1.wav",
+      "root": 39,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": 0.2
+    },
+    {
+      "file": "Cameo/039 080 2.wav",
+      "root": 39,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -2.5
+    },
+    {
+      "file": "Cameo/042 001 1.wav",
+      "root": 42,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -0.6
+    },
+    {
+      "file": "Cameo/042 001 2.wav",
+      "root": 42,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -3.9
+    },
+    {
+      "file": "Cameo/042 080 1.wav",
+      "root": 42,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -0.6
+    },
+    {
+      "file": "Cameo/042 080 2.wav",
+      "root": 42,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -3.7
+    },
+    {
+      "file": "Cameo/045 001 1.wav",
+      "root": 45,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -4.4
+    },
+    {
+      "file": "Cameo/045 001 2.wav",
+      "root": 45,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -3.3
+    },
+    {
+      "file": "Cameo/045 080 1.wav",
+      "root": 45,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -1.2
+    },
+    {
+      "file": "Cameo/045 080 2.wav",
+      "root": 45,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -6.4
+    },
+    {
+      "file": "Cameo/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -4.2
+    },
+    {
+      "file": "Cameo/048 001 2.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -6.1
+    },
+    {
+      "file": "Cameo/048 080 1.wav",
+      "root": 48,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -5.6
+    },
+    {
+      "file": "Cameo/048 080 2.wav",
+      "root": 48,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -3.2
+    },
+    {
+      "file": "Cameo/051 001 1.wav",
+      "root": 51,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -5.2
+    },
+    {
+      "file": "Cameo/051 001 2.wav",
+      "root": 51,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -5.2
+    },
+    {
+      "file": "Cameo/051 080 1.wav",
+      "root": 51,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -1.2
+    },
+    {
+      "file": "Cameo/051 080 2.wav",
+      "root": 51,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -4.7
+    },
+    {
+      "file": "Cameo/054 001 1.wav",
+      "root": 54,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -3.1
+    },
+    {
+      "file": "Cameo/054 001 2.wav",
+      "root": 54,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -5.2
+    },
+    {
+      "file": "Cameo/054 080 1.wav",
+      "root": 54,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -3.3
+    },
+    {
+      "file": "Cameo/054 080 2.wav",
+      "root": 54,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -6.6
+    },
+    {
+      "file": "Cameo/057 001 1.wav",
+      "root": 57,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -1.7
+    },
+    {
+      "file": "Cameo/057 001 2.wav",
+      "root": 57,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -4.9
+    },
+    {
+      "file": "Cameo/057 080 1.wav",
+      "root": 57,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -4.9
+    },
+    {
+      "file": "Cameo/057 080 2.wav",
+      "root": 57,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -8.1
+    },
+    {
+      "file": "Cameo/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -3.0
+    },
+    {
+      "file": "Cameo/060 001 2.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -5.6
+    },
+    {
+      "file": "Cameo/060 080 1.wav",
+      "root": 60,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -6.1
+    },
+    {
+      "file": "Cameo/060 080 2.wav",
+      "root": 60,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -4.1
+    },
+    {
+      "file": "Cameo/063 001 1.wav",
+      "root": 63,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -3.9
+    },
+    {
+      "file": "Cameo/063 001 2.wav",
+      "root": 63,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -4.5
+    },
+    {
+      "file": "Cameo/063 080 1.wav",
+      "root": 63,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -4.4
+    },
+    {
+      "file": "Cameo/063 080 2.wav",
+      "root": 63,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -5.5
+    },
+    {
+      "file": "Cameo/066 001 1.wav",
+      "root": 66,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -2.6
+    },
+    {
+      "file": "Cameo/066 001 2.wav",
+      "root": 66,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -6.4
+    },
+    {
+      "file": "Cameo/066 080 1.wav",
+      "root": 66,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -5.6
+    },
+    {
+      "file": "Cameo/066 080 2.wav",
+      "root": 66,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -5.6
+    },
+    {
+      "file": "Cameo/069 001 1.wav",
+      "root": 69,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -8.0
+    },
+    {
+      "file": "Cameo/069 001 2.wav",
+      "root": 69,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -8.8
+    },
+    {
+      "file": "Cameo/069 080 1.wav",
+      "root": 69,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -5.7
+    },
+    {
+      "file": "Cameo/069 080 2.wav",
+      "root": 69,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -6.7
+    },
+    {
+      "file": "Cameo/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -0.5
+    },
+    {
+      "file": "Cameo/072 001 2.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -2.8
+    },
+    {
+      "file": "Cameo/072 080 1.wav",
+      "root": 72,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -8.4
+    },
+    {
+      "file": "Cameo/072 080 2.wav",
+      "root": 72,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -3.7
+    },
+    {
+      "file": "Cameo/075 001 1.wav",
+      "root": 75,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -3.4
+    },
+    {
+      "file": "Cameo/075 001 2.wav",
+      "root": 75,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -6.3
+    },
+    {
+      "file": "Cameo/075 080 1.wav",
+      "root": 75,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -4.9
+    },
+    {
+      "file": "Cameo/075 080 2.wav",
+      "root": 75,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -6.3
+    },
+    {
+      "file": "Cameo/078 001 1.wav",
+      "root": 78,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -4.2
+    },
+    {
+      "file": "Cameo/078 001 2.wav",
+      "root": 78,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -6.5
+    },
+    {
+      "file": "Cameo/078 080 1.wav",
+      "root": 78,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -3.7
+    },
+    {
+      "file": "Cameo/078 080 2.wav",
+      "root": 78,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -6.4
+    },
+    {
+      "file": "Cameo/081 001 1.wav",
+      "root": 81,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -5.9
+    },
+    {
+      "file": "Cameo/081 001 2.wav",
+      "root": 81,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -7.4
+    },
+    {
+      "file": "Cameo/081 080 1.wav",
+      "root": 81,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -5.4
+    },
+    {
+      "file": "Cameo/081 080 2.wav",
+      "root": 81,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -6.5
+    },
+    {
+      "file": "Cameo/084 001 1.wav",
+      "root": 84,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -4.6
+    },
+    {
+      "file": "Cameo/084 001 2.wav",
+      "root": 84,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -8.6
+    },
+    {
+      "file": "Cameo/084 080 1.wav",
+      "root": 84,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -3.4
+    },
+    {
+      "file": "Cameo/084 080 2.wav",
+      "root": 84,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -5.6
+    },
+    {
+      "file": "Cameo/087 001 1.wav",
+      "root": 87,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -4.5
+    },
+    {
+      "file": "Cameo/087 001 2.wav",
+      "root": 87,
+      "velLo": 1,
+      "velHi": 79,
+      "gainDb": 0.0,
+      "tune": -7.2
+    },
+    {
+      "file": "Cameo/087 080 1.wav",
+      "root": 87,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -5.6
+    },
+    {
+      "file": "Cameo/087 080 2.wav",
+      "root": 87,
+      "velLo": 80,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "tune": -6.2
+    }
+  ]
+}

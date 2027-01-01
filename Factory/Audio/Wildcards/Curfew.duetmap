@@ -1,0 +1,62 @@
+{
+  "duetmap": 1,
+  "name": "Curfew",
+  "zones": [
+    {
+      "file": "Curfew/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.955
+    },
+    {
+      "file": "Curfew/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.474
+    },
+    {
+      "file": "Curfew/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.737
+    },
+    {
+      "file": "Curfew/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.257
+    },
+    {
+      "file": "Curfew/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.632
+    },
+    {
+      "file": "Curfew/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.517
+    },
+    {
+      "file": "Curfew/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.714
+    },
+    {
+      "file": "Curfew/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.486
+    }
+  ]
+}

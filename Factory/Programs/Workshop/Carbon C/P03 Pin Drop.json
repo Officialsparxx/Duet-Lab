@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / P03 Pin Drop",
+  "description": "Percussion · C6. High pluck with a brief stereo shimmer. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/Percussion/P03 Pin Drop - C6.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

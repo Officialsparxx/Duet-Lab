@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / R01 Rail",
+  "description": "Rims · C5. A hollow wood knock with a bright lip and a wide reflection. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/Rims/R01 Rail - C5.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

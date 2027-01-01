@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / S06 Tripwire",
+  "description": "Snares · C5. Sharper attack and a shorter bite for fills. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/Snares/S06 Tripwire - C5.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

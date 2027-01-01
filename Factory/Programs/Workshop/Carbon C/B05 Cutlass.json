@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / B05 Cutlass",
+  "description": "808s · C1. Short C with a ragged first few cycles and a firm finish. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/808s/B05 Cutlass - C1.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

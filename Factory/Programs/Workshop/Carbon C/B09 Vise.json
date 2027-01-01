@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / B09 Vise",
+  "description": "808s · C1. A low C with the midrange swelling into the sustain. Hard attack, no air layer. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/808s/B09 Vise - C1.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

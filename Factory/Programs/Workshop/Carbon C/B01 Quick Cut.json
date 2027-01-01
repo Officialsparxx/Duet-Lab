@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / B01 Quick Cut",
+  "description": "808s · C1. Low C with a compact knock and a fast, rounded exit. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/808s/B01 Quick Cut - C1.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

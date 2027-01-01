@@ -1,0 +1,222 @@
+{
+  "duetmap": 1,
+  "name": "Fine Print",
+  "zones": [
+    {
+      "file": "Whisper Booth/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": 0.261,
+      "loopStart": 26240,
+      "loopEnd": 83091,
+      "xfade": 11840
+    },
+    {
+      "file": "Whisper Booth/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -1.671,
+      "loopStart": 26240,
+      "loopEnd": 79223,
+      "xfade": 11840
+    },
+    {
+      "file": "Whisper Booth/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -0.624,
+      "loopStart": 26240,
+      "loopEnd": 79422,
+      "xfade": 11840
+    },
+    {
+      "file": "Whisper Booth/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -0.104,
+      "loopStart": 26240,
+      "loopEnd": 90326,
+      "xfade": 11840
+    },
+    {
+      "file": "Whisper Booth/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": 1.755,
+      "loopStart": 26240,
+      "loopEnd": 79422,
+      "xfade": 11840
+    },
+    {
+      "file": "Whisper Booth/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -0.275,
+      "loopStart": 26240,
+      "loopEnd": 86815,
+      "xfade": 11840
+    },
+    {
+      "file": "Whisper Booth/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": 1.03,
+      "loopStart": 26240,
+      "loopEnd": 89940,
+      "xfade": 11840
+    },
+    {
+      "file": "Whisper Booth/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -0.406,
+      "loopStart": 26240,
+      "loopEnd": 83876,
+      "xfade": 11840
+    },
+    {
+      "file": "Inhale/036 001 1.wav",
+      "root": 36,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -0.52
+    },
+    {
+      "file": "Inhale/043 001 1.wav",
+      "root": 43,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -1.003
+    },
+    {
+      "file": "Inhale/048 001 1.wav",
+      "root": 48,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -0.041
+    },
+    {
+      "file": "Inhale/055 001 1.wav",
+      "root": 55,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -1.262
+    },
+    {
+      "file": "Inhale/060 001 1.wav",
+      "root": 60,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": 0.888
+    },
+    {
+      "file": "Inhale/067 001 1.wav",
+      "root": 67,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -0.515
+    },
+    {
+      "file": "Inhale/072 001 1.wav",
+      "root": 72,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -1.093
+    },
+    {
+      "file": "Inhale/079 001 1.wav",
+      "root": 79,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": 1.122
+    },
+    {
+      "file": "Power Trip/036 001 1.wav",
+      "root": 36,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.174,
+      "loopStart": 42576,
+      "loopEnd": 117689,
+      "xfade": 12000
+    },
+    {
+      "file": "Power Trip/043 001 1.wav",
+      "root": 43,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -0.815,
+      "loopStart": 42576,
+      "loopEnd": 133434,
+      "xfade": 12000
+    },
+    {
+      "file": "Power Trip/048 001 1.wav",
+      "root": 48,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.326,
+      "loopStart": 42576,
+      "loopEnd": 123560,
+      "xfade": 12000
+    },
+    {
+      "file": "Power Trip/055 001 1.wav",
+      "root": 55,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -3.261,
+      "loopStart": 42576,
+      "loopEnd": 131965,
+      "xfade": 12000
+    },
+    {
+      "file": "Power Trip/060 001 1.wav",
+      "root": 60,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -2.579,
+      "loopStart": 42576,
+      "loopEnd": 123560,
+      "xfade": 12000
+    },
+    {
+      "file": "Power Trip/067 001 1.wav",
+      "root": 67,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -3.063,
+      "loopStart": 42576,
+      "loopEnd": 132210,
+      "xfade": 12000
+    },
+    {
+      "file": "Power Trip/072 001 1.wav",
+      "root": 72,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -3.652,
+      "loopStart": 42576,
+      "loopEnd": 121358,
+      "xfade": 12000
+    },
+    {
+      "file": "Power Trip/079 001 1.wav",
+      "root": 79,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -3.195,
+      "loopStart": 42576,
+      "loopEnd": 114332,
+      "xfade": 12000
+    }
+  ]
+}

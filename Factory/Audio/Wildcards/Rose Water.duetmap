@@ -1,0 +1,86 @@
+{
+  "duetmap": 1,
+  "name": "Rose Water",
+  "zones": [
+    {
+      "file": "Rose Water/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.224,
+      "loopStart": 37312,
+      "loopEnd": 99421,
+      "xfade": 13184
+    },
+    {
+      "file": "Rose Water/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.226,
+      "loopStart": 37312,
+      "loopEnd": 111231,
+      "xfade": 13184
+    },
+    {
+      "file": "Rose Water/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.591,
+      "loopStart": 37312,
+      "loopEnd": 99666,
+      "xfade": 13184
+    },
+    {
+      "file": "Rose Water/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.691,
+      "loopStart": 37312,
+      "loopEnd": 106986,
+      "xfade": 13184
+    },
+    {
+      "file": "Rose Water/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.261,
+      "loopStart": 37312,
+      "loopEnd": 98442,
+      "xfade": 13184
+    },
+    {
+      "file": "Rose Water/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.857,
+      "loopStart": 37312,
+      "loopEnd": 110987,
+      "xfade": 13184
+    },
+    {
+      "file": "Rose Water/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.473,
+      "loopStart": 37312,
+      "loopEnd": 98259,
+      "xfade": 13184
+    },
+    {
+      "file": "Rose Water/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.092,
+      "loopStart": 37312,
+      "loopEnd": 102129,
+      "xfade": 13184
+    }
+  ]
+}

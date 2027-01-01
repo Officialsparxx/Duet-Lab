@@ -1,0 +1,174 @@
+{
+  "duetmap": 1,
+  "name": "Matinee",
+  "zones": [
+    {
+      "file": "Sun Spots/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": 0.086
+    },
+    {
+      "file": "Sun Spots/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -0.677
+    },
+    {
+      "file": "Sun Spots/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -0.735
+    },
+    {
+      "file": "Sun Spots/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -2.174
+    },
+    {
+      "file": "Sun Spots/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -0.924
+    },
+    {
+      "file": "Sun Spots/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": 0.352
+    },
+    {
+      "file": "Sun Spots/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -0.067
+    },
+    {
+      "file": "Sun Spots/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": 0.191
+    },
+    {
+      "file": "Drop Cloth/036 001 1.wav",
+      "root": 36,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -2.603
+    },
+    {
+      "file": "Drop Cloth/043 001 1.wav",
+      "root": 43,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -2.996
+    },
+    {
+      "file": "Drop Cloth/048 001 1.wav",
+      "root": 48,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -3.297
+    },
+    {
+      "file": "Drop Cloth/055 001 1.wav",
+      "root": 55,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -1.036
+    },
+    {
+      "file": "Drop Cloth/060 001 1.wav",
+      "root": 60,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -1.142
+    },
+    {
+      "file": "Drop Cloth/067 001 1.wav",
+      "root": 67,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -2.673
+    },
+    {
+      "file": "Drop Cloth/072 001 1.wav",
+      "root": 72,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -3.362
+    },
+    {
+      "file": "Drop Cloth/079 001 1.wav",
+      "root": 79,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -1.59
+    },
+    {
+      "file": "Four Aces/036 001 1.wav",
+      "root": 36,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -3.557
+    },
+    {
+      "file": "Four Aces/043 001 1.wav",
+      "root": 43,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -2.906
+    },
+    {
+      "file": "Four Aces/048 001 1.wav",
+      "root": 48,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -2.201
+    },
+    {
+      "file": "Four Aces/055 001 1.wav",
+      "root": 55,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -2.622
+    },
+    {
+      "file": "Four Aces/060 001 1.wav",
+      "root": 60,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -2.231
+    },
+    {
+      "file": "Four Aces/067 001 1.wav",
+      "root": 67,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.777
+    },
+    {
+      "file": "Four Aces/072 001 1.wav",
+      "root": 72,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -0.089
+    },
+    {
+      "file": "Four Aces/079 001 1.wav",
+      "root": 79,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 3.832
+    }
+  ]
+}

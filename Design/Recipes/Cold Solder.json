@@ -1,0 +1,43 @@
+[
+  {
+    "name": "FreeAMP",
+    "controls": {
+      "Drive": 0.691,
+      "Mix": 0.63,
+      "Output Gain": 0.439
+    }
+  },
+  {
+    "name": "Focusrite Red 2 EQ",
+    "controls": {
+      "HiPassFreq": 0.203,
+      "LowMidFreq": 0.54,
+      "LowMidGain": 0.438,
+      "HiMidFreq": 0.442,
+      "HiMidGain": 0.546,
+      "LowPassFreq": 0.824
+    }
+  },
+  {
+    "name": "Tape Flanger",
+    "controls": {
+      "Delay": 0.248,
+      "Drive": 0.118,
+      "Feedback": 0.467,
+      "Mix": 0.349,
+      "LFO Rate": 0.617,
+      "Flange Depth": 0.557,
+      "Wow Depth": 0.026,
+      "Flutter Depth": 0.031,
+      "Noise Gain": 0
+    }
+  },
+  {
+    "name": "Revolv",
+    "controls": {
+      "Mix": 0.148,
+      "Pre Delay": 0.071,
+      "EQ Lo Freq": 0.149
+    }
+  }
+]

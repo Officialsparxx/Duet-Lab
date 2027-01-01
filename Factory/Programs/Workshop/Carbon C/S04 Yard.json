@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / S04 Yard",
+  "description": "Snares · C4. A hollow slap with a small room around it. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/Snares/S04 Yard - C4.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / K02 Turnpike",
+  "description": "Kicks · C2. Dense first punch with the sharp edge rolled off. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/Kicks/K02 Turnpike - C2.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

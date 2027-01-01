@@ -1,0 +1,86 @@
+{
+  "duetmap": 1,
+  "name": "Frost Line",
+  "zones": [
+    {
+      "file": "Frost Line/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.794,
+      "loopStart": 35840,
+      "loopEnd": 87497,
+      "xfade": 10560
+    },
+    {
+      "file": "Frost Line/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.764,
+      "loopStart": 35840,
+      "loopEnd": 100605,
+      "xfade": 10560
+    },
+    {
+      "file": "Frost Line/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.824,
+      "loopStart": 35840,
+      "loopEnd": 89209,
+      "xfade": 10560
+    },
+    {
+      "file": "Frost Line/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.804,
+      "loopStart": 35840,
+      "loopEnd": 93747,
+      "xfade": 10560
+    },
+    {
+      "file": "Frost Line/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.83,
+      "loopStart": 35840,
+      "loopEnd": 100462,
+      "xfade": 10560
+    },
+    {
+      "file": "Frost Line/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.77,
+      "loopStart": 35840,
+      "loopEnd": 88360,
+      "xfade": 10560
+    },
+    {
+      "file": "Frost Line/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.96,
+      "loopStart": 35840,
+      "loopEnd": 99483,
+      "xfade": 10560
+    },
+    {
+      "file": "Frost Line/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.864,
+      "loopStart": 35840,
+      "loopEnd": 100441,
+      "xfade": 10560
+    }
+  ]
+}

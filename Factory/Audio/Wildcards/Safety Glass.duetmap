@@ -1,0 +1,174 @@
+{
+  "duetmap": 1,
+  "name": "Safety Glass",
+  "zones": [
+    {
+      "file": "Low Tide/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": 3.773
+    },
+    {
+      "file": "Low Tide/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": 4.399
+    },
+    {
+      "file": "Low Tide/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": 1.562
+    },
+    {
+      "file": "Low Tide/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": 1.627
+    },
+    {
+      "file": "Low Tide/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -1.34
+    },
+    {
+      "file": "Low Tide/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -0.551
+    },
+    {
+      "file": "Low Tide/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -0.894
+    },
+    {
+      "file": "Low Tide/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -0.164
+    },
+    {
+      "file": "Cut Flowers/036 001 1.wav",
+      "root": 36,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -0.025
+    },
+    {
+      "file": "Cut Flowers/043 001 1.wav",
+      "root": 43,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -0.384
+    },
+    {
+      "file": "Cut Flowers/048 001 1.wav",
+      "root": 48,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": 0.222
+    },
+    {
+      "file": "Cut Flowers/055 001 1.wav",
+      "root": 55,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": 0.069
+    },
+    {
+      "file": "Cut Flowers/060 001 1.wav",
+      "root": 60,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -0.978
+    },
+    {
+      "file": "Cut Flowers/067 001 1.wav",
+      "root": 67,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -0.786
+    },
+    {
+      "file": "Cut Flowers/072 001 1.wav",
+      "root": 72,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -1.145
+    },
+    {
+      "file": "Cut Flowers/079 001 1.wav",
+      "root": 79,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -0.106
+    },
+    {
+      "file": "Wheel Well/036 001 1.wav",
+      "root": 36,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -2.311
+    },
+    {
+      "file": "Wheel Well/043 001 1.wav",
+      "root": 43,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -1.069
+    },
+    {
+      "file": "Wheel Well/048 001 1.wav",
+      "root": 48,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -1.061
+    },
+    {
+      "file": "Wheel Well/055 001 1.wav",
+      "root": 55,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -1.833
+    },
+    {
+      "file": "Wheel Well/060 001 1.wav",
+      "root": 60,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -2.787
+    },
+    {
+      "file": "Wheel Well/067 001 1.wav",
+      "root": 67,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.525
+    },
+    {
+      "file": "Wheel Well/072 001 1.wav",
+      "root": 72,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": 0.327
+    },
+    {
+      "file": "Wheel Well/079 001 1.wav",
+      "root": 79,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -0.794
+    }
+  ]
+}

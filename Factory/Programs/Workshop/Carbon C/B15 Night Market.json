@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / B15 Night Market",
+  "description": "808s · C1. A tight knock followed by two waves of grit. The note stays put as the edge fans out. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/808s/B15 Night Market - C1.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

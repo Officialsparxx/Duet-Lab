@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / B10 Skip Trace",
+  "description": "808s · C1. A very short C. The near-silent gap after it is part of the sound. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/808s/B10 Skip Trace - C1.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

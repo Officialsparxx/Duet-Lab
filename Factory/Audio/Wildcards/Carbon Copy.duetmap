@@ -1,0 +1,62 @@
+{
+  "duetmap": 1,
+  "name": "Carbon Copy",
+  "zones": [
+    {
+      "file": "Carbon Copy/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.338
+    },
+    {
+      "file": "Carbon Copy/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.056
+    },
+    {
+      "file": "Carbon Copy/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.793
+    },
+    {
+      "file": "Carbon Copy/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.327
+    },
+    {
+      "file": "Carbon Copy/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.489
+    },
+    {
+      "file": "Carbon Copy/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.204
+    },
+    {
+      "file": "Carbon Copy/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.628
+    },
+    {
+      "file": "Carbon Copy/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.026
+    }
+  ]
+}

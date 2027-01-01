@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / M07 Chime",
+  "description": "Melodic · C5. Bright C with a sharp tine and a slow, wide reflection. Play MIDI 60 for the original recording. For the editable synth, search Carbon C / Chime.",
+  "oneShotFile": "factory:Carbon C/Melodic/M07 Chime - C5.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

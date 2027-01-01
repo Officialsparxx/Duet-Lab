@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / B04 Cold Steel",
+  "description": "808s · C1. The low C drops back after the hit. Upper harmonics keep the note audible. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/808s/B04 Cold Steel - C1.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "duetmap": 1,
+  "name": "Lip Read",
+  "zones": [
+    {
+      "file": "Lip Read/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": 1.474
+    },
+    {
+      "file": "Lip Read/036 079 1.wav",
+      "root": 36,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 0.435
+    },
+    {
+      "file": "Lip Read/040 001 1.wav",
+      "root": 40,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": 0.98
+    },
+    {
+      "file": "Lip Read/040 079 1.wav",
+      "root": 40,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 1.33
+    },
+    {
+      "file": "Lip Read/044 001 1.wav",
+      "root": 44,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": 0.197
+    },
+    {
+      "file": "Lip Read/044 079 1.wav",
+      "root": 44,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -0.4
+    },
+    {
+      "file": "Lip Read/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -0.486
+    },
+    {
+      "file": "Lip Read/048 079 1.wav",
+      "root": 48,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 0.058
+    },
+    {
+      "file": "Lip Read/052 001 1.wav",
+      "root": 52,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -0.704
+    },
+    {
+      "file": "Lip Read/052 079 1.wav",
+      "root": 52,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 0.021
+    },
+    {
+      "file": "Lip Read/056 001 1.wav",
+      "root": 56,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -1.057
+    },
+    {
+      "file": "Lip Read/056 079 1.wav",
+      "root": 56,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -1.087
+    },
+    {
+      "file": "Lip Read/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": 0.225
+    },
+    {
+      "file": "Lip Read/060 079 1.wav",
+      "root": 60,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -0.155
+    },
+    {
+      "file": "Lip Read/064 001 1.wav",
+      "root": 64,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -3.502
+    },
+    {
+      "file": "Lip Read/064 079 1.wav",
+      "root": 64,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -4.315
+    },
+    {
+      "file": "Lip Read/068 001 1.wav",
+      "root": 68,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -1.52
+    },
+    {
+      "file": "Lip Read/068 079 1.wav",
+      "root": 68,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -2.006
+    },
+    {
+      "file": "Lip Read/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -1.586
+    },
+    {
+      "file": "Lip Read/072 079 1.wav",
+      "root": 72,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -0.399
+    },
+    {
+      "file": "Lip Read/076 001 1.wav",
+      "root": 76,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -1.947
+    },
+    {
+      "file": "Lip Read/076 079 1.wav",
+      "root": 76,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -0.271
+    },
+    {
+      "file": "Lip Read/080 001 1.wav",
+      "root": 80,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -4.593
+    },
+    {
+      "file": "Lip Read/080 079 1.wav",
+      "root": 80,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -3.078
+    },
+    {
+      "file": "Lip Read/084 001 1.wav",
+      "root": 84,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -3.751
+    },
+    {
+      "file": "Lip Read/084 079 1.wav",
+      "root": 84,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -4.774
+    }
+  ]
+}

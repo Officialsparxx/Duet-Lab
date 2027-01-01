@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / B17 Sable",
+  "description": "808s · C1. Rounded entrance and long, soft sub. A faint octave comes into focus halfway through. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/808s/B17 Sable - C1.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

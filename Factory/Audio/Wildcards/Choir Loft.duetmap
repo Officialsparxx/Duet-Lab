@@ -1,0 +1,96 @@
+{
+  "duetmap": 1,
+  "name": "Choir Loft",
+  "zones": [
+    {
+      "file": "Choir Loft/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.663,
+      "loopStart": 40320,
+      "loopEnd": 131558,
+      "xfade": 10512
+    },
+    {
+      "file": "Choir Loft/042 001 1.wav",
+      "root": 42,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.251,
+      "loopStart": 40320,
+      "loopEnd": 140606,
+      "xfade": 10512
+    },
+    {
+      "file": "Choir Loft/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.626,
+      "loopStart": 40320,
+      "loopEnd": 130824,
+      "xfade": 10512
+    },
+    {
+      "file": "Choir Loft/054 001 1.wav",
+      "root": 54,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.213,
+      "loopStart": 40320,
+      "loopEnd": 149688,
+      "xfade": 10512
+    },
+    {
+      "file": "Choir Loft/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.13,
+      "loopStart": 40320,
+      "loopEnd": 130824,
+      "xfade": 10512
+    },
+    {
+      "file": "Choir Loft/066 001 1.wav",
+      "root": 66,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -4.887,
+      "loopStart": 40320,
+      "loopEnd": 136714,
+      "xfade": 10512
+    },
+    {
+      "file": "Choir Loft/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -5.56,
+      "loopStart": 40320,
+      "loopEnd": 139355,
+      "xfade": 10512
+    },
+    {
+      "file": "Choir Loft/078 001 1.wav",
+      "root": 78,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -5.43,
+      "loopStart": 40320,
+      "loopEnd": 135222,
+      "xfade": 10512
+    },
+    {
+      "file": "Choir Loft/084 001 1.wav",
+      "root": 84,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -5.51,
+      "loopStart": 40320,
+      "loopEnd": 132108,
+      "xfade": 10512
+    }
+  ]
+}

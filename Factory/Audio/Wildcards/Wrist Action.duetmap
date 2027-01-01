@@ -1,0 +1,174 @@
+{
+  "duetmap": 1,
+  "name": "Wrist Action",
+  "zones": [
+    {
+      "file": "Pillow Talk/036 076 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.142
+    },
+    {
+      "file": "Pillow Talk/043 076 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.171
+    },
+    {
+      "file": "Pillow Talk/048 076 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.398
+    },
+    {
+      "file": "Pillow Talk/055 076 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.489
+    },
+    {
+      "file": "Pillow Talk/060 076 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.245
+    },
+    {
+      "file": "Pillow Talk/067 076 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 1.291
+    },
+    {
+      "file": "Pillow Talk/072 076 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 2.68
+    },
+    {
+      "file": "Pillow Talk/079 076 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 3.702
+    },
+    {
+      "file": "Grand Prix/036 076 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.884
+    },
+    {
+      "file": "Grand Prix/043 076 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.803
+    },
+    {
+      "file": "Grand Prix/048 076 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.672
+    },
+    {
+      "file": "Grand Prix/055 076 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.592
+    },
+    {
+      "file": "Grand Prix/060 076 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.887
+    },
+    {
+      "file": "Grand Prix/067 076 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.37
+    },
+    {
+      "file": "Grand Prix/072 076 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 1.084
+    },
+    {
+      "file": "Grand Prix/079 076 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.241
+    },
+    {
+      "file": "Wide Awake/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.08
+    },
+    {
+      "file": "Wide Awake/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 1.119
+    },
+    {
+      "file": "Wide Awake/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 1.625
+    },
+    {
+      "file": "Wide Awake/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.98
+    },
+    {
+      "file": "Wide Awake/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 1.889
+    },
+    {
+      "file": "Wide Awake/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 3.046
+    },
+    {
+      "file": "Wide Awake/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 4.165
+    },
+    {
+      "file": "Wide Awake/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 3.583
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "duetmap": 1,
+  "name": "Nickel Roll",
+  "zones": [
+    {
+      "file": "Nickel Roll/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -3.789
+    },
+    {
+      "file": "Nickel Roll/036 079 1.wav",
+      "root": 36,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -2.171
+    },
+    {
+      "file": "Nickel Roll/040 001 1.wav",
+      "root": 40,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -3.381
+    },
+    {
+      "file": "Nickel Roll/040 079 1.wav",
+      "root": 40,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -0.854
+    },
+    {
+      "file": "Nickel Roll/044 001 1.wav",
+      "root": 44,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -2.147
+    },
+    {
+      "file": "Nickel Roll/044 079 1.wav",
+      "root": 44,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 0.295
+    },
+    {
+      "file": "Nickel Roll/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -1.567
+    },
+    {
+      "file": "Nickel Roll/048 079 1.wav",
+      "root": 48,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 0.434
+    },
+    {
+      "file": "Nickel Roll/052 001 1.wav",
+      "root": 52,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -1.792
+    },
+    {
+      "file": "Nickel Roll/052 079 1.wav",
+      "root": 52,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 0.011
+    },
+    {
+      "file": "Nickel Roll/056 001 1.wav",
+      "root": 56,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -1.743
+    },
+    {
+      "file": "Nickel Roll/056 079 1.wav",
+      "root": 56,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -0.593
+    },
+    {
+      "file": "Nickel Roll/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -1.823
+    },
+    {
+      "file": "Nickel Roll/060 079 1.wav",
+      "root": 60,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -0.016
+    },
+    {
+      "file": "Nickel Roll/064 001 1.wav",
+      "root": 64,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -2.28
+    },
+    {
+      "file": "Nickel Roll/064 079 1.wav",
+      "root": 64,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -1.245
+    },
+    {
+      "file": "Nickel Roll/068 001 1.wav",
+      "root": 68,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -3.287
+    },
+    {
+      "file": "Nickel Roll/068 079 1.wav",
+      "root": 68,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -2.192
+    },
+    {
+      "file": "Nickel Roll/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -3.354
+    },
+    {
+      "file": "Nickel Roll/072 079 1.wav",
+      "root": 72,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -2.717
+    },
+    {
+      "file": "Nickel Roll/076 001 1.wav",
+      "root": 76,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -4.569
+    },
+    {
+      "file": "Nickel Roll/076 079 1.wav",
+      "root": 76,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -3.646
+    },
+    {
+      "file": "Nickel Roll/080 001 1.wav",
+      "root": 80,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -4.988
+    },
+    {
+      "file": "Nickel Roll/080 079 1.wav",
+      "root": 80,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -4.038
+    },
+    {
+      "file": "Nickel Roll/084 001 1.wav",
+      "root": 84,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -5.002
+    },
+    {
+      "file": "Nickel Roll/084 079 1.wav",
+      "root": 84,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -4.23
+    }
+  ]
+}

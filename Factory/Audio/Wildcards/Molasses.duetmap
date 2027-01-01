@@ -1,0 +1,69 @@
+{
+  "duetmap": 1,
+  "name": "Molasses",
+  "zones": [
+    {
+      "file": "Molasses/028 001 1.wav",
+      "root": 28,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.135
+    },
+    {
+      "file": "Molasses/033 001 1.wav",
+      "root": 33,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.521
+    },
+    {
+      "file": "Molasses/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.919
+    },
+    {
+      "file": "Molasses/040 001 1.wav",
+      "root": 40,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.649
+    },
+    {
+      "file": "Molasses/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.427
+    },
+    {
+      "file": "Molasses/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.798
+    },
+    {
+      "file": "Molasses/052 001 1.wav",
+      "root": 52,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.978
+    },
+    {
+      "file": "Molasses/057 001 1.wav",
+      "root": 57,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.332
+    },
+    {
+      "file": "Molasses/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.893
+    }
+  ]
+}

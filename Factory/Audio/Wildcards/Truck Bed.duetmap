@@ -1,0 +1,195 @@
+{
+  "duetmap": 1,
+  "name": "Truck Bed",
+  "zones": [
+    {
+      "file": "Oil Slick/028 001 1.wav",
+      "root": 28,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -2.521
+    },
+    {
+      "file": "Oil Slick/033 001 1.wav",
+      "root": 33,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -3.47
+    },
+    {
+      "file": "Oil Slick/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -2.49
+    },
+    {
+      "file": "Oil Slick/040 001 1.wav",
+      "root": 40,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -3.282
+    },
+    {
+      "file": "Oil Slick/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -1.888
+    },
+    {
+      "file": "Oil Slick/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -3.104
+    },
+    {
+      "file": "Oil Slick/052 001 1.wav",
+      "root": 52,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -1.509
+    },
+    {
+      "file": "Oil Slick/057 001 1.wav",
+      "root": 57,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -3.375
+    },
+    {
+      "file": "Oil Slick/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -2.48
+    },
+    {
+      "file": "Curb Stop/028 001 1.wav",
+      "root": 28,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -0.978
+    },
+    {
+      "file": "Curb Stop/033 001 1.wav",
+      "root": 33,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -1.173
+    },
+    {
+      "file": "Curb Stop/036 001 1.wav",
+      "root": 36,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -0.852
+    },
+    {
+      "file": "Curb Stop/040 001 1.wav",
+      "root": 40,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -0.214
+    },
+    {
+      "file": "Curb Stop/043 001 1.wav",
+      "root": 43,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -0.236
+    },
+    {
+      "file": "Curb Stop/048 001 1.wav",
+      "root": 48,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -0.74
+    },
+    {
+      "file": "Curb Stop/052 001 1.wav",
+      "root": 52,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -1.359
+    },
+    {
+      "file": "Curb Stop/057 001 1.wav",
+      "root": 57,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -2.587
+    },
+    {
+      "file": "Curb Stop/060 001 1.wav",
+      "root": 60,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -2.221
+    },
+    {
+      "file": "Top Heavy/028 001 1.wav",
+      "root": 28,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -2.671
+    },
+    {
+      "file": "Top Heavy/033 001 1.wav",
+      "root": 33,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -2.417
+    },
+    {
+      "file": "Top Heavy/036 001 1.wav",
+      "root": 36,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -2.291
+    },
+    {
+      "file": "Top Heavy/040 001 1.wav",
+      "root": 40,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -2.27
+    },
+    {
+      "file": "Top Heavy/043 001 1.wav",
+      "root": 43,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -1.978
+    },
+    {
+      "file": "Top Heavy/048 001 1.wav",
+      "root": 48,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -1.901
+    },
+    {
+      "file": "Top Heavy/052 001 1.wav",
+      "root": 52,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -1.965
+    },
+    {
+      "file": "Top Heavy/057 001 1.wav",
+      "root": 57,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -2.291
+    },
+    {
+      "file": "Top Heavy/060 001 1.wav",
+      "root": 60,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -2.543
+    }
+  ]
+}

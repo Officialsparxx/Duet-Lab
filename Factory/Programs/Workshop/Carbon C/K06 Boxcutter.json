@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / K06 Boxcutter",
+  "description": "Kicks · C2. Short, woody crack that leaves space for bass. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/Kicks/K06 Boxcutter - C2.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

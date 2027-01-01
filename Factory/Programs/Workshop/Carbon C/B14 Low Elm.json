@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / B14 Low Elm",
+  "description": "808s · C1. Hollow C with a woody third. Play MIDI 60 for the original recording. For the editable synth, search Carbon C / Low Elm.",
+  "oneShotFile": "factory:Carbon C/808s/B14 Low Elm - C1.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

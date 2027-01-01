@@ -1,0 +1,96 @@
+{
+  "duetmap": 1,
+  "name": "Arc Light",
+  "zones": [
+    {
+      "file": "Arc Light/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.663,
+      "loopStart": 40320,
+      "loopEnd": 166050,
+      "xfade": 10512
+    },
+    {
+      "file": "Arc Light/042 001 1.wav",
+      "root": 42,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.239,
+      "loopStart": 40320,
+      "loopEnd": 185234,
+      "xfade": 10512
+    },
+    {
+      "file": "Arc Light/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.965,
+      "loopStart": 40320,
+      "loopEnd": 174490,
+      "xfade": 10512
+    },
+    {
+      "file": "Arc Light/054 001 1.wav",
+      "root": 54,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.337,
+      "loopStart": 40320,
+      "loopEnd": 182380,
+      "xfade": 10512
+    },
+    {
+      "file": "Arc Light/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.182,
+      "loopStart": 40320,
+      "loopEnd": 168435,
+      "xfade": 10512
+    },
+    {
+      "file": "Arc Light/066 001 1.wav",
+      "root": 66,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.668,
+      "loopStart": 40320,
+      "loopEnd": 181083,
+      "xfade": 10512
+    },
+    {
+      "file": "Arc Light/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.684,
+      "loopStart": 40320,
+      "loopEnd": 175590,
+      "xfade": 10512
+    },
+    {
+      "file": "Arc Light/078 001 1.wav",
+      "root": 78,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.887,
+      "loopStart": 40320,
+      "loopEnd": 172391,
+      "xfade": 10512
+    },
+    {
+      "file": "Arc Light/084 001 1.wav",
+      "root": 84,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.833,
+      "loopStart": 40320,
+      "loopEnd": 178985,
+      "xfade": 10512
+    }
+  ]
+}

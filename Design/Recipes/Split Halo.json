@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Tape Chorus",
+    "controls": {
+      "Mix": 0.317,
+      "Delay": 0.338,
+      "Stereo Spread": 0.856,
+      "Feedback": 0.59,
+      "Wow Depth": 0.038,
+      "Flutter Depth": 0.043,
+      "Random Channel Unsync": 1,
+      "Random Depth": 0.046,
+      "Drive": 0.139,
+      "Output Pad": 0.472
+    }
+  },
+  {
+    "name": "Tape Delay",
+    "controls": {
+      "Mix": 0.313,
+      "Feedback": 0.275,
+      "Delay 1": 0.389,
+      "Delay 2": 0.469,
+      "Delay 3": 0.561,
+      "Delay 4": 0.689,
+      "Level 1": 0.71,
+      "Level 2": 0.553,
+      "Level 3": 0.339,
+      "Level 4": 0.177,
+      "Pan 1": 0.17,
+      "Pan 2": 0.813,
+      "Pan 3": 0.312,
+      "Pan 4": 0.61,
+      "Drive": 0.127,
+      "Spacing": 0.27,
+      "Apply Noise Gate": 1,
+      "Noise Gain": 0
+    }
+  },
+  {
+    "name": "Saphira Stereo",
+    "controls": {
+      "Warmth Send": 0.592,
+      "Warmth Return": 0.541,
+      "Edge Send": 0.563,
+      "Edge Return": 0.617,
+      "Tape Depth": 0.327
+    }
+  }
+]

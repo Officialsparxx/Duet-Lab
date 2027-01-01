@@ -1,0 +1,230 @@
+{
+  "duetmap": 1,
+  "name": "Rain Barrel",
+  "zones": [
+    {
+      "file": "Raindance/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.591
+    },
+    {
+      "file": "Raindance/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.056
+    },
+    {
+      "file": "Raindance/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.922
+    },
+    {
+      "file": "Raindance/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.353
+    },
+    {
+      "file": "Raindance/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.653
+    },
+    {
+      "file": "Raindance/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.226
+    },
+    {
+      "file": "Raindance/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.546
+    },
+    {
+      "file": "Raindance/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.509
+    },
+    {
+      "file": "Root Beer/036 076 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.065
+    },
+    {
+      "file": "Root Beer/043 076 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 2.339
+    },
+    {
+      "file": "Root Beer/048 076 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.889
+    },
+    {
+      "file": "Root Beer/055 076 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.279
+    },
+    {
+      "file": "Root Beer/060 076 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.768
+    },
+    {
+      "file": "Root Beer/067 076 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 1.246
+    },
+    {
+      "file": "Root Beer/072 076 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.232
+    },
+    {
+      "file": "Root Beer/079 076 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.542
+    },
+    {
+      "file": "Raindance/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.591
+    },
+    {
+      "file": "Raindance/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.056
+    },
+    {
+      "file": "Raindance/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.922
+    },
+    {
+      "file": "Raindance/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.353
+    },
+    {
+      "file": "Raindance/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.653
+    },
+    {
+      "file": "Raindance/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.226
+    },
+    {
+      "file": "Raindance/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.546
+    },
+    {
+      "file": "Raindance/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.509
+    },
+    {
+      "file": "Fracture/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.759
+    },
+    {
+      "file": "Fracture/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.283
+    },
+    {
+      "file": "Fracture/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.937
+    },
+    {
+      "file": "Fracture/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.06
+    },
+    {
+      "file": "Fracture/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.11
+    },
+    {
+      "file": "Fracture/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.507
+    },
+    {
+      "file": "Fracture/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.408
+    },
+    {
+      "file": "Fracture/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.065
+    }
+  ]
+}

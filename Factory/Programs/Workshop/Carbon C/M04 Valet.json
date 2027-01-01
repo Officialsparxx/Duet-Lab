@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / M04 Valet",
+  "description": "Melodic · C2. Bowed C, drawn out and spread across a darker room. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/Melodic/M04 Valet - C2.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

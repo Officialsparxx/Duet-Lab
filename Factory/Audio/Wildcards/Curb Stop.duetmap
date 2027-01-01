@@ -1,0 +1,69 @@
+{
+  "duetmap": 1,
+  "name": "Curb Stop",
+  "zones": [
+    {
+      "file": "Curb Stop/028 001 1.wav",
+      "root": 28,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.038
+    },
+    {
+      "file": "Curb Stop/033 001 1.wav",
+      "root": 33,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.233
+    },
+    {
+      "file": "Curb Stop/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.912
+    },
+    {
+      "file": "Curb Stop/040 001 1.wav",
+      "root": 40,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.274
+    },
+    {
+      "file": "Curb Stop/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.296
+    },
+    {
+      "file": "Curb Stop/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.8
+    },
+    {
+      "file": "Curb Stop/052 001 1.wav",
+      "root": 52,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.419
+    },
+    {
+      "file": "Curb Stop/057 001 1.wav",
+      "root": 57,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.647
+    },
+    {
+      "file": "Curb Stop/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.281
+    }
+  ]
+}

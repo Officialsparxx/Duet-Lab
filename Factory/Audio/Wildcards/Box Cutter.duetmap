@@ -1,0 +1,118 @@
+{
+  "duetmap": 1,
+  "name": "Box Cutter",
+  "zones": [
+    {
+      "file": "Box Cutter/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -0.438
+    },
+    {
+      "file": "Box Cutter/036 076 1.wav",
+      "root": 36,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": -0.037
+    },
+    {
+      "file": "Box Cutter/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -0.108
+    },
+    {
+      "file": "Box Cutter/043 076 1.wav",
+      "root": 43,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": -0.656
+    },
+    {
+      "file": "Box Cutter/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -0.602
+    },
+    {
+      "file": "Box Cutter/048 076 1.wav",
+      "root": 48,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": -0.151
+    },
+    {
+      "file": "Box Cutter/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -0.542
+    },
+    {
+      "file": "Box Cutter/055 076 1.wav",
+      "root": 55,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": -0.576
+    },
+    {
+      "file": "Box Cutter/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -1.721
+    },
+    {
+      "file": "Box Cutter/060 076 1.wav",
+      "root": 60,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": -1.351
+    },
+    {
+      "file": "Box Cutter/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -0.59
+    },
+    {
+      "file": "Box Cutter/067 076 1.wav",
+      "root": 67,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": 0.568
+    },
+    {
+      "file": "Box Cutter/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -1.995
+    },
+    {
+      "file": "Box Cutter/072 076 1.wav",
+      "root": 72,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": 0.593
+    },
+    {
+      "file": "Box Cutter/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": 0.882
+    },
+    {
+      "file": "Box Cutter/079 076 1.wav",
+      "root": 79,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": 1.989
+    }
+  ]
+}

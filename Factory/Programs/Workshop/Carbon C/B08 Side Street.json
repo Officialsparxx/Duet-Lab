@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / B08 Side Street",
+  "description": "808s · C1. Less pitch travel and a low, dry bark. Designed to leave room for a separate kick. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/808s/B08 Side Street - C1.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

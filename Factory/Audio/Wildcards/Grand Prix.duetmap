@@ -1,0 +1,118 @@
+{
+  "duetmap": 1,
+  "name": "Grand Prix",
+  "zones": [
+    {
+      "file": "Grand Prix/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -2.266
+    },
+    {
+      "file": "Grand Prix/036 076 1.wav",
+      "root": 36,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": -1.884
+    },
+    {
+      "file": "Grand Prix/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -3.461
+    },
+    {
+      "file": "Grand Prix/043 076 1.wav",
+      "root": 43,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": -2.803
+    },
+    {
+      "file": "Grand Prix/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -1.983
+    },
+    {
+      "file": "Grand Prix/048 076 1.wav",
+      "root": 48,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": -1.672
+    },
+    {
+      "file": "Grand Prix/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -3.298
+    },
+    {
+      "file": "Grand Prix/055 076 1.wav",
+      "root": 55,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": -2.592
+    },
+    {
+      "file": "Grand Prix/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -2.748
+    },
+    {
+      "file": "Grand Prix/060 076 1.wav",
+      "root": 60,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": -1.887
+    },
+    {
+      "file": "Grand Prix/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -3.057
+    },
+    {
+      "file": "Grand Prix/067 076 1.wav",
+      "root": 67,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": -3.37
+    },
+    {
+      "file": "Grand Prix/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -0.232
+    },
+    {
+      "file": "Grand Prix/072 076 1.wav",
+      "root": 72,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": 1.084
+    },
+    {
+      "file": "Grand Prix/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": 0.248
+    },
+    {
+      "file": "Grand Prix/079 076 1.wav",
+      "root": 79,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": -0.241
+    }
+  ]
+}

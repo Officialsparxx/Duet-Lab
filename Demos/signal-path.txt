@@ -1,0 +1,11 @@
+Wildcards / Signal path
+Each group plays a dry input, the Duet Rack FX return and the finished instrument.
+Each take is level matched and shortened. The last take also includes live synth layers.
+
+Start    MIDI    Wheel on final    Instrument and effects
+00.00    60         0             Low Tide    SoundShifter Pitch > RVerb > J37
+08.33    60       109             Slushy    MannyM Distortion > MondoMod
+13.49    36        26             Swing Arm    MannyM Distortion > Saphira > SSLChannel
+20.26    60        89             Stick Shift    J37 > MondoMod > H-Delay
+27.18    60        78             Side Chapel    Enigma > H-Reverb
+38.27    60        44             Rip Current    Doubler2 > H-Reverb > J37

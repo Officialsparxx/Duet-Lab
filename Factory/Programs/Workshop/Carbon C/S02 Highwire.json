@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / S02 Highwire",
+  "description": "Snares · C5. High tuned pop with a quick tail for rolls. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/Snares/S02 Highwire - C5.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

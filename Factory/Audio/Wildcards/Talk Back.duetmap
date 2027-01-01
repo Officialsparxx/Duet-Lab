@@ -1,0 +1,188 @@
+{
+  "duetmap": 1,
+  "name": "Talk Back",
+  "zones": [
+    {
+      "file": "Talk Back/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": 3.51
+    },
+    {
+      "file": "Talk Back/036 079 1.wav",
+      "root": 36,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 3.787
+    },
+    {
+      "file": "Talk Back/040 001 1.wav",
+      "root": 40,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": 1.648
+    },
+    {
+      "file": "Talk Back/040 079 1.wav",
+      "root": 40,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 2.993
+    },
+    {
+      "file": "Talk Back/044 001 1.wav",
+      "root": 44,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": 1.993
+    },
+    {
+      "file": "Talk Back/044 079 1.wav",
+      "root": 44,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 2.047
+    },
+    {
+      "file": "Talk Back/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": 1.95
+    },
+    {
+      "file": "Talk Back/048 079 1.wav",
+      "root": 48,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 2.039
+    },
+    {
+      "file": "Talk Back/052 001 1.wav",
+      "root": 52,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": 1.241
+    },
+    {
+      "file": "Talk Back/052 079 1.wav",
+      "root": 52,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 0.79
+    },
+    {
+      "file": "Talk Back/056 001 1.wav",
+      "root": 56,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": 0.434
+    },
+    {
+      "file": "Talk Back/056 079 1.wav",
+      "root": 56,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 0.112
+    },
+    {
+      "file": "Talk Back/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -0.764
+    },
+    {
+      "file": "Talk Back/060 079 1.wav",
+      "root": 60,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -0.669
+    },
+    {
+      "file": "Talk Back/064 001 1.wav",
+      "root": 64,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -0.443
+    },
+    {
+      "file": "Talk Back/064 079 1.wav",
+      "root": 64,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -0.839
+    },
+    {
+      "file": "Talk Back/068 001 1.wav",
+      "root": 68,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -0.429
+    },
+    {
+      "file": "Talk Back/068 079 1.wav",
+      "root": 68,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 0.686
+    },
+    {
+      "file": "Talk Back/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": 0.139
+    },
+    {
+      "file": "Talk Back/072 079 1.wav",
+      "root": 72,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 0.669
+    },
+    {
+      "file": "Talk Back/076 001 1.wav",
+      "root": 76,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -0.288
+    },
+    {
+      "file": "Talk Back/076 079 1.wav",
+      "root": 76,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": 0.024
+    },
+    {
+      "file": "Talk Back/080 001 1.wav",
+      "root": 80,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -2.073
+    },
+    {
+      "file": "Talk Back/080 079 1.wav",
+      "root": 80,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -1.128
+    },
+    {
+      "file": "Talk Back/084 001 1.wav",
+      "root": 84,
+      "velLo": 1,
+      "velHi": 78,
+      "gainDb": -3.807
+    },
+    {
+      "file": "Talk Back/084 079 1.wav",
+      "root": 84,
+      "velLo": 79,
+      "velHi": 127,
+      "gainDb": -3.846
+    }
+  ]
+}

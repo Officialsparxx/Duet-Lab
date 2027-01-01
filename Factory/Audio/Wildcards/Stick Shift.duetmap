@@ -1,0 +1,62 @@
+{
+  "duetmap": 1,
+  "name": "Stick Shift",
+  "zones": [
+    {
+      "file": "Stick Shift/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.214
+    },
+    {
+      "file": "Stick Shift/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.786
+    },
+    {
+      "file": "Stick Shift/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.004
+    },
+    {
+      "file": "Stick Shift/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.344
+    },
+    {
+      "file": "Stick Shift/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -4.558
+    },
+    {
+      "file": "Stick Shift/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.024
+    },
+    {
+      "file": "Stick Shift/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.934
+    },
+    {
+      "file": "Stick Shift/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.546
+    }
+  ]
+}

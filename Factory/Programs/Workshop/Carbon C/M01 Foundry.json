@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / M01 Foundry",
+  "description": "Melodic · C5. A heavy iron toll that blooms and wavers. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/Melodic/M01 Foundry - C5.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / H04 Crescent",
+  "description": "Hats · Unpitched. A long stereo tail with a faint metallic shimmer. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/Hats/H04 Crescent.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

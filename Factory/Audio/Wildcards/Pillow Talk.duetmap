@@ -1,0 +1,118 @@
+{
+  "duetmap": 1,
+  "name": "Pillow Talk",
+  "zones": [
+    {
+      "file": "Pillow Talk/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -2.001
+    },
+    {
+      "file": "Pillow Talk/036 076 1.wav",
+      "root": 36,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": -1.142
+    },
+    {
+      "file": "Pillow Talk/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -2.415
+    },
+    {
+      "file": "Pillow Talk/043 076 1.wav",
+      "root": 43,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": -2.171
+    },
+    {
+      "file": "Pillow Talk/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -2.616
+    },
+    {
+      "file": "Pillow Talk/048 076 1.wav",
+      "root": 48,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": -2.398
+    },
+    {
+      "file": "Pillow Talk/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -1.504
+    },
+    {
+      "file": "Pillow Talk/055 076 1.wav",
+      "root": 55,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": -1.489
+    },
+    {
+      "file": "Pillow Talk/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -1.805
+    },
+    {
+      "file": "Pillow Talk/060 076 1.wav",
+      "root": 60,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": 0.245
+    },
+    {
+      "file": "Pillow Talk/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": 0.176
+    },
+    {
+      "file": "Pillow Talk/067 076 1.wav",
+      "root": 67,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": 1.291
+    },
+    {
+      "file": "Pillow Talk/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": 1.235
+    },
+    {
+      "file": "Pillow Talk/072 076 1.wav",
+      "root": 72,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": 2.68
+    },
+    {
+      "file": "Pillow Talk/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": 1.246
+    },
+    {
+      "file": "Pillow Talk/079 076 1.wav",
+      "root": 79,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": 3.702
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "duetmap": 1,
+  "name": "Pit Crew",
+  "zones": [
+    {
+      "file": "Pit Crew/028 001 1.wav",
+      "root": 28,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.394
+    },
+    {
+      "file": "Pit Crew/033 001 1.wav",
+      "root": 33,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.415
+    },
+    {
+      "file": "Pit Crew/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.912
+    },
+    {
+      "file": "Pit Crew/040 001 1.wav",
+      "root": 40,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.461
+    },
+    {
+      "file": "Pit Crew/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.361
+    },
+    {
+      "file": "Pit Crew/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.227
+    },
+    {
+      "file": "Pit Crew/052 001 1.wav",
+      "root": 52,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.29
+    },
+    {
+      "file": "Pit Crew/057 001 1.wav",
+      "root": 57,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.368
+    },
+    {
+      "file": "Pit Crew/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.583
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "duetmap": 1,
+  "name": "Power Trip",
+  "zones": [
+    {
+      "file": "Power Trip/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.486,
+      "loopStart": 42576,
+      "loopEnd": 117689,
+      "xfade": 12000
+    },
+    {
+      "file": "Power Trip/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.503,
+      "loopStart": 42576,
+      "loopEnd": 133434,
+      "xfade": 12000
+    },
+    {
+      "file": "Power Trip/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.638,
+      "loopStart": 42576,
+      "loopEnd": 123560,
+      "xfade": 12000
+    },
+    {
+      "file": "Power Trip/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.949,
+      "loopStart": 42576,
+      "loopEnd": 131965,
+      "xfade": 12000
+    },
+    {
+      "file": "Power Trip/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.267,
+      "loopStart": 42576,
+      "loopEnd": 123560,
+      "xfade": 12000
+    },
+    {
+      "file": "Power Trip/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.751,
+      "loopStart": 42576,
+      "loopEnd": 132210,
+      "xfade": 12000
+    },
+    {
+      "file": "Power Trip/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.34,
+      "loopStart": 42576,
+      "loopEnd": 121358,
+      "xfade": 12000
+    },
+    {
+      "file": "Power Trip/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.883,
+      "loopStart": 42576,
+      "loopEnd": 114332,
+      "xfade": 12000
+    }
+  ]
+}

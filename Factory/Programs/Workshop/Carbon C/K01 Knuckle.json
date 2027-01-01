@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / K01 Knuckle",
+  "description": "Kicks · C1. Round, low thud with a small hollow tap. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/Kicks/K01 Knuckle - C1.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

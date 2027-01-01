@@ -1,0 +1,96 @@
+{
+  "duetmap": 1,
+  "name": "Wet Cement",
+  "zones": [
+    {
+      "file": "Wet Cement/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -4.603,
+      "loopStart": 40320,
+      "loopEnd": 168252,
+      "xfade": 10512
+    },
+    {
+      "file": "Wet Cement/042 001 1.wav",
+      "root": 42,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -4.045,
+      "loopStart": 40320,
+      "loopEnd": 149947,
+      "xfade": 10512
+    },
+    {
+      "file": "Wet Cement/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.519,
+      "loopStart": 40320,
+      "loopEnd": 168986,
+      "xfade": 10512
+    },
+    {
+      "file": "Wet Cement/054 001 1.wav",
+      "root": 54,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.93,
+      "loopStart": 40320,
+      "loopEnd": 150206,
+      "xfade": 10512
+    },
+    {
+      "file": "Wet Cement/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -4.396,
+      "loopStart": 40320,
+      "loopEnd": 155592,
+      "xfade": 10512
+    },
+    {
+      "file": "Wet Cement/066 001 1.wav",
+      "root": 66,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.855,
+      "loopStart": 40320,
+      "loopEnd": 149817,
+      "xfade": 10512
+    },
+    {
+      "file": "Wet Cement/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -4.442,
+      "loopStart": 40320,
+      "loopEnd": 151556,
+      "xfade": 10512
+    },
+    {
+      "file": "Wet Cement/078 001 1.wav",
+      "root": 78,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.266,
+      "loopStart": 40320,
+      "loopEnd": 152607,
+      "xfade": 10512
+    },
+    {
+      "file": "Wet Cement/084 001 1.wav",
+      "root": 84,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -4.15,
+      "loopStart": 40320,
+      "loopEnd": 155547,
+      "xfade": 10512
+    }
+  ]
+}

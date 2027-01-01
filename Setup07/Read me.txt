@@ -1,0 +1,45 @@
+DUET SYNTH   /   0.7.0   /   WINDOWS x64 VST3
+
+ENGINES
+
+For modular FM, open FM 1 through FM 4. Raise an operator's Output,
+choose a modulation source and increase Index. Each operator has its
+own envelope. Routing connects the Matrix to the new engines.
+
+For additive synthesis, raise Level on Additive. Shape harmonics 1 to 4
+there and 5 to 16 on Partials.
+
+In Multisample, use Load map or drop a .duetmap for key and velocity
+zones, round robin and loops. Keep its WAV files in their relative
+folders. To edit the second layer, exchange A and B in Stack.
+
+INSTALL
+
+Save your projects and close FL Studio and other plug-in hosts.
+Open Update Duet Synth.exe, approve the Windows administrator prompt,
+then confirm the update in the Duet dialog.
+
+The updater accepts this PC's verified Duet Synth 0.6.0 build only.
+It replaces the existing Duet Synth.vst3 and saves 0.6.0 here
+
+C:\Program Files\Common Files\VST3\Duet Synth.v0.6.0.bak
+
+It preserves earlier backups, Duet Insert, Duet Rack, your projects
+and your presets. Keep the extra VST3 copy in this package outside
+your scan folders to avoid loading a duplicate.
+
+RESTORE
+
+Keep this package and the backup. Save separate copies of projects
+using the new engines before rolling back. They require 0.7.0.
+
+Close plug-in hosts. From PowerShell in this folder run
+
+& '.\Update Duet Synth.exe' /restore
+
+Confirm both prompts. The verified backup becomes the active 0.6.0
+plug-in again. You can run the same updater again to return to 0.7.0.
+
+If the updater reports a lock, close any running plug-in scanners
+before retrying. If it reports an unexpected file or backup, preserve
+the files and verify the versions before making any changes.

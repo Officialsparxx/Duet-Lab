@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / P01 Tine",
+  "description": "Percussion · C5. Quick glass tip with a small wooden knock. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/Percussion/P01 Tine - C5.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

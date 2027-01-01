@@ -1,0 +1,785 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Duet • Sample Map</title>
+<style>
+:root{color-scheme:dark;--bg:#10141a;--card:#1a2029;--line:#323c49;--faint:#a9b7c9;--fg:#eff2f5;--orange:#ffac7d;--mint:#7ae1c2;--ice:#b3c1ff;--warn:#ffa89c;--ink:#10151c}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);margin:0;font:14px/1.45 system-ui,"Segoe UI",sans-serif}
+main{max-width:1560px;margin:auto;padding:18px 26px 22px}
+header,.row,.actions,.brand,.inline,.heading,.coverage,.label,.fbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.row,.heading,.coverage,.fbar{justify-content:space-between}
+header{padding-bottom:16px;border-bottom:1px solid var(--line)}
+.brand{font-weight:750;font-size:21px;letter-spacing:-.6px}.brand span{color:var(--faint);font-weight:450;border-left:1px solid var(--line);padding-left:14px;margin-left:4px;font-size:16px;letter-spacing:0}
+svg{display:block;flex:none}.brand svg{color:var(--orange)}
+h1,h2,h3,p{margin:0}h1{font-size:25px;line-height:1.2;letter-spacing:-.6px}h2{font-size:17px;letter-spacing:-.4px}
+button,input,select{color:inherit;background:#10151c;border:1px solid var(--line);border-radius:7px;font:inherit;min-width:0;padding:7px 10px}
+button{background:#2c3542;border-color:transparent;cursor:pointer;font-weight:600;transition:.1s background-color}
+button:hover:not(:disabled){background:#435063}
+button:disabled,input:disabled,select:disabled{opacity:.48;cursor:default}
+button.primary,button.audition{color:var(--ink);background:var(--orange)}
+button.primary:hover:not(:disabled){background:#ffcaab}
+button.audition{background:var(--mint)}button.audition:hover:not(:disabled){background:#b1f5df}
+button.ghost{background:transparent;border-color:var(--line)}
+button.danger{color:var(--warn)}
+input,select{font-variant-numeric:tabular-nums}input[type=range]{accent-color:var(--mint);padding:0;width:78px}
+input[type=checkbox]{accent-color:var(--orange)}
+input[aria-invalid=true],select[aria-invalid=true]{outline:1px solid var(--warn)}
+:focus-visible{outline:2px solid var(--ice);outline-offset:3px}
+[hidden]{display:none!important}
+.field{display:flex;flex-direction:column;gap:5px;font-size:12px;color:var(--faint);font-weight:600;min-width:0}
+.field input,.field select{color:var(--fg);font-size:14px;font-weight:450;width:100%}
+.muted,small,footer{color:var(--faint);font-size:13px}
+.tiny,.eyebrow,.metrics,.readout,th,.chip{font:12px/1.5 "Cascadia Mono",Consolas,monospace;letter-spacing:.35px;color:var(--faint)}
+.eyebrow,th,.chip{text-transform:uppercase}.metrics{display:flex;align-items:center;gap:16px;flex-wrap:wrap;font-size:13px}
+.metrics b{color:var(--fg);font-size:14px}.chip{font-size:11px;padding:3px 7px;border-radius:5px;border:1px solid #395852;color:var(--mint);letter-spacing:.8px}
+#name{font-size:23px;font-weight:650;width:min(100%,350px);letter-spacing:-.55px;padding:5px 9px;background:transparent;border-color:transparent}
+#name:hover,#name:focus{border-color:var(--line);background:#10151c}
+.meta{margin:14px 0 12px}.meta .inline{gap:6px}.meta .row{min-width:0}
+.card,dialog{background:var(--card);border:1px solid var(--line);border-radius:12px;min-width:0}
+.meta>*{min-width:0;max-width:100%}#path{overflow-wrap:anywhere}#found{max-width:100%}
+.welcome{display:grid;grid-template-columns:1.5fr 1fr;align-items:center;gap:22px;padding:24px;margin:18px 0;background:linear-gradient(120deg,#232937,#1b212a)}
+.welcome p{max-width:640px;color:#c6d0de;margin:9px 0 17px;line-height:1.6}
+code{color:var(--ice);font:13px Consolas,monospace}
+.example{display:grid;gap:9px;background:#121820;border:1px solid var(--line);border-radius:9px;padding:15px 19px}
+.example div{display:flex;justify-content:space-between;gap:12px;color:var(--faint);font-size:13px}
+.board{padding:15px 18px 12px}.board .inline label{font-size:13px;color:var(--faint)}
+.board input[type=number]{width:65px}.board #note{width:68px}.board .inline input{color:var(--fg);padding:5px 7px}
+.legend{display:flex;align-items:center;gap:14px;color:var(--faint);font-size:12px;flex-wrap:wrap}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:2px;background:var(--orange);margin-right:5px;vertical-align:-1px}
+.legend .rr{background:repeating-linear-gradient(-45deg,#adbbef,#adbbef 2px,#516485 2px,#516485 4px)}
+.legend .empty{background:#11161c;border:1px solid #516176}
+canvas{display:block;width:100%;touch-action:manipulation}
+#piano{height:146px;margin:12px 0 4px;cursor:crosshair}
+.readout{color:var(--mint);font-size:13px;overflow-wrap:anywhere}
+#feedback{margin:12px 0;display:flex;gap:10px;align-items:center;justify-content:space-between;min-height:27px}
+#notice{color:var(--faint);overflow-wrap:anywhere}
+#notice.bad,.bad,#saveState.bad{color:var(--warn)}
+#saveState{font-size:12px;flex:none;color:var(--mint)}
+.edit{display:grid;grid-template-columns:minmax(0,1fr) 338px;gap:14px;align-items:start}
+.heading{padding:13px 15px;gap:8px}.heading .actions,.inline.compact,.actions{gap:6px}
+.compact button,.heading button,.heading select,.mini{font-size:13px;padding:6px 9px}
+.scroll{overflow:auto;max-height:clamp(355px,47vh,650px);scrollbar-color:#495974 #131a22}
+table{border-spacing:0;min-width:765px;width:100%;font-variant-numeric:tabular-nums;table-layout:fixed}
+th{position:sticky;top:0;background:#151b24;z-index:1;padding:9px 3px;font-size:11px}
+td{text-align:center;padding:4px 3px;border-bottom:1px solid #2b3340;height:44px}
+td input{width:100%;font:13px Consolas,monospace;padding:6px 1px;text-align:center;border-radius:5px;background:transparent;border-color:transparent}
+td input:hover,td input:focus{background:#11171e;border-color:#45566b}
+td button{padding:4px 6px;max-width:100%;border-radius:5px;line-height:1.4;background:transparent}
+td .filename{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:left;font-weight:500;width:100%;font-size:13px;color:var(--fg)}
+td .play{color:var(--mint)}
+tbody tr:hover{background:#222b36}tr.sel{background:#283441;box-shadow:inset 3px 0 var(--orange)}tr.error td:first-child{box-shadow:inset 3px 0 var(--warn)}
+tr.sel .filename{color:var(--orange)}td:nth-child(3){color:var(--orange)}
+td:last-child{font:12px Consolas,monospace;color:var(--ice)}
+#emptyTable{text-align:center;padding:40px 15px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:var(--faint)}
+.tools{padding:12px 14px 14px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;border-top:1px solid var(--line)}
+.tools input{width:62px;padding:5px 6px}
+#inspector{padding:15px 16px}.zonehead{margin-bottom:12px}
+fieldset{margin:0;padding:0;border:0;min-width:0}fieldset:disabled{opacity:.6}
+#source{max-width:100%;text-overflow:ellipsis}
+#wave{height:84px;background:#10151c;border-radius:7px;margin:10px 0 6px;cursor:crosshair}
+.bands{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
+#loopFields{grid-template-columns:1fr 1fr 1fr}
+#loopFields input{padding:7px 5px}
+.loop{border-top:1px solid var(--line);padding-top:10px;margin-top:12px}
+#zoneNote{font-size:12px;line-height:1.5;overflow-wrap:anywhere;margin-top:6px}
+.nudge{margin-top:13px;padding-top:12px;border-top:1px solid var(--line)}
+footer{padding-top:15px}footer .row{gap:12px}footer p{max-width:780px}
+summary{cursor:pointer;color:var(--ice);margin-top:12px}details p{margin-top:9px;max-width:920px}
+dialog{padding:24px;width:min(94vw,460px);color:var(--fg)}dialog::backdrop{background:#000a}
+dialog p{margin:10px 0 20px;overflow-wrap:anywhere}dialog .actions{justify-content:flex-end}
+@media(max-width:1150px){main{padding:16px}.edit{grid-template-columns:minmax(0,1fr) 306px}.heading{padding:10px}.tools{padding:10px}.legend{gap:8px}}
+@media(max-width:915px){.edit,.welcome{grid-template-columns:1fr}.welcome{padding:18px}.coverage{gap:12px}.board{padding:12px}#piano{height:130px}.scroll{max-height:340px}.welcome .example{display:none}.meta .metrics{margin-left:10px}.brand span{font-size:15px}#feedback{align-items:start}}
+@media(max-width:550px){main{padding:11px}.chip{display:none}header button,.actions button{font-size:13px;padding:7px 9px}.brand{font-size:19px}#feedback{flex-direction:column-reverse}.metrics{gap:10px}.inline{gap:6px}.welcome h1{font-size:22px}}
+</style></head>
+<body>
+<main>
+<header>
+<div class="brand"><svg width="32" height="26" viewBox="0 0 32 26" stroke="currentColor" stroke-linecap="round" stroke-width="3" aria-hidden="true"><path d="M2 10v6M7 6v14M12 2v22M17 7v12M22 5v16M27 9v8"/></svg>Duet<span>Sample Map</span></div>
+<div class="actions">
+<button id="fresh" class="ghost" title="Clear this workspace and start a new library">New</button>
+<button id="folder">Choose folder</button><button id="open">Open map</button>
+<button id="save" class="primary" disabled>Save as…</button>
+<button id="download" class="ghost" disabled>Download</button>
+</div>
+</header>
+<input type="file" id="dirFiles" webkitdirectory multiple hidden><input type="file" id="mapFile" accept=".duetmap,application/json" hidden>
+<section class="welcome card" id="welcome">
+<div><h1>Turn a folder of WAVs into an instrument.</h1><p>Pick the folder where your map will live. Duet reads note names and velocity tags from filenames, groups alternate takes and finds the closest sample for each key. Your audio stays on this device.</p>
+<div class="actions"><button class="primary" id="begin">Choose WAV folder</button><button id="beginMap">Edit a .duetmap</button></div></div>
+<div class="example"><div><code>Glass_C4_v1_RR1.wav</code>soft · take 1</div><div><code>Glass_C4_v1_RR2.wav</code>soft · take 2</div><div><code>Glass_MIDI60_v2.wav</code>loud</div></div>
+</section>
+<div class="row meta">
+<div>
+<div class="inline"><input id="name" aria-label="Library name" maxlength="160" value="New instrument" placeholder="Library name" size="23"><span class="chip">Duetmap v1</span></div>
+<div class="inline" style="padding-left:10px"><span id="path" class="tiny">No source folder</span><select class="mini" id="found" aria-label="Open a map in this folder" hidden></select></div>
+</div>
+<div class="metrics"><span><b id="zones">0</b> zones</span><span><b id="groups">0</b> RR groups</span><span><b id="coverage">0%</b> mapped</span><span id="budget">0 / 24 Mi frames</span></div>
+</div>
+<section class="card board" aria-label="Key and velocity mapping">
+<div class="coverage">
+<div class="inline"><h2>Coverage</h2><div class="legend"><span><i></i>Selected</span><span><i class="rr"></i>Round robin</span><span><i class="empty"></i>Gap</span></div></div>
+<div class="inline">
+<label>Key <input id="note" value="C4" aria-label="Audition key, MIDI number or note name" spellcheck="false"></label>
+<label>Velocity <input id="vel" type="number" min="1" max="127" value="100"></label>
+<button id="play" class="audition mini">▶ Play</button>
+<button id="stop" class="mini" disabled>Stop</button>
+<label class="inline">Vol <input type="range" id="volume" value="58" min="0" max="100" aria-label="Audition volume"></label>
+</div>
+</div>
+<canvas id="piano" tabindex="0" role="group" aria-label="Coverage grid. Left and right change the key. Up and down adjust velocity. Space plays." aria-describedby="position"></canvas>
+<div class="row"><span class="readout" id="position">Click a cell to play a key at that velocity.</span><span class="tiny" id="octaveLabel">MIDI 60 = C4</span></div>
+</section>
+<div id="feedback"><p role="status" id="notice">Choose a folder or open a .duetmap to get started.</p><span id="saveState">Ready</span></div>
+<div class="edit">
+<section class="card">
+<div class="heading"><h2>Zones</h2><div class="actions">
+<button class="ghost" id="undo" disabled>Undo</button><button class="ghost" id="redo" disabled>Redo</button>
+<select id="octave" aria-label="Octave naming used by filenames and inputs"><option value="4">60 = C4</option><option value="5">60 = C5 · FL</option></select>
+<button id="automap" disabled>Auto-map</button><button id="add" disabled>+ Zone</button>
+</div></div>
+<div class="scroll" tabindex="0" role="region" aria-label="Editable zone list">
+<table aria-label="Sample assignments">
+<colgroup><col style="width:38px"><col><col style="width:55px"><col style="width:52px"><col style="width:52px"><col style="width:54px"><col style="width:54px"><col style="width:58px"><col style="width:62px"><col style="width:52px"></colgroup>
+<thead><tr><th aria-label="Preview">Play</th><th style="text-align:left;padding-left:9px">Sample</th><th>Root</th><th>Low</th><th>High</th><th>V min</th><th>V max</th><th>Gain dB</th><th>Cents</th><th>RR</th></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+<div id="emptyTable">Each WAV gets a playable zone. Add another zone to reuse a sample.</div>
+</div>
+<div class="tools">
+<div class="inline compact"><label class="muted">Start MIDI <input type="number" min="0" max="127" id="startMidi" value="60"></label><label class="muted">Step <input type="number" min="0" max="127" id="step" value="1"></label><button id="fill" disabled>Fill blank roots</button></div>
+<button class="mini ghost" id="issues" disabled>Next issue</button>
+</div>
+</section>
+<aside class="card" id="inspector">
+<div class="row zonehead"><h2 id="zoneTitle">Zone details</h2><button id="preview" class="mini" disabled>▶ Sample</button></div>
+<fieldset id="details" disabled>
+<label class="field">Source WAV<select id="source"></select></label>
+<canvas id="wave" aria-label="Waveform with trim and loop markers. Use the numeric fields below for precise edits."></canvas>
+<div class="row tiny"><span id="format">Select a source</span><span id="length"></span></div>
+<div class="bands">
+<label class="field">Start frame<input id="start" type="number" min="0" step="1"></label>
+<label class="field">End · exclusive<input id="end" type="number" min="4" step="1" placeholder="File end"></label>
+</div>
+<div class="row loop"><label><input type="checkbox" id="loop"> Loop while held</label><button class="mini ghost" id="resetTrim">Reset trim</button></div>
+<div class="bands" id="loopFields">
+<label class="field">Loop start<input id="loopStart" type="number" min="0" step="1"></label>
+<label class="field">Loop end<input id="loopEnd" type="number" min="16" step="1"></label>
+<label class="field">Crossfade<input id="xfade" type="number" min="0" placeholder="Auto" step="1"></label>
+</div>
+<p class="muted" id="zoneNote"></p>
+<div class="actions nudge"><button class="mini" id="up" aria-label="Move zone earlier in round robin order" title="Move zone earlier">↑</button><button class="mini" id="down" aria-label="Move zone later in round robin order" title="Move zone later">↓</button><button id="copy" class="mini">Duplicate</button><button id="remove" class="mini danger">Remove</button></div>
+</fieldset>
+</aside>
+</div>
+<footer>
+<div class="row"><p>Save the .duetmap in the selected folder, alongside its WAVs or their subfolders. In Duet Synth, open <strong>Engines → Multisample → Load map</strong>. Keep the library together when moving it.</p><span class="chip">Offline · No uploads</span></div>
+<details><summary>Notes, velocity tags, loops and limits</summary>
+<p><strong>Note names.</strong> Use <code>F#3</code>, <code>Db4</code>, <code>MIDI60</code> or <code>root_60</code>. MIDI numbers always use 0–127. Select the octave naming before importing files. Changing it later updates labels only. Use Auto-map to reinterpret filenames. Unlabelled roots stay blank unless a WAV contains an embedded root.</p>
+<p><strong>Velocity.</strong> Use <code>v1-63</code>, <code>vel64-127</code> for explicit ranges. Consecutive v1, v2… layers split velocity evenly. Other single tags like v35 and v90 split at the midpoint. Root and velocity are read from the basename. Repeated roots with identical key and velocity limits cycle in list order. The nearest eligible root wins, with lower roots winning ties.</p>
+<p><strong>Editing.</strong> Select a filename to trim it. Click the waveform to set the start, or Shift-click to set the end. End and loop end are exclusive. Crossfade defaults to 12 ms capped at a quarter of the loop. Press Escape to stop. Browser playback demonstrates the sample, tuning and loop. Duet's envelope, resampling and effects can change the result.</p>
+<p><strong>Library limits.</strong> Duet reads 1–512 zones, up to 24 Mi frames of unique audio and one MiB of map text. Each WAV should contain mono or stereo PCM or floating-point audio, 8–192 kHz, 4 frames to 60 seconds. No folder links or absolute file references. The map contains settings and relative paths only. Browser downloads may need moving from Downloads.</p>
+</details>
+</footer>
+</main>
+<script>
+'use strict';
+
+const $=id=>document.getElementById(id), cap=(v,a,b)=>Math.min(b,Math.max(a,v));
+const maxFrames=24*1024*1024, utf8=new TextEncoder(), natural=new Intl.Collator('en',{numeric:true,sensitivity:'base'});
+const tableFields=['root','lo','hi','velLo','velHi','gainDb','tune'], trimFields=['start','end','loopStart','loopEnd','xfade'];
+const labels=['Root','Low key','High key','Minimum velocity','Maximum velocity','Gain in decibels','Tune in cents'];
+const norm=p=>p.replaceAll('\\','/').toLowerCase();
+const defaults={root:null,lo:0,hi:127,velLo:1,velHi:127,gainDb:0,tune:0,start:0};
+const pitchNames=['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'];
+const pitch=n=>Number.isInteger(n)&&n>=0&&n<=127?pitchNames[n%12]+(Math.floor(n/12)-5+Number($('octave').value)):'';
+function noteNumber(s) {
+  const m=/^([A-G])([#b]?)(-?\d{1,2})$/i.exec(s.trim().replace('♯','#').replace('♭','b'));
+  if(!m)return s.trim()!==''?Number(s):null;
+  return (Number(m[3])+5-Number($('octave').value))*12+({C:0,D:2,E:4,F:5,G:7,A:9,B:11})[m[1].toUpperCase()]+(m[2]==='#'?1:m[2]?-1:0);
+}
+const check=(test,msg)=>{if(!test)throw new Error(msg)};
+function validPath(s) {
+  return typeof s==='string' && s.length>0 && Array.from(s).length<=1024 && /\.wav$/i.test(s)
+    && !/[\x00-\x1f:*?"<>|]/.test(s) && norm(s).split('/').every(x=>x&&!/[. ]$/.test(x)&&!/^(con|prn|aux|nul|com\d|lpt\d)$/i.test(x.split('.')[0].trim()));
+}
+function report(s,bad=false){$('notice').textContent=s;$('notice').classList.toggle('bad',bad)}
+function asButton(s,title,fn,cls='') {
+  const b=document.createElement('button');b.textContent=s;b.title=title;b.setAttribute('aria-label',title);b.className=cls;b.onclick=fn;return b;
+}
+let folder='',files=new Map(),mapFiles=[],zones=[],selected=-1,historyBack=[],future=[],dirty=false;
+let problems=[],groups=[],grid=[],groupOf=[],indexStats={},currentKey=60,currentVel=100;
+let context,master,voice,playID=0,waveID=0,lastAudio=null,scope=null,scanID=0,busy=false;
+const model=()=>JSON.stringify({zones,selected,name:$('name').value});
+function snapshot() {
+  historyBack.push(model());if(historyBack.length>36)historyBack.shift();
+  future=[];dirty=true;
+}
+function recover(from,to) {
+  if(!from.length)return;
+  stop();to.push(model());const old=JSON.parse(from.pop());
+  zones=old.zones;selected=old.selected;$('name').value=old.name;dirty=true;render();
+}
+function replace(data,name,edited) {
+  historyBack=[];future=[];dirty=edited;zones=data;selected=zones.length?0:-1;$('name').value=name;
+  stop();render();
+}
+function idle(value) {
+  busy=value;
+  for(const id of ['fresh','folder','open','begin','beginMap','found'])$(id).disabled=value;
+  for(const el of document.querySelectorAll('.edit,.meta,.board'))el.inert=value;
+  if(value){$('save').disabled=true;$('download').disabled=true}
+}
+function safe(fn){return async function(...a){try{await fn.apply(this,a)}catch(e){if(e.name!=='AbortError')report(e.message||String(e),true)}}}
+window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue=''}});
+
+// Match Duet's RIFF bounds and supported formats. Only read the data chunk when needed.
+async function wavHeader(file) {
+  const read=async (i,n)=>new DataView(await file.slice(i,i+n).arrayBuffer());
+  const four=(v,n)=>String.fromCharCode(...new Uint8Array(v.buffer,n,4));
+  check(file.size>=44 && file.size<=128*1024*1024,'Expected a WAV under 128 MiB');
+  const h=await read(0,12);check(four(h,0)==='RIFF'&&four(h,8)==='WAVE','Expected RIFF WAVE audio');
+  const end=h.getUint32(4,true)+8;check(end<=file.size&&end>=44,'Truncated WAV');
+  let off=0,len=0,channels=0,rate,bits,stride,float,root=null,chunks=0;
+  for(let pos=12;pos<end;) {
+    check(++chunks<=4096&&pos+8<=end,'Invalid WAV chunk list');
+    const c=await read(pos,8),tag=four(c,0),size=c.getUint32(4,true);
+    pos+=8;check(pos+size<=end,'Truncated WAV chunk');
+    if(tag==='fmt ') {
+      check(!channels&&size>=16,'Invalid format chunk');
+      const fmt=await read(pos,Math.min(size,40));let type=fmt.getUint16(0,true);
+      if(type===65534) {
+        check(size>=40&&fmt.getUint16(16,true)>=22&&[0,0,16,0,128,0,0,170,0,56,155,113].every((a,i)=>fmt.getUint8(i+28)===a),'Unsupported extensible WAV');
+        type=fmt.getUint32(24,true);
+      }
+      float=type===3;channels=fmt.getUint16(2,true);rate=fmt.getUint32(4,true);
+      stride=fmt.getUint16(12,true);bits=fmt.getUint16(14,true);
+      check(type===1?[8,16,24,32].includes(bits):float&&[32,64].includes(bits),'Expected PCM or floating-point WAV');
+      check([1,2].includes(channels)&&stride===channels*bits/8&&rate>=8000&&rate<=192000,'Expected mono or stereo 8–192 kHz audio');
+    } else if(tag==='data') {
+      check(!off&&size>0,'Invalid data chunk');off=pos;len=size;
+    } else if(tag==='smpl'&&size>=16) {
+      const m=(await read(pos+12,4)).getUint32(0,true);if(m<=127)root=m;
+    }
+    pos+=size+(size&1);
+  }
+  check(off&&channels&&len%stride===0,'Incomplete WAV data');
+  const count=len/stride;check(count>=4&&count<=rate*60,'Audio must be 4 frames to 60 seconds');
+  if(float)for(let i=off;i<off+len;i+=1048576) {
+    const block=await read(i,Math.min(off+len-i,1048576));
+    for(let j=0;j<block.byteLength;j+=bits/8)
+      check(Math.abs(bits===32?block.getFloat32(j,true):block.getFloat64(j,true))<=16,'Invalid floating-point sample');
+  }
+  return {off,len,channels,rate,bits,stride,float,root,count};
+}
+function parseStem(meta) {
+  const file=meta.path, s=file.split('/').pop().slice(0,-4);
+  const tag=/(?:^|[^a-z0-9])(?:midi|root|key|note)[_:= -]*(\d{1,3})(?!\d)/i.exec(s);
+  const key=/(?:^|[^a-z0-9])([a-g][#b♯♭]?-?\d{1,2})(?![a-z0-9])/i.exec(s);
+  const root=tag?+tag[1]:key?noteNumber(key[1]):meta.root??null;
+  const vel=/(?:^|[^a-z0-9])(?:v|vel|velocity)[_:= ]*(\d{1,3})(?:\s*(?:-|_|to)\s*(\d{1,3}))?(?!\d)/i.exec(s);
+  const rr=/(?:^|[^a-z0-9])(?:rr|roundrobin|take)[ _-]*(\d+)/i.exec(s);
+  const z={...defaults,file,root};
+  if(vel?.[2]){z.velLo=+vel[1];z.velHi=+vel[2]}
+  return {z,center:vel&&!vel[2]?+vel[1]:null,rr:rr?+rr[1]:0};
+}
+function autoZones() {
+  const list=Array.from(files.values()).filter(f=>!f.error).map(parseStem);
+  check(list.length<=512,'More than 512 WAVs. Select a smaller folder or add individual zones.');
+  const byRoot=new Map();
+  for(const a of list)if(a.center!==null) {
+    if(!byRoot.has(a.z.root))byRoot.set(a.z.root,new Set());
+    byRoot.get(a.z.root).add(a.center);
+  }
+  for(const {z,center} of list)if(center!==null) {
+    const levels=[...byRoot.get(z.root)].sort((a,b)=>a-b),n=levels.length,i=levels.indexOf(center);
+    if(center<1 || center>127){z.velLo=center;continue}
+    if(levels.every((v,i)=>v===i+1)){
+      z.velLo=Math.floor(127*i/n)+1;z.velHi=Math.floor(127*(i+1)/n);
+    } else {
+      z.velLo=i===0?1:Math.floor((levels[i-1]+center)/2)+1;
+      z.velHi=i===n-1?127:Math.floor((levels[i+1]+center)/2);
+    }
+  }
+  return list.sort((a,b)=>(a.z.root??999)-(b.z.root??999)||a.z.velLo-b.z.velLo||a.rr-b.rr||natural.compare(a.z.file,b.z.file)).map(a=>a.z);
+}
+function schema(obj,allowed) {
+  check(obj&&typeof obj==='object'&&!Array.isArray(obj),'Expected a map object');
+  for(const k of Object.keys(obj)) check(allowed.includes(k),'Unknown field '+k);
+}
+async function openMap(file) {
+  if(!file||dirty&&!confirm('Open this map and discard unsaved changes?'))return;
+  check(file.size>0&&file.size<=1048576,'Map must be 1 MiB or smaller');
+  const doc=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(await file.arrayBuffer()));
+  schema(doc,['duetmap','name','zones']);
+  check(doc.duetmap===1&&Array.isArray(doc.zones)&&doc.zones.length&&doc.zones.length<=512,'Expected a Duet v1 map with 1–512 zones');
+  if('name' in doc)check(typeof doc.name==='string','Expected a text library name');
+  const data=doc.zones.map((z,i)=>{
+    schema(z,['file',...tableFields,...trimFields]);
+    check(validPath(z.file),'Invalid relative WAV path in zone '+(i+1));
+    for(const k of Object.keys(z))if(k!=='file')check(Number.isFinite(z[k]),'Expected a number for '+k+' in zone '+(i+1));
+    return {...defaults,...z,file:z.file.replaceAll('\\','/')};
+  });
+  replace(data,doc.name??file.name.replace(/\.duetmap$/i,''),false);
+}
+async function attach(list) {
+  if(!list.length)return;
+  const root=list[0].webkitRelativePath.split('/')[0],pending=[],found=[],seen=new Set();
+  for(const f of list) {
+    const path=f.webkitRelativePath.slice(root.length+1);
+    if(/\.duetmap$/i.test(path)&&!path.includes('/'))found.push(f);
+    if(!/\.wav$/i.test(path))continue;
+    check(!seen.has(norm(path)),'Duplicate case-insensitive path '+path);seen.add(norm(path));
+    pending.push({file:f,path});
+  }
+  check(pending.length,'No WAVs in this folder. Pick a folder containing your samples.');
+  const generation=++scanID;idle(true);stop();
+  try {
+    let cursor=0,finished=0;
+    async function worker(){
+      while(cursor<pending.length) {
+        const meta=pending[cursor++];
+        try {check(validPath(meta.path),'Invalid WAV path');Object.assign(meta,await wavHeader(meta.file))}
+        catch(e){meta.error=e.message}
+        finished++;if(finished%10===0||finished===1)report('Checking '+finished+' of '+pending.length+' WAV headers…');
+      }
+    }
+    await Promise.all(Array.from({length:Math.min(pending.length,6)},worker));
+    if(generation!==scanID)return;
+    pending.sort((a,b)=>natural.compare(a.path,b.path));
+    files=new Map(pending.map(m=>[norm(m.path),m]));folder=root;mapFiles=found;
+    lastAudio=null;scope=null;updateSources();
+    if(!zones.length) {
+      const valid=pending.filter(m=>!m.error);
+      if(valid.length&&valid.length<=512) replace(autoZones(),folder,true);
+      else render();
+    } else render();
+    const skipped=pending.filter(m=>m.error);
+    if(!zones.length&&files.size>512)report('Choose individual WAVs with + Zone or select a smaller folder. Duet allows 512 zones.',true);
+    else if(skipped.length)report(skipped.length+' WAVs skipped. '+skipped[0].path+' — '+skipped[0].error,true);
+    else if(found.length && !problems.some(Boolean))report('Existing maps found. Choose one beside the folder name to edit it.');
+  } finally{idle(false)}
+}
+function updateSources() {
+  $('found').replaceChildren(new Option('Open existing map…',''));
+  mapFiles.forEach((f,i)=>$('found').add(new Option(f.name,String(i))));
+  $('found').hidden=!mapFiles.length;
+  $('source').replaceChildren();
+  for(const m of files.values())if(!m.error)$('source').add(new Option(m.path,m.path));
+}
+
+function zoneCheck(z) {
+  const m=files.get(norm(z.file));
+  const errors={};
+  function field(k,lo,hi,int=true) {
+    const v=z[k];
+    if(!(Number.isFinite(v)&&v>=lo&&v<=hi&&(!int||Number.isInteger(v))))errors[k]=k+' needs '+(int?'a whole number':'a value')+' from '+lo+' to '+hi;
+  }
+  if(!validPath(z.file))errors.file='Invalid WAV path';
+  else if(folder&&!m)errors.file='Missing WAV. Check the folder or reassign this zone';
+  else if(m?.error)errors.file=m.error;
+  field('root',0,127);field('lo',0,127);field('hi',z.lo??0,127);field('velLo',1,127);field('velHi',z.velLo??1,127);
+  field('tune',-1200,1200,false);field('gainDb',-60,18,false);
+  const count=m?.count??11520000,end=z.end??count;
+  field('start',0,count-4);if('end' in z)field('end',z.start+4,count);
+  if('loopStart' in z||'loopEnd' in z||'xfade' in z) {
+    field('loopStart',z.start,end-16);field('loopEnd',(z.loopStart??0)+16,end);
+    if('xfade' in z)field('xfade',0,Math.floor((z.loopEnd-z.loopStart)/2));
+  }
+  return errors;
+}
+function validate() {
+  const errors=zones.map(zoneCheck),ids=new Map(),used=new Set();
+  let frames=0;
+  groups=[];groupOf=[];grid=new Uint16Array(128*128);
+  zones.forEach((z,i)=>{
+    const key=norm(z.file);
+    if(!used.has(key)){used.add(key);frames+=files.get(key)?.count||0}
+    if(Object.keys(errors[i]).length)return;
+    const signature=[z.root,z.lo,z.hi,z.velLo,z.velHi].join('/');
+    let g=ids.get(signature);
+    if(!g){g={z,members:[],id:groups.length+1,next:0,hits:0};groups.push(g);ids.set(signature,g)}
+    g.members.push(i);groupOf[i]=g;
+  });
+  for(let i=0;i<groups.length;i++)for(let j=0;j<i;j++) {
+    const a=groups[i].z,b=groups[j].z;
+    if(a.root===b.root&&a.lo<=b.hi&&a.hi>=b.lo&&a.velLo<=b.velHi&&a.velHi>=b.velLo)
+      for(const n of [...groups[i].members,...groups[j].members])errors[n].overlap='Overlapping zones on '+pitch(a.root)+'. Match both ranges for round robin or make them disjoint';
+  }
+  for(const g of groups) {
+    const z=g.z;if(errors[g.members[0]].overlap)continue;
+    for(let k=z.lo;k<=z.hi;k++)for(let v=z.velLo;v<=z.velHi;v++) {
+      const idx=k*128+v,old=grid[idx];
+      if(old) {
+        const last=groups[old-1].z.root;
+        if(Math.abs(k-last)<Math.abs(k-z.root)||Math.abs(k-last)===Math.abs(k-z.root)&&last<z.root)continue;
+      }
+      grid[idx]=g.id;
+    }
+  }
+  let count=0;
+  for(const gid of grid)if(gid){count++;groups[gid-1].hits++}
+  problems=errors.map(e=>Object.values(e)[0]||'');
+  const nErrors=problems.filter(Boolean).length,rr=groups.filter(g=>g.members.length>1).length;
+  const title=$('name').value.trim();
+  const nameError=(!title||Array.from(title).length>160||/[\x00-\x1f]/.test(title));
+  const warning=!zones.length?'Add a WAV to start.':nameError?'Choose a library name up to 160 characters.':frames>maxFrames?'Library exceeds 24 Mi frames. Remove some WAVs.':
+    nErrors?nErrors+' zone'+(nErrors>1?'s':'')+' to fix. '+problems.find(Boolean)+'.':'';
+  indexStats={frames,errors,count,rr,warning};
+  $('name').setAttribute('aria-invalid',String(nameError));
+  $('zones').textContent=zones.length;$('coverage').textContent=(count===128*127?'100':(100*count/(128*127)).toFixed(1))+'%';
+  $('groups').textContent=rr;$('budget').textContent=(frames/1048576).toFixed(2)+' / 24 Mi frames';
+  $('budget').classList.toggle('bad',frames>maxFrames);
+  $('save').disabled=$('download').disabled=!!warning;
+  $('issues').disabled=!nErrors;$('fill').disabled=!zones.some(z=>z.root===null);
+  $('undo').disabled=!historyBack.length;$('redo').disabled=!future.length;
+  $('saveState').textContent=dirty?'Unsaved changes':zones.length?'Map open':'Ready';
+  $('saveState').classList.toggle('bad',!!warning&&!!zones.length);
+  $('add').disabled=!files.size||zones.length>=512||!Array.from(files.values()).some(m=>!m.error);
+  $('automap').disabled=!files.size;
+  $('welcome').hidden=!!folder||!!zones.length;
+  $('path').textContent=folder?folder+'   /   '+files.size+' WAVs':zones.length?'Attach the map folder to verify WAVs':'No source folder';
+  if(warning)report(warning,zones.length>0);
+  else if(!folder)report('Map opened without audio. Choose its folder to verify files, preview sounds and check frame limits.');
+  else if(groups.some(g=>!g.hits))report('Some zones have no playable cells. Check the selected key and velocity ranges.',true);
+  else if(zones.length)report('Map checked. '+(count===128*127?'All keys and velocities covered.':(128*127-count).toLocaleString()+' unassigned key/velocity cells.'));
+  updateTableState();detailsState();drawPiano();readout(currentKey,currentVel);drawWave();
+}
+function buildTable() {
+  const part=document.createDocumentFragment();
+  zones.forEach((z,i)=>{
+    const row=document.createElement('tr');
+    row.insertCell().append(asButton('▶','Audition '+z.file,()=>{select(i);audition(i,zones[i].root??60)},'play'));
+    row.insertCell().append(asButton(z.file,z.file,()=>select(i),'filename'));
+    tableFields.forEach((k,c)=>{
+      const f=document.createElement('input'); f.spellcheck=false;f.dataset.field=k;
+      f.value=c<3&&pitch(z[k])?pitch(z[k]):z[k]??'';
+      f.setAttribute('aria-label','Zone '+(i+1)+' '+labels[c]);f.title=labels[c]+(c<3?' · '+(z[k]??'MIDI number or note name'):'');
+      f.onfocus=()=>{if(selected!==i)select(i);f.select()};
+      f.oninput=()=>{
+        if(f.dataset.saved!=='yes'){snapshot();f.dataset.saved='yes'}
+        const s=f.value.trim();z[k]=s===''?null:c<3?noteNumber(s):Number(s);
+        if(!Number.isFinite(z[k]))z[k]=null;
+        validate();
+      };
+      f.onblur=()=>{delete f.dataset.saved;if(c<3&&pitch(z[k])){f.value=pitch(z[k]);f.title=labels[c]+' · MIDI '+z[k]}};
+      f.onkeydown=e=>{if(e.key==='Enter')f.blur()};
+      row.insertCell().append(f);
+    });
+    row.insertCell();part.append(row);
+  });
+  $('rows').replaceChildren(part);$('emptyTable').hidden=zones.length>0;
+}
+function updateTableState() {
+  const rows=$('rows').rows;
+  for(let i=0;i<rows.length;i++) {
+    const r=rows[i],g=groupOf[i],e=indexStats.errors[i];
+    r.classList.toggle('sel',selected===i);r.classList.toggle('error',!!problems[i]);
+    r.querySelector('.play').disabled=!files.get(norm(zones[i].file))?.count;
+    r.querySelectorAll('input').forEach(f=>f.setAttribute('aria-invalid',String(!!e[f.dataset.field]||!!e.overlap)));
+    r.lastElementChild.textContent=problems[i]?'!':g?.members.length>1?(g.members.indexOf(i)+1)+'/'+g.members.length:'–';
+    r.lastElementChild.title=problems[i]||'Round robin position';
+  }
+}
+function detailsState(){
+  const z=zones[selected],meta=z&&files.get(norm(z.file)),problem=problems[selected],g=groupOf[selected];
+  $('details').disabled=!z;$('preview').disabled=!meta?.count;
+  $('zoneTitle').textContent=z?'Zone '+(selected+1):'Zone details';
+  $('format').textContent=meta?.count?(meta.rate/1000)+' kHz · '+meta.bits+(meta.float?'f':' bit')+' · '+(meta.channels===1?'mono':'stereo'):'Select a source';
+  $('length').textContent=meta?.count?(meta.count/meta.rate).toFixed(2)+' s':'';
+  $('up').disabled=selected<1;$('down').disabled=selected>=zones.length-1;$('copy').disabled=zones.length>=512;
+  const loop=z&&('loopStart' in z||'loopEnd' in z||'xfade' in z);
+  $('loop').checked=!!loop;$('loopFields').hidden=!loop;
+  $('zoneNote').textContent=problem||(g&&!g.hits?'No playable keys in this zone.':meta?.count?meta.count.toLocaleString()+' frames. Click to trim start. Shift-click to trim end.':'Attach a folder for sample playback.');
+  $('zoneNote').classList.toggle('bad',!!problem);
+  const e=indexStats.errors[selected]||{};
+  for(const k of [...trimFields,'source'])$(k).setAttribute('aria-invalid',String(!!e[k==='source'?'file':k]));
+}
+function inspect() {
+  const z=zones[selected],m=z&&files.get(norm(z.file));
+  const source=$('source');source.querySelector('option[data-missing]')?.remove();
+  if(z) {
+    if(!m||m.error) {
+      const op=new Option(z.file,z.file);op.dataset.missing='yes';source.prepend(op);
+    }
+    source.value=m?.path??z.file;source.title=z.file;
+  } else source.selectedIndex=-1;
+  for(const k of trimFields)$(k).value=z?.[k]??'';
+  $('end').placeholder=m?.count||'File end';
+  detailsState();
+  const serial=++waveID;
+  scope=lastAudio?.meta===m?lastAudio:null;drawWave();
+  if(m?.count&&!scope)readPCM(m).then(audio=>{if(serial===waveID){scope=audio;drawWave()}}).catch(e=>report(e.message,true));
+}
+function select(i,scroll=false) {
+  const old=$('rows').rows[selected];if(old)old.classList.remove('sel');
+  selected=i;const row=$('rows').rows[selected];if(row){row.classList.add('sel');if(scroll)row.scrollIntoView({block:'nearest'})}
+  inspect();drawPiano();readout(currentKey,currentVel);
+}
+function render(){buildTable();validate();inspect()}
+function edit(fn){snapshot();stop();fn();render()}
+function reorder(dir){
+  const next=selected+dir;if(!zones[next])return;
+  edit(()=>{[zones[selected],zones[next]]=[zones[next],zones[selected]];selected=next});select(selected,true);
+}
+function sourceEdit(k) {
+  const z=zones[selected],f=$(k);if(!z)return;
+  if(!f.dataset.saved){snapshot();f.dataset.saved='yes'}
+  if(f.value===''&&['xfade','end'].includes(k)&&!f.validity.badInput)delete z[k];
+  else z[k]=f.value===''?null:Number(f.value);
+  stop();validate();
+}
+function canvas(id) {
+  const el=$(id),w=el.clientWidth,h=el.clientHeight,d=window.devicePixelRatio||1;
+  if(el.width!==Math.round(w*d)||el.height!==Math.round(h*d)){el.width=Math.round(w*d);el.height=Math.round(h*d)}
+  const g=el.getContext('2d');g.setTransform(d,0,0,d,0,0);g.clearRect(0,0,w,h);return {g,w,h};
+}
+const colors=['#386967','#445982','#356c7d','#735979','#586da1','#3e7b74','#7c624d'];
+const pad=30;
+function drawPiano() {
+  const {g,w,h}=canvas('piano'),step=(w-pad-1)/128,area=h-44,dy=area/127;
+  if(w<=pad)return;
+  g.fillStyle='#10151c';g.fillRect(pad,0,w-pad,area);
+  for(let k=0;k<128;k++) {
+    for(let v=1;v<=127;) {
+      const id=grid[k*128+v];let end=v;
+      while(end<127&&grid[k*128+end+1]===id)end++;
+      if(id) {
+        const group=groups[id-1];
+        g.fillStyle=group===groupOf[selected]?'#ffad7b':colors[(id-1)%colors.length];
+        const y=area-end*dy,height=(end-v+1)*dy,x=pad+k*step;
+        g.fillRect(x,y,step+.5,height+.5);
+        if(group.members.length>1) {
+          g.save();g.beginPath();g.rect(x,y,step+.5,height);g.clip();
+          g.strokeStyle='#0c172451';g.lineWidth=2.5;
+          g.beginPath();
+          for(let b=y-x%8-8;b<y+height+step;b+=8){g.moveTo(x,b);g.lineTo(x+step+.5,b-step-.5)}
+          g.stroke();
+          g.restore();
+        }
+      }
+      v=end+1;
+    }
+    const x=pad+k*step,black=[1,3,6,8,10].includes(k%12);
+    g.fillStyle=k%12===0?'#f6f8ff6b':'#14192530';g.fillRect(x,0,1,area);
+    g.fillStyle=k===currentKey?'#ffac7d':black?'#303b4c':'#c7d1df';g.fillRect(x,area+3,Math.max(1,step-.7),20);
+    if(k%12===0 && (w>530||k%24===0)) {
+      g.fillStyle='#a9b7c9';g.font='11px Consolas,monospace';g.fillText(pitch(k),x,area+38);
+    }
+  }
+  g.font='11px Consolas,monospace';
+  for(const v of [127,96,64,32,1]){
+    const y=area-(v-.5)*dy;g.fillStyle='#a9b7c9';g.fillText(v,1,cap(y+4,10,area));
+    g.fillStyle='#ffffff22';g.fillRect(pad,y,w-pad,1);
+  }
+  const x=pad+(currentKey+.5)*step,y=area-(currentVel-.5)*dy;
+  g.fillStyle='#f7fbff';g.fillRect(x-.6,0,1.2,area);g.beginPath();g.arc(x,y,4,0,Math.PI*2);g.fill();g.strokeStyle='#10151c';g.stroke();
+}
+function readout(k,v) {
+  const g=groups[grid[k*128+v]-1];
+  const index=g?.members.includes(selected)?selected:g?.members[0];
+  $('position').textContent=pitch(k)+' · MIDI '+k+' · v'+v+'   '+(g?'→ '+zones[index].file+(g.members.length>1?' · Take '+(g.members.indexOf(index)+1)+'/'+g.members.length:''):'· unmapped');
+}
+function cell(e) {
+  const rect=$('piano').getBoundingClientRect(),x=e.clientX-rect.left,y=e.clientY-rect.top,a=rect.height-44;
+  return [cap(Math.floor((x-pad)*128/(rect.width-pad-1)),0,127),y<a?cap(127-Math.floor(y/a*127),1,127):currentVel];
+}
+function move(k,v,play) {
+  if(!Number.isInteger(k)||k<0||k>127||!Number.isInteger(v)||v<1||v>127){report('Use MIDI 0–127 and velocity 1–127.',true);return}
+  currentKey=k;currentVel=v;$('note').value=pitch(k);$('vel').value=v;readout(k,v);drawPiano();
+  if(!play)return;
+  const g=groups[grid[k*128+v]-1];
+  if(!g){stop();report('No zone covers this key and velocity.');return}
+  const i=g.members[g.next];g.next=(g.next+1)%g.members.length;select(i,true);audition(i,k);
+}
+
+let audioRequest;
+function readPCM(m) {
+  if(lastAudio?.meta===m)return Promise.resolve(lastAudio);
+  if(audioRequest?.meta===m)return audioRequest.pending;
+  const pending=decodePCM(m).then(a=>{if(audioRequest?.meta===m)lastAudio=a;return a});
+  audioRequest={meta:m,pending};return pending;
+}
+async function decodePCM(m) {
+  const bytes=new DataView(await m.file.slice(m.off,m.off+m.len).arrayBuffer());
+  const samples=Array.from({length:m.channels},()=>new Float32Array(m.count));
+  let peak=0;
+  for(let c=0;c<m.channels;c++) {
+    const out=samples[c];
+    for(let i=0,off=c*m.bits/8;i<m.count;i++,off+=m.stride) {
+      let x;
+      if(m.float)x=m.bits===32?bytes.getFloat32(off,true):bytes.getFloat64(off,true);
+      else if(m.bits===16)x=bytes.getInt16(off,true)/32768;
+      else if(m.bits===24)x=((bytes.getInt8(off+2)<<16)|bytes.getUint16(off,true))/8388608;
+      else if(m.bits===32)x=bytes.getInt32(off,true)/2147483648;
+      else x=(bytes.getUint8(off)-128)/128;
+      out[i]=x;peak=Math.max(peak,Math.abs(x));
+    }
+  }
+  return {meta:m,samples,peak};
+}
+function drawWave(){
+  const {g,w,h}=canvas('wave'),z=zones[selected],m=scope?.meta;
+  if(!m||!z||files.get(norm(z.file))!==m||!w)return;
+  const start=z.start||0,end=z.end??m.count,scale=w/m.count;
+  g.fillStyle='#adbdff1d';g.fillRect(start*scale,0,(end-start)*scale,h);
+  if('loopEnd' in z){g.fillStyle='#67ecbb3e';g.fillRect(z.loopStart*scale,0,(z.loopEnd-z.loopStart)*scale,h)}
+  g.fillStyle='#b4c3fa';
+  const a=scope.samples[0],stride=Math.max(1,Math.floor(m.count/(w*96)));
+  for(let x=0;x<w;x++) {
+    let low=0,high=0;
+    for(let k=Math.floor(x/scale);k<Math.min(m.count,Math.ceil((x+1)/scale));k+=stride){high=Math.max(a[k],high);low=Math.min(low,a[k])}
+    g.fillRect(x,h/2-high*h*.47,1,Math.max(1,(high-low)*h*.47));
+  }
+  g.fillStyle='#ffac7d';for(const f of [start,end])g.fillRect(cap(f*scale,0,w-2),0,2,h);
+}
+function stop() {
+  playID++;
+  if(voice){try{voice.stop()}catch{}voice.disconnect();voice=null}
+  $('stop').disabled=true;
+}
+const audition=safe(async (i,key)=>{
+  stop();const token=playID,z=zones[i],m=z&&files.get(norm(z.file));
+  if(!m?.count){report('Choose the map folder before auditioning.',true);return}
+  const errors=zoneCheck(z);delete errors.root;
+  if(Object.keys(errors).length){report(Object.values(errors)[0],true);return}
+  if(!context){context=new AudioContext();master=context.createGain();master.connect(context.destination)}
+  master.gain.value=+$('volume').value/100;
+  await context.resume();
+  const audio=await readPCM(m);if(token!==playID)return;
+  const buffer=context.createBuffer(m.channels,m.count,m.rate);
+  const loop='loopStart' in z,span=z.loopEnd-z.loopStart;
+  const fade=loop?(z.xfade??Math.min(Math.floor(span/4),Math.floor(m.rate*.012))):0;
+  for(let c=0;c<m.channels;c++){
+    const data=buffer.getChannelData(c);data.set(audio.samples[c]);
+    for(let j=0;j<fade;j++){
+      const t=j/fade,f=t*t*(3-2*t),p=z.loopEnd-fade+j;
+      data[p]+=f*(data[z.loopStart+j]-data[p]);
+    }
+  }
+  const src=context.createBufferSource(),gain=context.createGain();
+  const speed=cap(2**((key-(z.root??key)+z.tune/100)/12),.00001,512);
+  src.buffer=buffer;src.playbackRate.value=speed;
+  if(loop){src.loop=true;src.loopStart=(z.loopStart+fade)/m.rate;src.loopEnd=z.loopEnd/m.rate}
+  const now=context.currentTime,duration=((z.end??m.count)-z.start)/m.rate/speed;
+  const amount=Math.min(.42*10**(z.gainDb/20),.82/Math.max(.001,audio.peak));
+  gain.gain.setValueAtTime(0,now);gain.gain.linearRampToValueAtTime(amount,now+Math.min(.001,duration/5));
+  if(!loop){gain.gain.setValueAtTime(amount,now+duration-Math.min(.002,duration/4));gain.gain.linearRampToValueAtTime(0,now+duration)}
+  src.connect(gain);gain.connect(master);voice=src;
+  src.onended=()=>{src.disconnect();gain.disconnect();if(src===voice){voice=null;$('stop').disabled=true}};
+  src.start(now,z.start/m.rate);if(!loop)src.stop(now+duration);
+  $('stop').disabled=false;report((loop?'Looping ':'Playing ')+z.file+' · '+pitch(key)+(loop?' · Esc stops playback':''));
+});
+function downloadFile(blob,name){
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.append(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+}
+async function save(as){
+  validate();if(indexStats.warning)return;
+  if(!folder&&!confirm('No source folder is attached. WAVs and frame lengths are unverified. Export this map anyway?'))return;
+  const name=$('name').value.trim();
+  const data={duetmap:1,name,zones:zones.map(z=>{
+    const out={...z};
+    for(const k of Object.keys(defaults))if(k!=='root'&&out[k]===defaults[k])delete out[k];
+    return out;
+  })};
+  const blob=new Blob([JSON.stringify(data,null,2)+'\n'],{type:'application/json'});
+  check(blob.size<=1048576,'Map exceeds one MiB');
+  let slug=name.replace(/[\\/:*?"<>|]/g,'-').replace(/[. ]+$/,'').slice(0,120);
+  if(!slug||!validPath(slug+'.wav'))slug='Duet instrument';
+  const filename=slug+'.duetmap',was=model();
+  if(as&&window.showSaveFilePicker) {
+    let handle;
+    try{handle=await showSaveFilePicker({suggestedName:filename,types:[{description:'Duet instrument map',accept:{'application/json':['.duetmap']}}],excludeAcceptAllOption:true})}
+    catch(e){if(e.name==='AbortError')return;if(!['SecurityError','NotAllowedError'].includes(e.name))throw e}
+    if(handle) {
+      check(/\.duetmap$/i.test(handle.name),'Choose the .duetmap extension');
+      const stream=await handle.createWritable();await stream.write(blob);await stream.close();
+      report('Saved '+handle.name+'. Keep it in '+(folder||'the sample folder')+' with the WAVs.');
+      if(was===model()){dirty=false;$('saveState').textContent='Saved'}return;
+    }
+  }
+  downloadFile(blob,filename);report('Move '+filename+' from Downloads to '+(folder||'the sample folder')+' before opening it in Duet Synth.');
+  $('saveState').textContent='Download requested';dirty=false;
+}
+$('fresh').onclick=()=>{
+  if(dirty&&!confirm('Discard unsaved changes and start a new map?'))return;
+  folder='';files.clear();mapFiles=[];audioRequest=lastAudio=scope=null;updateSources();replace([],'New instrument',false);
+};
+$('folder').onclick=$('begin').onclick=()=>$('dirFiles').click();
+$('open').onclick=$('beginMap').onclick=()=>$('mapFile').click();
+$('dirFiles').onchange=safe(async e=>{const list=[...e.target.files];e.target.value='';await attach(list)});
+$('mapFile').onchange=safe(async e=>{const file=e.target.files[0];e.target.value='';await openMap(file)});
+$('found').onchange=safe(async e=>{if(e.target.value!==''){const f=mapFiles[+e.target.value];e.target.value='';await openMap(f)}});
+$('save').onclick=safe(()=>save(true));$('download').onclick=safe(()=>save(false));
+$('undo').onclick=()=>recover(historyBack,future);$('redo').onclick=()=>recover(future,historyBack);
+$('name').onfocus=()=>{$('name').dataset.was=$('name').value};
+$('name').oninput=e=>{
+  const f=e.target;
+  if(!f.dataset.saved){const v=f.value;f.value=f.dataset.was??'';snapshot();f.value=v;f.dataset.saved='yes'}
+  validate();
+};
+$('name').onblur=e=>{delete e.target.dataset.saved};
+$('octave').onchange=()=>{render();move(currentKey,currentVel,false);$('octaveLabel').textContent='MIDI 60 = '+pitch(60);report('Display changed. Existing MIDI numbers are preserved. Use Auto-map to read filenames again.')};
+$('automap').onclick=safe(()=>{
+  const mapped=autoZones();check(mapped.length,'No playable WAVs');
+  if(zones.length&&!confirm('Rebuild zones from filenames? Undo restores your edits.'))return;
+  edit(()=>{zones=mapped;selected=0});
+});
+$('add').onclick=()=>{
+  const used=new Set(zones.map(z=>norm(z.file))),available=[...files.values()].filter(m=>!m.error);
+  const m=available.find(x=>!used.has(norm(x.path)))||available[0];if(!m)return;
+  edit(()=>{zones.push(parseStem(m).z);selected=zones.length-1});select(selected,true);
+};
+$('fill').onclick=safe(()=>{
+  const start=$('startMidi').valueAsNumber,step=$('step').valueAsNumber,n=zones.filter(z=>z.root===null).length;
+  check(Number.isInteger(step)&&step>=0&&step<=127&&Number.isInteger(start)&&start>=0&&start+(n-1)*step<=127,'That sequence would exceed MIDI 0–127');
+  let key=start;edit(()=>{for(const z of zones)if(z.root===null){z.root=key;key+=step}});
+});
+$('issues').onclick=()=>{for(let i=1;i<=zones.length;i++){const n=(selected+i)%zones.length;if(problems[n]){select(n,true);break}}};
+$('up').onclick=()=>reorder(-1);$('down').onclick=()=>reorder(1);
+$('copy').onclick=()=>{edit(()=>{const z={...zones[selected]};zones.splice(++selected,0,z)});select(selected,true)};
+$('remove').onclick=()=>edit(()=>{zones.splice(selected,1);selected=Math.min(zones.length-1,selected)});
+$('source').onchange=e=>{
+  const path=e.target.value;
+  edit(()=>{const z=zones[selected];z.file=path;for(const k of trimFields)delete z[k];z.start=0});
+};
+$('resetTrim').onclick=()=>edit(()=>{const z=zones[selected];for(const k of trimFields)delete z[k];z.start=0});
+$('loop').onchange=e=>{
+  const z=zones[selected],m=files.get(norm(z.file)),end=z.end??m?.count;
+  if(e.target.checked&&(!end||end-z.start<16)){e.target.checked=false;report('Choose a source or an end frame with at least 16 frames of playable audio.',true);return}
+  edit(()=>{if(e.target.checked){z.loopStart=z.start;z.loopEnd=end}else{delete z.loopStart;delete z.loopEnd;delete z.xfade}});
+};
+for(const k of trimFields){$(k).oninput=()=>sourceEdit(k);$(k).onblur=()=>{delete $(k).dataset.saved}}
+$('wave').onclick=e=>{
+  const z=zones[selected];if(!z||!scope)return;
+  const m=scope.meta,frame=Math.round(cap(e.offsetX/$('wave').clientWidth,0,1)*m.count);
+  edit(()=>{if(e.shiftKey)z.end=cap(frame,(z.loopEnd??(z.start+4)),m.count);
+    else z.start=cap(frame,0,z.loopStart??((z.end??m.count)-4))});
+};
+$('preview').onclick=()=>audition(selected,zones[selected]?.root??60);
+$('play').onclick=()=>move(noteNumber($('note').value),$('vel').valueAsNumber,true);
+$('stop').onclick=()=>{stop();report('Stopped.')};
+$('volume').oninput=()=>{if(master)master.gain.setTargetAtTime(+$('volume').value/100,context.currentTime,.012)};
+$('piano').onclick=e=>move(...cell(e),true);
+$('piano').onpointermove=e=>readout(...cell(e));$('piano').onpointerleave=()=>readout(currentKey,currentVel);
+$('piano').onkeydown=e=>{
+  if(!['ArrowUp','ArrowDown','ArrowLeft','ArrowRight',' ','Enter'].includes(e.key))return;
+  e.preventDefault();
+  const step=e.shiftKey?12:1;
+  move(cap(currentKey+step*((e.key==='ArrowRight')-(e.key==='ArrowLeft')),0,127),cap(currentVel+step*((e.key==='ArrowUp')-(e.key==='ArrowDown')),1,127),e.key===' '||e.key==='Enter');
+};
+for(const k of ['vel','note'])$(k).onkeydown=e=>{if(e.key==='Enter')$('play').click()};
+window.addEventListener('keydown',e=>{
+  if(e.key==='Escape')stop();
+  if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='s'){e.preventDefault();if(!busy)$('save').click()}
+  if(!busy&&(e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='z'&&!['INPUT','SELECT'].includes(e.target.tagName)){e.preventDefault();$(e.shiftKey?'redo':'undo').click()}
+});
+new ResizeObserver(()=>{drawPiano();drawWave()}).observe(document.querySelector('main'));
+render();
+</script>
+</body>
+</html>

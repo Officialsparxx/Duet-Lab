@@ -1,0 +1,118 @@
+{
+  "duetmap": 1,
+  "name": "Underscore",
+  "zones": [
+    {
+      "file": "Underscore/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -3.379
+    },
+    {
+      "file": "Underscore/036 076 1.wav",
+      "root": 36,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": -2.815
+    },
+    {
+      "file": "Underscore/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -3.898
+    },
+    {
+      "file": "Underscore/043 076 1.wav",
+      "root": 43,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": -3.178
+    },
+    {
+      "file": "Underscore/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -3.222
+    },
+    {
+      "file": "Underscore/048 076 1.wav",
+      "root": 48,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": -2.566
+    },
+    {
+      "file": "Underscore/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -4.208
+    },
+    {
+      "file": "Underscore/055 076 1.wav",
+      "root": 55,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": -2.832
+    },
+    {
+      "file": "Underscore/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -5.081
+    },
+    {
+      "file": "Underscore/060 076 1.wav",
+      "root": 60,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": -4.241
+    },
+    {
+      "file": "Underscore/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -3.082
+    },
+    {
+      "file": "Underscore/067 076 1.wav",
+      "root": 67,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": -2.624
+    },
+    {
+      "file": "Underscore/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -2.986
+    },
+    {
+      "file": "Underscore/072 076 1.wav",
+      "root": 72,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": -3.47
+    },
+    {
+      "file": "Underscore/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -3.205
+    },
+    {
+      "file": "Underscore/079 076 1.wav",
+      "root": 79,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": -2.662
+    }
+  ]
+}

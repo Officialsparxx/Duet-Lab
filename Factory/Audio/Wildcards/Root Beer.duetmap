@@ -1,0 +1,118 @@
+{
+  "duetmap": 1,
+  "name": "Root Beer",
+  "zones": [
+    {
+      "file": "Root Beer/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -0.354
+    },
+    {
+      "file": "Root Beer/036 076 1.wav",
+      "root": 36,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": 0.065
+    },
+    {
+      "file": "Root Beer/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": 1.601
+    },
+    {
+      "file": "Root Beer/043 076 1.wav",
+      "root": 43,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": 2.339
+    },
+    {
+      "file": "Root Beer/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -1.435
+    },
+    {
+      "file": "Root Beer/048 076 1.wav",
+      "root": 48,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": -0.889
+    },
+    {
+      "file": "Root Beer/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -2.28
+    },
+    {
+      "file": "Root Beer/055 076 1.wav",
+      "root": 55,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": -1.279
+    },
+    {
+      "file": "Root Beer/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -0.375
+    },
+    {
+      "file": "Root Beer/060 076 1.wav",
+      "root": 60,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": -0.768
+    },
+    {
+      "file": "Root Beer/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": 0.365
+    },
+    {
+      "file": "Root Beer/067 076 1.wav",
+      "root": 67,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": 1.246
+    },
+    {
+      "file": "Root Beer/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -1.527
+    },
+    {
+      "file": "Root Beer/072 076 1.wav",
+      "root": 72,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": -1.232
+    },
+    {
+      "file": "Root Beer/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 75,
+      "gainDb": -0.459
+    },
+    {
+      "file": "Root Beer/079 076 1.wav",
+      "root": 79,
+      "velLo": 76,
+      "velHi": 127,
+      "gainDb": -1.542
+    }
+  ]
+}

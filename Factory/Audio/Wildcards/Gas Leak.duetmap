@@ -1,0 +1,96 @@
+{
+  "duetmap": 1,
+  "name": "Gas Leak",
+  "zones": [
+    {
+      "file": "Gas Leak/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.297,
+      "loopStart": 40320,
+      "loopEnd": 146969,
+      "xfade": 10512
+    },
+    {
+      "file": "Gas Leak/042 001 1.wav",
+      "root": 42,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.137,
+      "loopStart": 40320,
+      "loopEnd": 147871,
+      "xfade": 10512
+    },
+    {
+      "file": "Gas Leak/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.774,
+      "loopStart": 40320,
+      "loopEnd": 133026,
+      "xfade": 10512
+    },
+    {
+      "file": "Gas Leak/054 001 1.wav",
+      "root": 54,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.126,
+      "loopStart": 40320,
+      "loopEnd": 141125,
+      "xfade": 10512
+    },
+    {
+      "file": "Gas Leak/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.39,
+      "loopStart": 40320,
+      "loopEnd": 132659,
+      "xfade": 10512
+    },
+    {
+      "file": "Gas Leak/066 001 1.wav",
+      "root": 66,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.387,
+      "loopStart": 40320,
+      "loopEnd": 148131,
+      "xfade": 10512
+    },
+    {
+      "file": "Gas Leak/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.275,
+      "loopStart": 40320,
+      "loopEnd": 129081,
+      "xfade": 10512
+    },
+    {
+      "file": "Gas Leak/078 001 1.wav",
+      "root": 78,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.359,
+      "loopStart": 40320,
+      "loopEnd": 148325,
+      "xfade": 10512
+    },
+    {
+      "file": "Gas Leak/084 001 1.wav",
+      "root": 84,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -4.039,
+      "loopStart": 40320,
+      "loopEnd": 129311,
+      "xfade": 10512
+    }
+  ]
+}

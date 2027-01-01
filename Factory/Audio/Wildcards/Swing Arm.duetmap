@@ -1,0 +1,69 @@
+{
+  "duetmap": 1,
+  "name": "Swing Arm",
+  "zones": [
+    {
+      "file": "Swing Arm/028 001 1.wav",
+      "root": 28,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.069
+    },
+    {
+      "file": "Swing Arm/033 001 1.wav",
+      "root": 33,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.66
+    },
+    {
+      "file": "Swing Arm/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.828
+    },
+    {
+      "file": "Swing Arm/040 001 1.wav",
+      "root": 40,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.377
+    },
+    {
+      "file": "Swing Arm/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.395
+    },
+    {
+      "file": "Swing Arm/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.83
+    },
+    {
+      "file": "Swing Arm/052 001 1.wav",
+      "root": 52,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -2.994
+    },
+    {
+      "file": "Swing Arm/057 001 1.wav",
+      "root": 57,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.299
+    },
+    {
+      "file": "Swing Arm/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -3.441
+    }
+  ]
+}

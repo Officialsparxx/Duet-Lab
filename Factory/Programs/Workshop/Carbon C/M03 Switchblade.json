@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / M03 Switchblade",
+  "description": "Melodic · C2. A clipped C ensemble hit with a fast low accent. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/Melodic/M03 Switchblade - C2.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

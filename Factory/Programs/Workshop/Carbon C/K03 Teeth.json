@@ -1,0 +1,13 @@
+{
+  "duet": 1,
+  "kind": "synth",
+  "name": "Carbon C / K03 Teeth",
+  "description": "Kicks · C1. Clipped bite up front and a thick, sustained body. Play MIDI 60 for the original recording.",
+  "oneShotFile": "factory:Carbon C/Kicks/K03 Teeth - C1.wav",
+  "values": {
+    "osOn": 1,
+    "osSample": 50,
+    "role": 2,
+    "output": -6
+  }
+}

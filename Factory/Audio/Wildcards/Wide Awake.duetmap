@@ -1,0 +1,62 @@
+{
+  "duetmap": 1,
+  "name": "Wide Awake",
+  "zones": [
+    {
+      "file": "Wide Awake/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.08
+    },
+    {
+      "file": "Wide Awake/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 1.119
+    },
+    {
+      "file": "Wide Awake/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 1.625
+    },
+    {
+      "file": "Wide Awake/055 001 1.wav",
+      "root": 55,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.98
+    },
+    {
+      "file": "Wide Awake/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 1.889
+    },
+    {
+      "file": "Wide Awake/067 001 1.wav",
+      "root": 67,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 3.046
+    },
+    {
+      "file": "Wide Awake/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 4.165
+    },
+    {
+      "file": "Wide Awake/079 001 1.wav",
+      "root": 79,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 3.583
+    }
+  ]
+}

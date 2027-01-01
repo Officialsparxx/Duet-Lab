@@ -1,0 +1,195 @@
+{
+  "duetmap": 1,
+  "name": "Stay Low",
+  "zones": [
+    {
+      "file": "Port Authority/028 001 1.wav",
+      "root": 28,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -1.14
+    },
+    {
+      "file": "Port Authority/033 001 1.wav",
+      "root": 33,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -1.581
+    },
+    {
+      "file": "Port Authority/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -0.667
+    },
+    {
+      "file": "Port Authority/040 001 1.wav",
+      "root": 40,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -1.351
+    },
+    {
+      "file": "Port Authority/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -1.346
+    },
+    {
+      "file": "Port Authority/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -2.055
+    },
+    {
+      "file": "Port Authority/052 001 1.wav",
+      "root": 52,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -1.143
+    },
+    {
+      "file": "Port Authority/057 001 1.wav",
+      "root": 57,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -1.636
+    },
+    {
+      "file": "Port Authority/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 64,
+      "gainDb": -1.888
+    },
+    {
+      "file": "Pit Crew/028 001 1.wav",
+      "root": 28,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -1.334
+    },
+    {
+      "file": "Pit Crew/033 001 1.wav",
+      "root": 33,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -1.355
+    },
+    {
+      "file": "Pit Crew/036 001 1.wav",
+      "root": 36,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -0.852
+    },
+    {
+      "file": "Pit Crew/040 001 1.wav",
+      "root": 40,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -0.401
+    },
+    {
+      "file": "Pit Crew/043 001 1.wav",
+      "root": 43,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -2.301
+    },
+    {
+      "file": "Pit Crew/048 001 1.wav",
+      "root": 48,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -1.167
+    },
+    {
+      "file": "Pit Crew/052 001 1.wav",
+      "root": 52,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -0.23
+    },
+    {
+      "file": "Pit Crew/057 001 1.wav",
+      "root": 57,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -0.308
+    },
+    {
+      "file": "Pit Crew/060 001 1.wav",
+      "root": 60,
+      "velLo": 65,
+      "velHi": 99,
+      "gainDb": -0.523
+    },
+    {
+      "file": "Swing Arm/028 001 1.wav",
+      "root": 28,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -3.381
+    },
+    {
+      "file": "Swing Arm/033 001 1.wav",
+      "root": 33,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -2.972
+    },
+    {
+      "file": "Swing Arm/036 001 1.wav",
+      "root": 36,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -3.14
+    },
+    {
+      "file": "Swing Arm/040 001 1.wav",
+      "root": 40,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -2.689
+    },
+    {
+      "file": "Swing Arm/043 001 1.wav",
+      "root": 43,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -2.707
+    },
+    {
+      "file": "Swing Arm/048 001 1.wav",
+      "root": 48,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -3.142
+    },
+    {
+      "file": "Swing Arm/052 001 1.wav",
+      "root": 52,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -3.306
+    },
+    {
+      "file": "Swing Arm/057 001 1.wav",
+      "root": 57,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -3.611
+    },
+    {
+      "file": "Swing Arm/060 001 1.wav",
+      "root": 60,
+      "velLo": 100,
+      "velHi": 127,
+      "gainDb": -3.753
+    }
+  ]
+}

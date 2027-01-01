@@ -1,0 +1,69 @@
+{
+  "duetmap": 1,
+  "name": "Back Heel",
+  "zones": [
+    {
+      "file": "Back Heel/028 001 1.wav",
+      "root": 28,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.308
+    },
+    {
+      "file": "Back Heel/033 001 1.wav",
+      "root": 33,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.244
+    },
+    {
+      "file": "Back Heel/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.81
+    },
+    {
+      "file": "Back Heel/040 001 1.wav",
+      "root": 40,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.501
+    },
+    {
+      "file": "Back Heel/043 001 1.wav",
+      "root": 43,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.327
+    },
+    {
+      "file": "Back Heel/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -1.11
+    },
+    {
+      "file": "Back Heel/052 001 1.wav",
+      "root": 52,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": 0.009
+    },
+    {
+      "file": "Back Heel/057 001 1.wav",
+      "root": 57,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.918
+    },
+    {
+      "file": "Back Heel/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 127,
+      "gainDb": -0.789
+    }
+  ]
+}

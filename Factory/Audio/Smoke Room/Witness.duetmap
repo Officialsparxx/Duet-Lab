@@ -1,0 +1,366 @@
+{
+  "duetmap": 1,
+  "name": "Witness",
+  "zones": [
+    {
+      "file": "Witness/033 001 1.wav",
+      "root": 33,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 184756,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/033 081 1.wav",
+      "root": 33,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 196975,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/036 001 1.wav",
+      "root": 36,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 200206,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/036 081 1.wav",
+      "root": 36,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 197270,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/039 001 1.wav",
+      "root": 39,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 193366,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/039 081 1.wav",
+      "root": 39,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 197068,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/042 001 1.wav",
+      "root": 42,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 202354,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/042 081 1.wav",
+      "root": 42,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 184192,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/045 001 1.wav",
+      "root": 45,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 194793,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/045 081 1.wav",
+      "root": 45,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 187811,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/048 001 1.wav",
+      "root": 48,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 196536,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/048 081 1.wav",
+      "root": 48,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 193234,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/051 001 1.wav",
+      "root": 51,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 202314,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/051 081 1.wav",
+      "root": 51,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 192440,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/054 001 1.wav",
+      "root": 54,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 201316,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/054 081 1.wav",
+      "root": 54,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 198722,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/057 001 1.wav",
+      "root": 57,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 195665,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/057 081 1.wav",
+      "root": 57,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 188029,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/060 001 1.wav",
+      "root": 60,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 189932,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/060 081 1.wav",
+      "root": 60,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 202224,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/063 001 1.wav",
+      "root": 63,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 188892,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/063 081 1.wav",
+      "root": 63,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 202468,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/066 001 1.wav",
+      "root": 66,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 193922,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/066 081 1.wav",
+      "root": 66,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 184970,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/069 001 1.wav",
+      "root": 69,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 193920,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/069 081 1.wav",
+      "root": 69,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 191302,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/072 001 1.wav",
+      "root": 72,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 197637,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/072 081 1.wav",
+      "root": 72,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 198279,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/075 001 1.wav",
+      "root": 75,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 202777,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/075 081 1.wav",
+      "root": 75,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 183878,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/078 001 1.wav",
+      "root": 78,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 191132,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/078 081 1.wav",
+      "root": 78,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 194960,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/081 001 1.wav",
+      "root": 81,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 192175,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/081 081 1.wav",
+      "root": 81,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 203029,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/084 001 1.wav",
+      "root": 84,
+      "velLo": 1,
+      "velHi": 80,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 193096,
+      "xfade": 20640
+    },
+    {
+      "file": "Witness/084 081 1.wav",
+      "root": 84,
+      "velLo": 81,
+      "velHi": 127,
+      "gainDb": 0.0,
+      "loopStart": 62880,
+      "loopEnd": 184519,
+      "xfade": 20640
+    }
+  ]
+}
